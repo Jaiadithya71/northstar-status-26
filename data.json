@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-11-28T04:41:33+05:30",
-  "updatedLabel": "28 Nov 2026, 04:41 AM IST",
+  "updatedAt": "2026-11-29T04:40:40+05:30",
+  "updatedLabel": "29 Nov 2026, 04:40 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
-    "date": "2026-11-28T00:00:00+05:30",
-    "dateLabel": "Updated 04:41 IST",
-    "status": "28 Nov status sync",
-    "next": "NOW: Japanese N3 - Dec 13 retry sprint day 13 of 14. Nov 15 score report read Nov 27: 81/180 vs 95 pass; language 30/60, listening 35/60, reading 16/60 (reading the only section under its bar; long passages 0/4, short reading 1/4, listening quick replies 2/9). Third straight day with no study synced; 279 behind the line, sprint ends Sunday night. Today 80 new A + matched B, tomorrow 36. | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style Hindu-story reel idea parked, ask once after N3. | HANDLED BY INSTINCT (per Nov 27 reports): Infosys assessment preference submitted (20 Dec, Chennai is the submitted preference only - seat and venue confirmation awaited, checkpoint Dec 17; venue mail to his 2020 Gmail); VibeStream play log syncing (30 plays read: 8 finished, 12 early skips; Home-mix leaks are the next fix at his go); Japan prep quiet at his request until he is ready with owned items; SASTRA Dean SWAS reply still watched (sent Nov 26 08:46). Open for him: Visa SWE application (deadline Nov 30, agent asks again today), reading-plan go/no-go, QuestFit clips decision."
+    "date": "2026-11-29T00:00:00+05:30",
+    "dateLabel": "Updated 04:40 IST",
+    "status": "29 Nov status sync",
+    "next": "NOW: Japanese N3 - Dec 13 retry, final sprint day 14 of 14 (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): 36 new words today closes the redrawn plan, but nothing has synced since Nov 25 - four days of work may be sitting unsynced, and the line needs 359. Sprint ends tonight; the plan for Dec 1-13 comes after. | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Nov 28 reports): boutique #13 and Mind 026 scheduled Saturday (no failure reported); Dean SWAS reply still watched (sent Nov 26 08:46); Infosys preference submitted (20 Dec, Chennai - seat and venue confirmation awaited, checkpoint Dec 17). Open for him: Visa SWE application (apply-by Nov 30, re-asked Nov 28, no reply), reading-plan go/no-go, VibeStream latest-APK test, QuestFit clips decision."
   },
   "groups": [
     {
@@ -3315,6 +3315,11 @@
           "next": "Run the daily sprint target: 75 new A words with same-day matched B plus 19 carryover B, reviews oldest-first at home; record practice and review taps; confirm the Nov 15 result when published.",
           "dailyLog": [
             {
+              "at": "2026-11-29T04:40:40+05:30",
+              "source": "Agent · sprint day-13 reconciliation (Nov 29 rollover)",
+              "text": "Day 13 (Nov 28) missed on record, fourth straight unsynced day (last sync Nov 25 12:57; no app training entry). The plan line needs 359 with one day left per the 08:30 status. No reply to the Visa re-ask (apply-by Nov 30) or the 21:00 summary offer. Archived pending. Superseded focus-header text, preserved: NOW: Japanese N3 - Dec 13 retry sprint day 13 of 14. Nov 15 score report read Nov 27: 81/180 vs 95 pass; language 30/60, listening 35/60, reading 16/60 (reading the only section under its bar; long passages 0/4, short reading 1/4, listening quick replies 2/9). Third straight day with no study synced; 279 behind the line, sprint ends Sunday night. Today 80 new A + matched B, tomorrow 36. | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style Hindu-story reel idea parked, ask once after N3. | HANDLED BY INSTINCT (per Nov 27 reports): Infosys assessment preference submitted (20 Dec, Chennai is the submitted preference only - seat and venue confirmation awaited, checkpoint Dec 17; venue mail to his 2020 Gmail); VibeStream play log syncing (30 plays read: 8 finished, 12 early skips; Home-mix leaks are the next fix at his go); Japan prep quiet at his request until he is ready with owned items; SASTRA Dean SWAS reply still watched (sent Nov 26 08:46). Open for him: Visa SWE application (deadline Nov 30, agent asks again today), reading-plan go/no-go, QuestFit clips decision."
+            },
+            {
               "at": "2026-11-28T04:41:33+05:30",
               "source": "Agent · sprint day-12 reconciliation + score report (Nov 28 rollover)",
               "text": "Day 12 (Nov 27) missed on record, third straight unsynced day (last sync Nov 25 12:57); 279 behind the line (395 target, 116 done); archived pending. Friday gym also unreported (fourth straight). Nov 15 NAT-TEST score report forwarded by him and read: 81/180 vs 95 pass - language 30/60, listening 35/60, reading 16/60; weak spots long reading 0/4, quick replies 2/9, short reading 1/4. Reading plan offered, no reply yet. Superseded focus-header text, preserved: NOW: Japanese N3 - Dec 13 retry sprint day 12 of 14 (Nov 15 exam not passed, as he expected; score report ~Dec 6): day 11 also had 0 new words on record (nothing synced Nov 26), 204 behind the Nov 29 line, 2,828 reviews due. Today: 75 new A with same-day matched B, sync first. | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks. | HANDLED BY INSTINCT (per Nov 26 reports): VibeStream - all planned items built and APKs sent (auto play log syncing to his own Cloudflare store, first 6 plays received; latest build still untested on his phone); Japan prep - checklist + 8 floor-plan photos saved to private repo Japan-Pre-Departure, to-scale plans PDF with Kanamachi rents in ₹ delivered, suit bought (₹8,800 at 50% off = ~₹4,400, Fashion Factory); SASTRA caution-deposit mail sent 08:46 Nov 26, awaiting Dean SWAS (watch in place); boutique #11 + Mind 024 verified. Open for him: Visa SWE application (deadline Nov 30, agent asks again Nov 28), VibeStream latest-APK phone test, QuestFit clips decision, Japan list owned-items count."
@@ -4488,19 +4493,19 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-11-28",
-    "label": "Saturday, 28 Nov",
+    "date": "2026-11-29",
+    "label": "Sunday, 29 Nov",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
     "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
     "items": [
       {
-        "id": "nov28-focus-n3",
+        "id": "nov29-focus-n3",
         "projectId": "focus-n3",
         "source": "agent",
         "label": "Japanese N3 · Dec 13 retry",
-        "window": "Daily focus check-in · 28 Nov",
-        "target": "Day 13, redrawn plan: 80 new A with same-day matched B today, 36 tomorrow. 279 words behind the line, sprint ends Sunday night - only syncing plus starting today closes it. Reviews oldest-first.",
+        "window": "Daily focus check-in · 29 Nov",
+        "target": "Final sprint day 14 of 14: 36 new A with same-day matched B to close the redrawn plan; the plan line needs 359 in total, so it closes short unless syncs show otherwise. Sync the app first - four days of work may be sitting unsynced. Sprint ends tonight.",
         "status": "pending",
         "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar.",
         "impact_done": "",
@@ -7453,6 +7458,27 @@
           "target": "Friday session, 20:00-21:00. QuestFit app alternates A/B; report after the session.",
           "status": "pending",
           "progress_text": "Confirmed Nov 19 08:48: 'I am doing the gym plan.' Schedule from his own meal-prep documents. No workout self-report or app record for Friday 20:00-21:00. Fourth scheduled session in a row unreported (Mon, Wed, Fri x2).",
+          "impact_done": "",
+          "impact_skipped": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "label": "Saturday, 28 Nov",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
+      "items": [
+        {
+          "id": "nov28-focus-n3",
+          "projectId": "focus-n3",
+          "source": "agent",
+          "label": "Japanese N3 · Dec 13 retry",
+          "window": "Daily focus check-in · 28 Nov",
+          "target": "Day 13, redrawn plan: 80 new A with same-day matched B today, 36 tomorrow. 279 words behind the line, sprint ends Sunday night - only syncing plus starting today closes it. Reviews oldest-first.",
+          "status": "pending",
+          "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Day 13 missed on record, fourth straight day with nothing synced (last sync Nov 25 12:57; no app training entry for Nov 28). The line needs 359 with one day left, per the Nov 28 08:30 status. No reply to the Visa re-ask or the 21:00 summary offer. Nov 15 score: 81/180 vs 95 pass; reading 16/60 is the section under its bar.",
           "impact_done": "",
           "impact_skipped": ""
         }
