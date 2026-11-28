@@ -7,7 +7,7 @@
     "date": "2026-11-29T00:00:00+05:30",
     "dateLabel": "Updated 04:40 IST",
     "status": "29 Nov status sync",
-    "next": "NOW: Japanese N3 - Dec 13 retry, final sprint day 14 of 14 (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): 36 new words today closes the redrawn plan, but nothing has synced since Nov 25 - four days of work may be sitting unsynced, and the line needs 359. Sprint ends tonight; the plan for Dec 1-13 comes after. | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Nov 28 reports): boutique #13 and Mind 026 scheduled Saturday (no failure reported); Dean SWAS reply still watched (sent Nov 26 08:46); Infosys preference submitted (20 Dec, Chennai - seat and venue confirmation awaited, checkpoint Dec 17). Open for him: Visa SWE application (apply-by Nov 30, re-asked Nov 28, no reply), reading-plan go/no-go, VibeStream latest-APK test, QuestFit clips decision."
+    "next": "NOW: Japanese N3 - Dec 13 retry, final sprint day 14 of 14 (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): 36 new words today is the last scheduled quota - it does not close the 416-word goal: the last verified sync (Nov 25) left 395 non-reading words to go, so 36 today would still leave 359, and four days of work may be sitting unsynced. Reading-lesson words (R1-R9) start only after the 416 are cleared, not when the calendar ends. The Dec 1-13 plan comes next. | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Nov 28 reports): boutique #13 and Mind 026 scheduled Saturday (no failure reported); Dean SWAS reply still watched (sent Nov 26 08:46); Infosys preference submitted (20 Dec, Chennai - seat and venue confirmation awaited, checkpoint Dec 17). Open for him: Visa SWE application (apply-by Nov 30, re-asked Nov 28, no reply), reading-plan go/no-go, VibeStream latest-APK test, QuestFit clips decision."
   },
   "groups": [
     {
@@ -4505,7 +4505,7 @@
         "source": "agent",
         "label": "Japanese N3 · Dec 13 retry",
         "window": "Daily focus check-in · 29 Nov",
-        "target": "Final sprint day 14 of 14: 36 new A with same-day matched B to close the redrawn plan; the plan line needs 359 in total, so it closes short unless syncs show otherwise. Sync the app first - four days of work may be sitting unsynced. Sprint ends tonight.",
+        "target": "Final sprint day 14 of 14: 36 new A with same-day matched B, the last scheduled quota. The 416-word goal is not closed by it: the last verified sync (Nov 25) left 395 non-reading words to go, so 36 today still leaves 359 unless unsynced work (nothing since Nov 25) proves otherwise. Sync the app first. Reading-lesson words (R1-R9) start only after the 416 are cleared.",
         "status": "pending",
         "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar.",
         "impact_done": "",
