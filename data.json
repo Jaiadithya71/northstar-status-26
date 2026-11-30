@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-11-30T04:40:39+05:30",
-  "updatedLabel": "30 Nov 2026, 04:40 AM IST",
+  "updatedAt": "2026-11-30T12:59:22+05:30",
+  "updatedLabel": "30 Nov 2026, 12:59 PM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-11-30T00:00:00+05:30",
     "dateLabel": "Updated 04:40 IST",
     "status": "30 Nov status sync",
-    "next": "NOW: Japanese N3 - Dec 13 retry, post-sprint (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): the Nov 16-29 sprint closed Sunday with 395 words left at the last verified sync (Nov 25; five days unsynced) and about 2,800 reviews due. This week is reviews-first, oldest due first; the Dec 1-13 plan still needs drawing, reading lessons after the 416 clear. | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Nov 29 reports): boutique #14 and Mind 027 landed and verified; Japan packing list PDF built from his own 86-item list and saved to the Japan-Pre-Departure repo; India vs Japan pay report PDF delivered; NTT DATA LinkedIn comment and like removed at his request. Quiet watches: Dean SWAS refund mail (sent Nov 26), intern watch, iNihon (3 weeks). | CLOSED: Visa SWE application, let go Nov 29 20:31 (deadline today) - he can revive it. | OPEN FOR HIM: NTT DATA Associate Consultant application - he said 'not yet applied', nothing started without his word."
+    "next": "NOW: Japanese N3 - Dec 13 retry, post-sprint (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): the Nov 16-29 sprint closed Sunday, and the Nov 30 00:55 sync (first since Nov 25) shows 369 non-reading words left of the 416, with 26 new words to pair with B, then reviews oldest due first. No new-word quota until the Dec 1-13 plan is drawn; reading lessons (R1-R9) after the 416 clear. | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Nov 29 reports): boutique #14 and Mind 027 landed and verified; Japan packing list PDF built from his own 86-item list and saved to the Japan-Pre-Departure repo; India vs Japan pay report PDF delivered; NTT DATA LinkedIn comment and like removed at his request. Quiet watches: Dean SWAS refund mail (sent Nov 26), intern watch, iNihon (3 weeks). | CLOSED: Visa SWE application, let go Nov 29 20:31 (deadline today) - he can revive it. | OPEN FOR HIM: NTT DATA Associate Consultant application - he said 'not yet applied', nothing started without his word."
   },
   "groups": [
     {
@@ -4510,7 +4510,7 @@
         "source": "agent",
         "label": "Japanese N3 · Dec 13 retry",
         "window": "Daily focus check-in · 30 Nov",
-        "target": "Sprint closed Nov 29; the Nov 16-29 plan left 395 words (last verified sync Nov 25, unsynced work unknown) and about 2,800 reviews are due. Today starts with reviews, oldest due first (his coach's close-out, Nov 29 22:12). Sync the app first so the count is real. No new-word quota until the Dec 1-13 plan is drawn.",
+        "target": "Per the Nov 30 00:55 sync (first since Nov 25): 369 non-reading words left of the 416; 26 new words to pair with B today, then reviews oldest due first. No new-word quota until the Dec 1-13 plan is drawn. Sync the app so the count stays real.",
         "status": "pending",
         "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar.",
         "impact_done": "",
