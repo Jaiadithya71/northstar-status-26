@@ -8892,12 +8892,12 @@
         "date": "2026-11-30",
         "track": "japanese",
         "status": "done",
-        "minutes": 7,
-        "reviewsDone": 64,
+        "minutes": 13,
+        "reviewsDone": 114,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 37,
-          "sessions": 1,
+          "uniqueItems": 74,
+          "sessions": 2,
           "chapters": [
             "Part 1: Topics",
             "Part 2: Characteristics"
@@ -8918,7 +8918,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-11-30",
-        "checked_at": "2026-11-29T19:25:14.258Z"
+        "checked_at": "2026-11-30T02:11:25.305Z"
       }
     ],
     "contests": [
@@ -18847,6 +18847,39 @@
         "source": "N3 app daily aggregate, 2026-11-25",
         "checked_at": "2026-11-25T07:27:27.037Z",
         "replacedAt": "2026-11-25T07:27:30.606Z"
+      },
+      {
+        "date": "2026-11-30",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 7,
+        "reviewsDone": 64,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 37,
+          "sessions": 1,
+          "chapters": [
+            "Part 1: Topics",
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C01: Part 2 Chapter 1: Native Japanese Verbs (Wago)",
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T03: Daily Life 1: Daily Routine & Housework",
+            "T04: Daily Life 2: Food and Dining",
+            "T05: Daily Life 3: Housing and Town",
+            "T07: Hospital",
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T15: Society 1: Incidents & Accidents",
+            "T16: Society 2: Politics and Economy",
+            "T22: Reading Words 1",
+            "T26: Reading Words 5",
+            "T51: Kanji with Two or More Kunyomi Readings"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-11-30",
+        "checked_at": "2026-11-29T19:25:14.258Z",
+        "replacedAt": "2026-11-30T02:11:25.305Z"
       }
     ]
   }
