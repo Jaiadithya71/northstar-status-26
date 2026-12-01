@@ -8951,12 +8951,12 @@
         "date": "2026-12-01",
         "track": "japanese",
         "status": "done",
-        "minutes": 8,
-        "reviewsDone": 102,
+        "minutes": 10,
+        "reviewsDone": 128,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 59,
-          "sessions": 3,
+          "uniqueItems": 81,
+          "sessions": 4,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -8973,7 +8973,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-01",
-        "checked_at": "2026-12-01T02:39:51.436Z"
+        "checked_at": "2026-12-01T02:42:21.760Z"
       }
     ],
     "contests": [
@@ -19081,6 +19081,35 @@
         "source": "N3 app daily aggregate, 2026-12-01",
         "checked_at": "2026-12-01T02:38:30.400Z",
         "replacedAt": "2026-12-01T02:39:51.436Z"
+      },
+      {
+        "date": "2026-12-01",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 8,
+        "reviewsDone": 102,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 59,
+          "sessions": 3,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T10: Hobbies and Travel 3: Travel",
+            "T13: Work 1: Jobs & Work",
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T17: Events and Religion",
+            "T21: Time",
+            "T27: Reading Words 6",
+            "T29: Reading Words 8",
+            "T52: Kanji with a Second Onyomi Reading"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-01",
+        "checked_at": "2026-12-01T02:39:51.436Z",
+        "replacedAt": "2026-12-01T02:42:21.760Z"
       }
     ]
   }
