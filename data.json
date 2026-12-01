@@ -1,7 +1,7 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-01T10:49:25+05:30",
-  "updatedLabel": "1 Dec 2026, 10:49 AM IST",
+  "updatedAt": "2026-12-01T18:10:37+05:30",
+  "updatedLabel": "1 Dec 2026, 06:10 PM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-12-01T23:30:00+05:30",
@@ -4047,9 +4047,14 @@
           "name": "VibeStream music app",
           "state": "waiting",
           "status": "Nov 4: v1.2.0 released and delivered 19:17 (commit 3cf54ce) - 53 regression + 5 Android playback tests pass; discovery/local cache and position-preserving recovery. No claim that actual phone/carrier stalls are fixed; no quality downgrade, no bulk download. Earlier: Nov 3: v1.1.4 released, queue reconnect / Next repair qualified by 43 JVM/Home tests + 3 Android emulator playback tests. New picks refresh pill visually checked. APK signature matches v1.1.3 for in-place update. Actual phone streaming latency is not measured; automatic song identification remains separately parked/blocked.",
-          "next": "Install v1.1.4 over existing app without uninstalling or clearing data. If the old bug already lost its transient queue, tap the intended mix/playlist once to re-establish it. Phone-level queue/latency feedback still pending; no instant-streaming promise. Automatic song identification remains paused.",
+          "next": "Install v1.1.4 over existing app without uninstalling or clearing data. If the old bug already lost its transient queue, tap the intended mix/playlist once to re-establish it. Phone-level queue/latency feedback still pending; no instant-streaming promise. Automatic song identification remains paused. | FEATURE QUEUED, NOT BUILT (his request Dec 1 18:10): cancel a mistakenly started in-progress download inside the app. He asked for it to be built, not for workaround steps. Separate from the diagnostics-sync build (v1.3.1) already in progress.",
           "focusProject": false,
           "dailyLog": [
+            {
+              "at": "2026-12-01T18:10:37+05:30",
+              "source": "Agent · feature request (Dec 1 18:10)",
+              "text": "Feature requested by him, status QUEUED / NOT BUILT: a way to cancel an in-progress download that was started by mistake (he sent a screenshot at 18:09 showing no visible cancel control). When asked, he said no workaround is needed and to record it as a function to build. No design or implementation approved yet. Separate from the diagnostics-sync upgrade (v1.3.1), which is already being built."
+            },
             {
               "at": "2026-11-04T19:22:00+05:30",
               "source": "Agent · release relay",
