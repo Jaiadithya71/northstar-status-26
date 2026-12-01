@@ -8961,12 +8961,12 @@
         "date": "2026-12-01",
         "track": "japanese",
         "status": "done",
-        "minutes": 37,
-        "reviewsDone": 278,
+        "minutes": 39,
+        "reviewsDone": 306,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 128,
-          "sessions": 14,
+          "sessions": 15,
           "chapters": [
             "Part 1: Topics",
             "Part 2: Characteristics"
@@ -8990,7 +8990,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-01",
-        "checked_at": "2026-12-01T15:05:55.009Z"
+        "checked_at": "2026-12-01T15:08:35.806Z"
       }
     ],
     "contests": [
@@ -19414,6 +19414,42 @@
         "source": "N3 app daily aggregate, 2026-12-01",
         "checked_at": "2026-12-01T15:02:16.786Z",
         "replacedAt": "2026-12-01T15:05:55.009Z"
+      },
+      {
+        "date": "2026-12-01",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 37,
+        "reviewsDone": 278,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 128,
+          "sessions": 14,
+          "chapters": [
+            "Part 1: Topics",
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C02: Part 2 Chapter 2: Sino-Japanese Verbs (Kango)",
+            "C06: Part 2 Chapter 6: Easily Confused Words",
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T03: Daily Life 1: Daily Routine & Housework",
+            "T10: Hobbies and Travel 3: Travel",
+            "T13: Work 1: Jobs & Work",
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T16: Society 2: Politics and Economy",
+            "T17: Events and Religion",
+            "T21: Time",
+            "T25: Reading Words 4",
+            "T27: Reading Words 6",
+            "T29: Reading Words 8",
+            "T52: Kanji with a Second Onyomi Reading",
+            "T53: New Kanji with Two Onyomi Readings"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-01",
+        "checked_at": "2026-12-01T15:05:55.009Z",
+        "replacedAt": "2026-12-01T15:08:35.806Z"
       }
     ]
   }
