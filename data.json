@@ -8952,15 +8952,17 @@
         "track": "japanese",
         "status": "done",
         "minutes": 10,
-        "reviewsDone": 128,
+        "reviewsDone": 129,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 81,
-          "sessions": 4,
+          "uniqueItems": 82,
+          "sessions": 5,
           "chapters": [
-            "Part 1: Topics"
+            "Part 1: Topics",
+            "Part 2: Characteristics"
           ],
           "units": [
+            "C02: Part 2 Chapter 2: Sino-Japanese Verbs (Kango)",
             "T01: Human Relations 1: Family, Friends, Personality",
             "T10: Hobbies and Travel 3: Travel",
             "T13: Work 1: Jobs & Work",
@@ -8973,7 +8975,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-01",
-        "checked_at": "2026-12-01T02:42:21.760Z"
+        "checked_at": "2026-12-01T02:45:32.355Z"
       }
     ],
     "contests": [
@@ -19110,6 +19112,35 @@
         "source": "N3 app daily aggregate, 2026-12-01",
         "checked_at": "2026-12-01T02:39:51.436Z",
         "replacedAt": "2026-12-01T02:42:21.760Z"
+      },
+      {
+        "date": "2026-12-01",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 10,
+        "reviewsDone": 128,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 81,
+          "sessions": 4,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T10: Hobbies and Travel 3: Travel",
+            "T13: Work 1: Jobs & Work",
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T17: Events and Religion",
+            "T21: Time",
+            "T27: Reading Words 6",
+            "T29: Reading Words 8",
+            "T52: Kanji with a Second Onyomi Reading"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-01",
+        "checked_at": "2026-12-01T02:42:21.760Z",
+        "replacedAt": "2026-12-01T02:45:32.355Z"
       }
     ]
   }
