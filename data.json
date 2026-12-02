@@ -9046,17 +9046,21 @@
         "date": "2026-12-02",
         "track": "japanese",
         "status": "done",
-        "minutes": 54,
-        "reviewsDone": 383,
+        "minutes": 65,
+        "reviewsDone": 454,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 97,
-          "sessions": 5,
-          "chapters": [],
-          "units": []
+          "uniqueItems": 133,
+          "sessions": 6,
+          "chapters": [
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C04: Part 2 Chapter 4: Adverbs"
+          ]
         },
         "source": "N3 app daily aggregate, 2026-12-02",
-        "checked_at": "2026-12-02T12:56:30.970Z"
+        "checked_at": "2026-12-02T13:08:50.611Z"
       }
     ],
     "contests": [
@@ -19866,6 +19870,23 @@
         "source": "N3 app daily aggregate, 2026-12-02",
         "checked_at": "2026-12-02T12:46:29.797Z",
         "replacedAt": "2026-12-02T12:56:30.970Z"
+      },
+      {
+        "date": "2026-12-02",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 54,
+        "reviewsDone": 383,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 97,
+          "sessions": 5,
+          "chapters": [],
+          "units": []
+        },
+        "source": "N3 app daily aggregate, 2026-12-02",
+        "checked_at": "2026-12-02T12:56:30.970Z",
+        "replacedAt": "2026-12-02T13:08:50.611Z"
       }
     ]
   }
