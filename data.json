@@ -9046,17 +9046,17 @@
         "date": "2026-12-02",
         "track": "japanese",
         "status": "done",
-        "minutes": 47,
-        "reviewsDone": 316,
+        "minutes": 54,
+        "reviewsDone": 383,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 97,
-          "sessions": 4,
+          "sessions": 5,
           "chapters": [],
           "units": []
         },
         "source": "N3 app daily aggregate, 2026-12-02",
-        "checked_at": "2026-12-02T12:46:29.797Z"
+        "checked_at": "2026-12-02T12:56:30.970Z"
       }
     ],
     "contests": [
@@ -19849,6 +19849,23 @@
         "source": "N3 app daily aggregate, 2026-12-02",
         "checked_at": "2026-12-02T03:27:49.632Z",
         "replacedAt": "2026-12-02T12:46:29.797Z"
+      },
+      {
+        "date": "2026-12-02",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 47,
+        "reviewsDone": 316,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 97,
+          "sessions": 4,
+          "chapters": [],
+          "units": []
+        },
+        "source": "N3 app daily aggregate, 2026-12-02",
+        "checked_at": "2026-12-02T12:46:29.797Z",
+        "replacedAt": "2026-12-02T12:56:30.970Z"
       }
     ]
   }
