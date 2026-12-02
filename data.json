@@ -1,7 +1,7 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-03T04:40:35+05:30",
-  "updatedLabel": "3 Dec 2026, 04:40 AM IST",
+  "updatedAt": "2026-12-03T04:41:52+05:30",
+  "updatedLabel": "3 Dec 2026, 04:41 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-12-03T23:30:00+05:30",
@@ -4521,15 +4521,35 @@
         {
           "id": "dec02-clipping-side-hustle",
           "name": "Paid clipping side hustle (Content Rewards)",
-          "state": "parked",
-          "status": "Added Dec 2 from an AI Daily episode on content clipping. Free creator signup; cut campaign-provided clips into their templates and post on his own TikTok/IG/YouTube; paid per 1,000 views (median about $1.00; 10% creator fee; first payout about 2 weeks via Whop). Nothing started.",
+          "state": "active",
+          "status": "Dec 2 evening: Content Rewards account created on the 71 Gmail; Rally Cuts YouTube channel created and connected; 3 campaigns joined (Canadian Pickleball League, L3VEL3, Boxabl). Rules read: none pays an Indian-audience channel as is (pickleball needs a 30-day-old account and 50% US/Canada audience; L3VEL3 does not pay India/Pakistan/Bangladesh views; Boxabl needs 40% US/UK/Canada/Australia). Test running: 3 Boxabl Shorts public on Rally Cuts. No payout or KYC set up, zero spend.",
           "detail": "Creator side can run without him after one-time setup: account approvals plus a payout method. India payout on Whop is unverified. Brand side needs a $1,000+ budget, parked for his decision. The mass-account version carries ban risk and needs his explicit go.",
-          "next": "Waiting for his decision. No signup, account, posting or spend without his word. Open checks: India payout on Whop; whether to do the brand side.",
+          "next": "Country-split read on Fri Dec 4 21:30 (a new channel may have too few views by then). If mostly US, scale; otherwise reassess. No payout/KYC, spend or mass-account version without his word.",
           "dailyLog": [
+            {
+              "at": "2026-12-03T04:41:52+05:30",
+              "source": "Agent · side hustle progress (Dec 2 evening)",
+              "text": "Signed up to Content Rewards with the 71 Gmail (name and phone entered with his OK, updates off, Terms accepted). Created Rally Cuts on that Google account and connected it read-only. Joined 3 campaigns: Canadian Pickleball League, L3VEL3, Boxabl. All three have audience-country rules that an Indian-audience channel may fail. He asked to keep it active and run a small test: 3 Boxabl Shorts posted on Rally Cuts, all public after one draft was fixed at 22:39. Country split to be read Fri Dec 4 21:30. No payout or ID check set up, zero spend. Backlog only, not on My Day."
+            },
             {
               "at": "2026-12-02T19:28:28+05:30",
               "source": "Agent · side hustle request (Dec 2 19:01)",
               "text": "He asked to add this side hustle to the backlog. Summary: paid clipping via Content Rewards, from an AI Daily episode on content clipping. Free creator signup, templates and clips provided by campaigns, paid per 1,000 views (median about $1.00, 10% creator fee, first payout about 2 weeks via Whop). Creator side can run without him after one-time setup (account approvals plus payout method; India payout on Whop unverified). Brand side needs $1,000+ budget, parked for his decision. Mass-account version carries ban risk and needs his explicit go. Backlog only; N3 focus unchanged."
+            }
+          ]
+        },
+        {
+          "id": "dec03-gowri-planner-business",
+          "name": "Gowri planner business (Gumroad + Pinterest)",
+          "state": "active",
+          "status": "Dec 2 night: his mother Gowri is starting a digital products business (printable PDF planners sold to the US on Gumroad, promoted on Pinterest; goal Rs 10,000 a month, no guarantee). Connected through both Instincts. He is in on the tech side. Agreed so far: Gumroad in his name with payouts to his bank; income split decided later; his hours: none for now; her side makes the videos and they are posted on his accounts without his review for now; her promo videos go on a new separate channel on his account (not Rally Cuts); planners stay the first project.",
+          "detail": "Her plan: Savings Challenge planner done; next Budget Planner, Debt Tracker, Bill Tracker, then bundles; daily Pinterest pins; first sales around month 3. Her roadmap PDF came through her Instinct. Her side also tests other side hustles by posting through his existing channels, and new channels can be made if needed.",
+          "next": "First-videos check around Dec 10. Create the new separate channel when her first videos are ready. Nothing else agreed; no commitments of his time.",
+          "dailyLog": [
+            {
+              "at": "2026-12-03T04:41:52+05:30",
+              "source": "Agent · Gowri connection (Dec 2 night)",
+              "text": "Gowri accepted the connection at 23:35 Dec 2. Her Instinct shared her planner business plan and roadmap. He said yes to the tech side, Gumroad in his name, split later, no hours for now, her videos posted on his accounts without his review for now, and the blueprint of her testing side hustles through his channels. My call, told to his Instinct side: her videos go on a separate new channel so Rally Cuts stays clean for the clip test. Backlog only, not on My Day."
             }
           ]
         }
