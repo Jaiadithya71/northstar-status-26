@@ -9062,11 +9062,11 @@
         "track": "japanese",
         "status": "done",
         "minutes": 95,
-        "reviewsDone": 690,
+        "reviewsDone": 691,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 205,
-          "sessions": 11,
+          "sessions": 12,
           "chapters": [
             "Part 1: Topics",
             "Part 2: Characteristics"
@@ -9078,7 +9078,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-02",
-        "checked_at": "2026-12-02T14:54:38.900Z"
+        "checked_at": "2026-12-02T14:55:00.238Z"
       }
     ],
     "contests": [
@@ -20014,6 +20014,30 @@
         "source": "N3 app daily aggregate, 2026-12-02",
         "checked_at": "2026-12-02T14:54:32.255Z",
         "replacedAt": "2026-12-02T14:54:38.900Z"
+      },
+      {
+        "date": "2026-12-02",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 95,
+        "reviewsDone": 690,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 205,
+          "sessions": 11,
+          "chapters": [
+            "Part 1: Topics",
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C01: Part 2 Chapter 1: Native Japanese Verbs (Wago)",
+            "C04: Part 2 Chapter 4: Adverbs",
+            "T01: Human Relations 1: Family, Friends, Personality"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-02",
+        "checked_at": "2026-12-02T14:54:38.900Z",
+        "replacedAt": "2026-12-02T14:55:00.238Z"
       }
     ]
   }
