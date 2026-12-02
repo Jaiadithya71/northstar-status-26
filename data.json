@@ -1,7 +1,7 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-02T13:02:09+05:30",
-  "updatedLabel": "2 Dec 2026, 01:02 PM IST",
+  "updatedAt": "2026-12-02T19:28:28+05:30",
+  "updatedLabel": "2 Dec 2026, 07:28 PM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-12-02T23:30:00+05:30",
@@ -4510,6 +4510,21 @@
               "at": "2026-10-26T05:01:00+05:30",
               "source": "Agent · wrap-up",
               "text": "Oct 26: 51 old deployment builds/artifacts deleted from the one Horoscope project; quota unconfirmed, morning check pending."
+            }
+          ]
+        },
+        {
+          "id": "dec02-clipping-side-hustle",
+          "name": "Paid clipping side hustle (Content Rewards)",
+          "state": "parked",
+          "status": "Added Dec 2 from an AI Daily episode on content clipping. Free creator signup; cut campaign-provided clips into their templates and post on his own TikTok/IG/YouTube; paid per 1,000 views (median about $1.00; 10% creator fee; first payout about 2 weeks via Whop). Nothing started.",
+          "detail": "Creator side can run without him after one-time setup: account approvals plus a payout method. India payout on Whop is unverified. Brand side needs a $1,000+ budget, parked for his decision. The mass-account version carries ban risk and needs his explicit go.",
+          "next": "Waiting for his decision. No signup, account, posting or spend without his word. Open checks: India payout on Whop; whether to do the brand side.",
+          "dailyLog": [
+            {
+              "at": "2026-12-02T19:28:28+05:30",
+              "source": "Agent · side hustle request (Dec 2 19:01)",
+              "text": "He asked to add this side hustle to the backlog. Summary: paid clipping via Content Rewards, from an AI Daily episode on content clipping. Free creator signup, templates and clips provided by campaigns, paid per 1,000 views (median about $1.00, 10% creator fee, first payout about 2 weeks via Whop). Creator side can run without him after one-time setup (account approvals plus payout method; India payout on Whop unverified). Brand side needs $1,000+ budget, parked for his decision. Mass-account version carries ban risk and needs his explicit go. Backlog only; N3 focus unchanged."
             }
           ]
         }
