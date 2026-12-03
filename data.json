@@ -9130,22 +9130,23 @@
         "date": "2026-12-03",
         "track": "japanese",
         "status": "done",
-        "minutes": 17,
-        "reviewsDone": 93,
+        "minutes": 26,
+        "reviewsDone": 153,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 74,
-          "sessions": 3,
+          "uniqueItems": 118,
+          "sessions": 4,
           "chapters": [
             "Part 1: Topics"
           ],
           "units": [
             "T01: Human Relations 1: Family, Friends, Personality",
-            "T02: Human Relations 2: Relationships and Feelings"
+            "T02: Human Relations 2: Relationships and Feelings",
+            "T03: Daily Life 1: Daily Routine & Housework"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-03",
-        "checked_at": "2026-12-03T02:35:13.313Z"
+        "checked_at": "2026-12-03T02:46:10.168Z"
       }
     ],
     "contests": [
@@ -20148,6 +20149,28 @@
         "source": "N3 app daily aggregate, 2026-12-03",
         "checked_at": "2026-12-03T02:33:43.452Z",
         "replacedAt": "2026-12-03T02:35:13.313Z"
+      },
+      {
+        "date": "2026-12-03",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 17,
+        "reviewsDone": 93,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 74,
+          "sessions": 3,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T02: Human Relations 2: Relationships and Feelings"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-03",
+        "checked_at": "2026-12-03T02:35:13.313Z",
+        "replacedAt": "2026-12-03T02:46:10.168Z"
       }
     ]
   }
