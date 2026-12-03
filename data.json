@@ -9150,6 +9150,27 @@
         },
         "source": "N3 app daily aggregate, 2026-12-03",
         "checked_at": "2026-12-03T18:35:17.281Z"
+      },
+      {
+        "date": "2026-12-04",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 7,
+        "reviewsDone": 88,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 62,
+          "sessions": 1,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T06: Beauty and Health",
+            "T07: Hospital"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-04",
+        "checked_at": "2026-12-03T18:43:04.198Z"
       }
     ],
     "contests": [
