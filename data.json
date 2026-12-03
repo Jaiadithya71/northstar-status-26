@@ -9130,12 +9130,12 @@
         "date": "2026-12-03",
         "track": "japanese",
         "status": "done",
-        "minutes": 26,
-        "reviewsDone": 153,
+        "minutes": 29,
+        "reviewsDone": 157,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 118,
-          "sessions": 4,
+          "sessions": 5,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9146,7 +9146,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-03",
-        "checked_at": "2026-12-03T02:46:10.168Z"
+        "checked_at": "2026-12-03T02:51:47.177Z"
       }
     ],
     "contests": [
@@ -20171,6 +20171,29 @@
         "source": "N3 app daily aggregate, 2026-12-03",
         "checked_at": "2026-12-03T02:35:13.313Z",
         "replacedAt": "2026-12-03T02:46:10.168Z"
+      },
+      {
+        "date": "2026-12-03",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 26,
+        "reviewsDone": 153,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 118,
+          "sessions": 4,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T02: Human Relations 2: Relationships and Feelings",
+            "T03: Daily Life 1: Daily Routine & Housework"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-03",
+        "checked_at": "2026-12-03T02:46:10.168Z",
+        "replacedAt": "2026-12-03T02:51:47.177Z"
       }
     ]
   }
