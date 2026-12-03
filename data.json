@@ -9130,12 +9130,12 @@
         "date": "2026-12-03",
         "track": "japanese",
         "status": "done",
-        "minutes": 311,
-        "reviewsDone": 369,
+        "minutes": 320,
+        "reviewsDone": 398,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 206,
-          "sessions": 10,
+          "uniqueItems": 247,
+          "sessions": 11,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9144,11 +9144,12 @@
             "T02: Human Relations 2: Relationships and Feelings",
             "T03: Daily Life 1: Daily Routine & Housework",
             "T04: Daily Life 2: Food and Dining",
-            "T05: Daily Life 3: Housing and Town"
+            "T05: Daily Life 3: Housing and Town",
+            "T06: Beauty and Health"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-03",
-        "checked_at": "2026-12-03T18:23:23.431Z"
+        "checked_at": "2026-12-03T18:35:17.281Z"
       }
     ],
     "contests": [
@@ -20317,6 +20318,31 @@
         "source": "N3 app daily aggregate, 2026-12-03",
         "checked_at": "2026-12-03T13:57:25.647Z",
         "replacedAt": "2026-12-03T18:23:23.431Z"
+      },
+      {
+        "date": "2026-12-03",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 311,
+        "reviewsDone": 369,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 206,
+          "sessions": 10,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T02: Human Relations 2: Relationships and Feelings",
+            "T03: Daily Life 1: Daily Routine & Housework",
+            "T04: Daily Life 2: Food and Dining",
+            "T05: Daily Life 3: Housing and Town"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-03",
+        "checked_at": "2026-12-03T18:23:23.431Z",
+        "replacedAt": "2026-12-03T18:35:17.281Z"
       }
     ]
   }
