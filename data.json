@@ -9218,12 +9218,12 @@
         "date": "2026-12-05",
         "track": "japanese",
         "status": "done",
-        "minutes": 5,
-        "reviewsDone": 50,
+        "minutes": 6,
+        "reviewsDone": 59,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 42,
-          "sessions": 1,
+          "uniqueItems": 49,
+          "sessions": 2,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9232,7 +9232,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-05",
-        "checked_at": "2026-12-04T18:38:24.755Z"
+        "checked_at": "2026-12-04T18:39:27.642Z"
       }
     ],
     "contests": [
@@ -20615,6 +20615,27 @@
         "source": "N3 app daily aggregate, 2026-12-04",
         "checked_at": "2026-12-04T02:57:22.817Z",
         "replacedAt": "2026-12-04T03:03:16.098Z"
+      },
+      {
+        "date": "2026-12-05",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 5,
+        "reviewsDone": 50,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 42,
+          "sessions": 1,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T09: Hobbies and Travel 2: Fashion"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-05",
+        "checked_at": "2026-12-04T18:38:24.755Z",
+        "replacedAt": "2026-12-04T18:39:27.642Z"
       }
     ]
   }
