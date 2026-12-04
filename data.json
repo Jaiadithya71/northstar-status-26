@@ -9193,12 +9193,12 @@
         "date": "2026-12-04",
         "track": "japanese",
         "status": "done",
-        "minutes": 27,
-        "reviewsDone": 234,
+        "minutes": 31,
+        "reviewsDone": 263,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 118,
-          "sessions": 4,
+          "sessions": 5,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9209,7 +9209,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-04",
-        "checked_at": "2026-12-04T02:27:43.998Z"
+        "checked_at": "2026-12-04T02:31:09.515Z"
       }
     ],
     "contests": [
@@ -20471,6 +20471,29 @@
         "source": "N3 app daily aggregate, 2026-12-04",
         "checked_at": "2026-12-04T02:20:08.147Z",
         "replacedAt": "2026-12-04T02:27:43.998Z"
+      },
+      {
+        "date": "2026-12-04",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 27,
+        "reviewsDone": 234,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 118,
+          "sessions": 4,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T04: Daily Life 2: Food and Dining",
+            "T06: Beauty and Health",
+            "T07: Hospital"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-04",
+        "checked_at": "2026-12-04T02:27:43.998Z",
+        "replacedAt": "2026-12-04T02:31:09.515Z"
       }
     ]
   }
