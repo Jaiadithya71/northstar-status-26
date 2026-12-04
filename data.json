@@ -9193,12 +9193,12 @@
         "date": "2026-12-04",
         "track": "japanese",
         "status": "done",
-        "minutes": 48,
-        "reviewsDone": 350,
+        "minutes": 52,
+        "reviewsDone": 378,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 169,
-          "sessions": 7,
+          "sessions": 8,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9211,7 +9211,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-04",
-        "checked_at": "2026-12-04T02:49:27.192Z"
+        "checked_at": "2026-12-04T02:53:25.169Z"
       }
     ],
     "contests": [
@@ -20519,6 +20519,31 @@
         "source": "N3 app daily aggregate, 2026-12-04",
         "checked_at": "2026-12-04T02:31:09.515Z",
         "replacedAt": "2026-12-04T02:49:27.192Z"
+      },
+      {
+        "date": "2026-12-04",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 48,
+        "reviewsDone": 350,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 169,
+          "sessions": 7,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T04: Daily Life 2: Food and Dining",
+            "T06: Beauty and Health",
+            "T07: Hospital",
+            "T08: Hobbies and Travel 1: Sports and Arts"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-04",
+        "checked_at": "2026-12-04T02:49:27.192Z",
+        "replacedAt": "2026-12-04T02:53:25.169Z"
       }
     ]
   }
