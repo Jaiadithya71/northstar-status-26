@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-04T04:45:00+05:30",
-  "updatedLabel": "4 Dec 2026, 04:45 AM IST",
+  "updatedAt": "2026-12-05T04:45:00+05:30",
+  "updatedLabel": "5 Dec 2026, 04:45 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
-    "date": "2026-12-04T23:30:00+05:30",
+    "date": "2026-12-05T23:30:00+05:30",
     "dateLabel": "Updated 04:45 IST",
-    "status": "04 Dec class-pace plan",
-    "next": "NOW: Japanese N3 - Dec 13 retry, 9 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): class-pace plan set Dec 1 (class finishes vocabulary by Sun Dec 6, revision exams from Mon Dec 7): non-reading vocabulary only. Dec 3 (tracker night check 21:47, snapshot not live): 0 new words vs the 56 target, 56 owed; evening review rounds on lessons 1, 2, 4 and 5 (lesson 2 retry passed 87%, lesson 5 85%); B reviews oldest due first, 1,531 B + 1,361 A due; kanji K1-K25 complete in A and B. Today: 77 new words to return to the plan line with same-day B pairing; B on Dec 2's 58 still unreported; then oldest-due reviews. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 3 reports): N3 app Review-again rule change live (only Again saves; Hard saves only for hard-section words; site-verified); stock trading bot retired (Render suspended, market-wake cron off, EOD mails stopped); VibeStream diagnostic sync working again (78 plays read Nov 26-Dec 3, finish rate up); boutique #15 and Mind 028 landed and verified (021-028 run complete); Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern. | OPEN FOR HIM: NTT DATA application (nothing started without his word); Mind 031 AI-use answer not set in Studio (9 PM summary, unanswered); one-time clear of lesson 4's old 45-word Review Again box offered, unanswered."
+    "status": "05 Dec class-pace plan",
+    "next": "NOW: Japanese N3 - Dec 13 retry, 8 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): class-pace plan set Dec 1 (class finishes vocabulary by Sun Dec 6, revision exams from Mon Dec 7): non-reading vocabulary only. Dec 4 (Gist sync 20:34 and night check 23:09, snapshot not live): 0 new words vs the 77 needed, second straight zero day; 191 new words left for Sunday; B reviews 1,587 untouched; kanji K1-K25 complete in A and B. He said 21:21 he is dropping the Tamil video gig and concentrating on Japanese learning alone. Today: 96 new words so Sunday can finish, with same-day B pairing; B on Dec 2's 58 still unreported; then oldest-due B reviews. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 4 reports): Mind 031 and 032 AI-use set Yes in Studio (his S 21:51, verified); thirdwave attendance tracker built, then taken down and the Vercel project deleted at his request (private copy kept); Tamil lip-sync test clip delivered (Wav2Lip, personal/research licence only - client gig dropped by him); boutique #15 and Mind 028 landed and verified (021-028 run complete); Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern. | OPEN FOR HIM: NTT DATA application (nothing started without his word); one-time clear of lesson 4's old 45-word Review Again box offered, unanswered."
   },
   "groups": [
     {
@@ -3315,6 +3315,11 @@
           "next": "Run the daily sprint target: 75 new A words with same-day matched B plus 19 carryover B, reviews oldest-first at home; record practice and review taps; confirm the Nov 15 result when published.",
           "dailyLog": [
             {
+              "at": "2026-12-05T04:42:00+05:30",
+              "source": "Agent · rollover (Dec 5 header rewrite)",
+              "text": "Superseded Dec 4 header text, kept verbatim: NOW: Japanese N3 - Dec 13 retry, 9 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): class-pace plan set Dec 1 (class finishes vocabulary by Sun Dec 6, revision exams from Mon Dec 7): non-reading vocabulary only. Dec 3 (tracker night check 21:47, snapshot not live): 0 new words vs the 56 target, 56 owed; evening review rounds on lessons 1, 2, 4 and 5 (lesson 2 retry passed 87%, lesson 5 85%); B reviews oldest due first, 1,531 B + 1,361 A due; kanji K1-K25 complete in A and B. Today: 77 new words to return to the plan line with same-day B pairing; B on Dec 2's 58 still unreported; then oldest-due reviews. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 3 reports): N3 app Review-again rule change live (only Again saves; Hard saves only for hard-section words; site-verified); stock trading bot retired (Render suspended, market-wake cron off, EOD mails stopped); VibeStream diagnostic sync working again (78 plays read Nov 26-Dec 3, finish rate up); boutique #15 and Mind 028 landed and verified (021-028 run complete); Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern. | OPEN FOR HIM: NTT DATA application (nothing started without his word); Mind 031 AI-use answer not set in Studio (9 PM summary, unanswered); one-time clear of lesson 4's old 45-word Review Again box offered, unanswered."
+            },
+            {
               "at": "2026-12-04T04:42:00+05:30",
               "source": "Agent · rollover (Dec 4 header rewrite)",
               "text": "Superseded Dec 3 header text, kept verbatim: NOW: Japanese N3 - Dec 13 retry, 10 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): class-pace plan set Dec 1 (class finishes vocabulary by Sun Dec 6, revision exams from Mon Dec 7): non-reading vocabulary only. Dec 2 (coach, snapshot not live): 58 new words vs 56 target; A 191 unseen at 20:14; B on the 58 words unpaired at 21:00 (70 B unpaired in all); about 2,830 reviews due; kanji K1-K25 complete in A and B, kanji test 18/20. Today: 56 new words, B on Dec 2's 58 first, then oldest-due reviews. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Nov 30 reports): N3 app upgrades live (Play-switch fix, background audio save, furigana + romaji - desktop-tested only); boutique #15 and Mind 028 landed and verified (021-028 run complete); Dean SWAS follow-up sent 16:00 Nov 30, reply watch in place (next check Dec 3). | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern. | OPEN FOR HIM: NTT DATA application (nothing started without his word)."
@@ -4563,33 +4568,21 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-12-04",
-    "label": "Friday, 04 Dec",
+    "date": "2026-12-05",
+    "label": "Saturday, 05 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
     "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
     "items": [
       {
-        "id": "dec04-focus-n3",
+        "id": "dec05-focus-n3",
         "projectId": "focus-n3",
         "source": "agent",
         "label": "Japanese N3 · Dec 13 retry",
-        "window": "Daily focus check-in · 04 Dec",
-        "target": "Class pace, vocabulary only (vocabulary done by Sun Dec 6, revision exams from Mon Dec 7): 77 new words today to return to the plan line (0 of 56 done Dec 3, per the 21:47 tracker night check), with same-day B pairing on them. B pairing on Dec 2's 58 new words still unreported (0 paired at 21:00 Dec 2; 70 B unpaired in all). Then oldest-due reviews in a separate block (1,531 B + 1,361 A due at 21:47 Dec 3, snapshot not live). Kanji B is complete (K1-K25, per the 21:00 Dec 2 summary). New words do not count as cleared without B pairing. Reading words (365) excluded.",
+        "window": "Daily focus check-in · 05 Dec",
+        "target": "Class pace, vocabulary only (vocabulary done by Sun Dec 6, revision exams from Mon Dec 7): 96 new words today so Sunday can finish the 191 left (night check 23:09 Dec 4), with same-day B pairing on them. B pairing on Dec 2's 58 new words still unreported (0 paired at 21:00 Dec 2; 70 B unpaired in all). Then oldest-due reviews in a separate block (1,587 B due at 23:09 Dec 4, snapshot not live). Kanji B is complete (K1-K25, per the 21:00 Dec 2 summary). New words do not count as cleared without B pairing. Reading words (365) excluded.",
         "status": "pending",
-        "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 3: 0 new words vs the 56 target (21:47 tracker night check); evening review rounds only (lessons 1, 2, 4, 5; lesson 2 retry 87%, lesson 5 85%).",
-        "impact_done": "",
-        "impact_skipped": ""
-      },
-      {
-        "id": "dec04-gym",
-        "projectId": "gym",
-        "source": "user",
-        "label": "Gym (QuestFit-guided A/B)",
-        "window": "20:00-21:00 · Mon/Wed/Fri (his own schedule)",
-        "target": "Friday session, 20:00-21:00. QuestFit app alternates A/B; report after the session.",
-        "status": "pending",
-        "progress_text": "Confirmed Nov 19 08:48: 'I am doing the gym plan.' Schedule from his own meal-prep documents. Every scheduled session since Nov 19 is unreported (last: Wednesday Dec 2).",
+        "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 4: 0 new words vs 77 needed, second straight zero day (Gist sync 20:34); 191 left for Sunday. He said 21:21 he is dropping the Tamil video gig and concentrating on Japanese learning alone.",
         "impact_done": "",
         "impact_skipped": ""
       }
@@ -7690,6 +7683,39 @@
           "target": "Class pace, vocabulary only (vocabulary done by Sun Dec 6, revision exams from Mon Dec 7): 56 new words today, with same-day B pairing on them. First, B on Dec 2's 58 new words (0 paired at 21:00 Dec 2; 70 B unpaired in all). Then oldest-due reviews in a separate block. Coach's Dec 2 20:14 snapshot (not live): A 191 unseen of 1,772 non-reading words; the day-end line for tonight is 170 unseen, so 21 more is the floor to stay on plan, not the target of 56. About 2,830 reviews due (21:00 Dec 2). Kanji B is complete (K1-K25, per the 21:00 Dec 2 summary). New words do not count as cleared without B pairing. Reading words (365) excluded.",
           "status": "pending",
           "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 2: 58 new words vs 56 target; B pairing on them unreported at 21:47. | Dec 3 (tracker night check 21:47): 0 new words vs the 56 target, 56 owed; 77 needed Dec 4 to return to the plan line. Evening review rounds synced: lesson 4 run 19:04-19:10 (45 words, all Hard, 70%), lesson 2 retry passed 87%, lesson 5 passed 85%, lesson 1 two-word run 40%. Before-bed B reviews (oldest due first; 1,531 B + 1,361 A due at 21:47) unconfirmed; no D/P/M reply, so the check-in stays pending.",
+          "impact_done": "",
+          "impact_skipped": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Friday, 04 Dec",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
+      "items": [
+        {
+          "id": "dec04-focus-n3",
+          "projectId": "focus-n3",
+          "source": "agent",
+          "label": "Japanese N3 · Dec 13 retry",
+          "window": "Daily focus check-in · 04 Dec",
+          "target": "Class pace, vocabulary only (vocabulary done by Sun Dec 6, revision exams from Mon Dec 7): 77 new words today to return to the plan line (0 of 56 done Dec 3, per the 21:47 tracker night check), with same-day B pairing on them. B pairing on Dec 2's 58 new words still unreported (0 paired at 21:00 Dec 2; 70 B unpaired in all). Then oldest-due reviews in a separate block (1,531 B + 1,361 A due at 21:47 Dec 3, snapshot not live). Kanji B is complete (K1-K25, per the 21:00 Dec 2 summary). New words do not count as cleared without B pairing. Reading words (365) excluded.",
+          "status": "pending",
+          "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 3: 0 new words vs the 56 target (21:47 tracker night check); evening review rounds only (lessons 1, 2, 4, 5; lesson 2 retry 87%, lesson 5 85%). | Dec 4 (Gist sync 20:34, night check 23:09): 0 new words vs the 77 needed, second straight zero day; 191 new words left for Sunday (96 a day Sat-Sun if none tonight); B reviews 1,587 untouched. No D/P/M reply, so the check-in stays pending.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec04-gym",
+          "projectId": "gym",
+          "source": "user",
+          "label": "Gym (QuestFit-guided A/B)",
+          "window": "20:00-21:00 · Mon/Wed/Fri (his own schedule)",
+          "target": "Friday session, 20:00-21:00. QuestFit app alternates A/B; report after the session.",
+          "status": "pending",
+          "progress_text": "Confirmed Nov 19 08:48: 'I am doing the gym plan.' Schedule from his own meal-prep documents. Every scheduled session since Nov 19 is unreported (this Friday session included).",
           "impact_done": "",
           "impact_skipped": ""
         }
