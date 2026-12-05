@@ -9244,21 +9244,23 @@
         "date": "2026-12-05",
         "track": "japanese",
         "status": "done",
-        "minutes": 6,
-        "reviewsDone": 59,
+        "minutes": 270,
+        "reviewsDone": 193,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 49,
-          "sessions": 2,
+          "uniqueItems": 145,
+          "sessions": 3,
           "chapters": [
             "Part 1: Topics"
           ],
           "units": [
-            "T09: Hobbies and Travel 2: Fashion"
+            "T09: Hobbies and Travel 2: Fashion",
+            "T10: Hobbies and Travel 3: Travel",
+            "T11: Education 1: School Life (Elementary, Junior & Senior High School)"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-05",
-        "checked_at": "2026-12-04T18:39:27.642Z"
+        "checked_at": "2026-12-05T05:47:38.279Z"
       }
     ],
     "contests": [
@@ -20662,6 +20664,27 @@
         "source": "N3 app daily aggregate, 2026-12-05",
         "checked_at": "2026-12-04T18:38:24.755Z",
         "replacedAt": "2026-12-04T18:39:27.642Z"
+      },
+      {
+        "date": "2026-12-05",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 6,
+        "reviewsDone": 59,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 49,
+          "sessions": 2,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T09: Hobbies and Travel 2: Fashion"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-05",
+        "checked_at": "2026-12-04T18:39:27.642Z",
+        "replacedAt": "2026-12-05T05:47:38.279Z"
       }
     ]
   }
