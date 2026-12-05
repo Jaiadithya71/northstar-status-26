@@ -9244,12 +9244,12 @@
         "date": "2026-12-05",
         "track": "japanese",
         "status": "done",
-        "minutes": 337,
-        "reviewsDone": 531,
+        "minutes": 342,
+        "reviewsDone": 574,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 314,
-          "sessions": 8,
+          "uniqueItems": 335,
+          "sessions": 9,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9259,11 +9259,12 @@
             "T11: Education 1: School Life (Elementary, Junior & Senior High School)",
             "T12: Education 2: School Life (University)",
             "T13: Work 1: Jobs & Work",
-            "T14: Work 2: Computers, Mail, Phone, etc."
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T15: Society 1: Incidents & Accidents"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-05",
-        "checked_at": "2026-12-05T06:57:25.065Z"
+        "checked_at": "2026-12-05T07:02:56.534Z"
       }
     ],
     "contests": [
@@ -20808,6 +20809,32 @@
         "source": "N3 app daily aggregate, 2026-12-05",
         "checked_at": "2026-12-05T06:46:26.451Z",
         "replacedAt": "2026-12-05T06:57:25.065Z"
+      },
+      {
+        "date": "2026-12-05",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 337,
+        "reviewsDone": 531,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 314,
+          "sessions": 8,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T09: Hobbies and Travel 2: Fashion",
+            "T10: Hobbies and Travel 3: Travel",
+            "T11: Education 1: School Life (Elementary, Junior & Senior High School)",
+            "T12: Education 2: School Life (University)",
+            "T13: Work 1: Jobs & Work",
+            "T14: Work 2: Computers, Mail, Phone, etc."
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-05",
+        "checked_at": "2026-12-05T06:57:25.065Z",
+        "replacedAt": "2026-12-05T07:02:56.534Z"
       }
     ]
   }
