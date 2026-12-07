@@ -9334,12 +9334,12 @@
         "date": "2026-12-07",
         "track": "japanese",
         "status": "done",
-        "minutes": 45,
-        "reviewsDone": 454,
+        "minutes": 52,
+        "reviewsDone": 515,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 403,
-          "sessions": 9,
+          "uniqueItems": 450,
+          "sessions": 10,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9352,11 +9352,12 @@
             "T06: Beauty and Health",
             "T07: Hospital",
             "T08: Hobbies and Travel 1: Sports and Arts",
-            "T09: Hobbies and Travel 2: Fashion"
+            "T09: Hobbies and Travel 2: Fashion",
+            "T10: Hobbies and Travel 3: Travel"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-07",
-        "checked_at": "2026-12-07T03:45:22.770Z"
+        "checked_at": "2026-12-07T03:52:46.649Z"
       }
     ],
     "contests": [
@@ -21123,6 +21124,35 @@
         "source": "N3 app daily aggregate, 2026-12-07",
         "checked_at": "2026-12-07T03:38:39.176Z",
         "replacedAt": "2026-12-07T03:45:22.770Z"
+      },
+      {
+        "date": "2026-12-07",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 45,
+        "reviewsDone": 454,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 403,
+          "sessions": 9,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T02: Human Relations 2: Relationships and Feelings",
+            "T03: Daily Life 1: Daily Routine & Housework",
+            "T04: Daily Life 2: Food and Dining",
+            "T05: Daily Life 3: Housing and Town",
+            "T06: Beauty and Health",
+            "T07: Hospital",
+            "T08: Hobbies and Travel 1: Sports and Arts",
+            "T09: Hobbies and Travel 2: Fashion"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-07",
+        "checked_at": "2026-12-07T03:45:22.770Z",
+        "replacedAt": "2026-12-07T03:52:46.649Z"
       }
     ]
   }
