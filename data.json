@@ -9334,12 +9334,12 @@
         "date": "2026-12-07",
         "track": "japanese",
         "status": "done",
-        "minutes": 89,
-        "reviewsDone": 799,
+        "minutes": 100,
+        "reviewsDone": 871,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 615,
-          "sessions": 19,
+          "uniqueItems": 667,
+          "sessions": 20,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9356,11 +9356,12 @@
             "T10: Hobbies and Travel 3: Travel",
             "T11: Education 1: School Life (Elementary, Junior & Senior High School)",
             "T12: Education 2: School Life (University)",
-            "T13: Work 1: Jobs & Work"
+            "T13: Work 1: Jobs & Work",
+            "T14: Work 2: Computers, Mail, Phone, etc."
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-07",
-        "checked_at": "2026-12-07T04:32:08.925Z"
+        "checked_at": "2026-12-07T04:46:32.760Z"
       }
     ],
     "contests": [
@@ -21440,6 +21441,39 @@
         "source": "N3 app daily aggregate, 2026-12-07",
         "checked_at": "2026-12-07T04:31:39.150Z",
         "replacedAt": "2026-12-07T04:32:08.925Z"
+      },
+      {
+        "date": "2026-12-07",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 89,
+        "reviewsDone": 799,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 615,
+          "sessions": 19,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T02: Human Relations 2: Relationships and Feelings",
+            "T03: Daily Life 1: Daily Routine & Housework",
+            "T04: Daily Life 2: Food and Dining",
+            "T05: Daily Life 3: Housing and Town",
+            "T06: Beauty and Health",
+            "T07: Hospital",
+            "T08: Hobbies and Travel 1: Sports and Arts",
+            "T09: Hobbies and Travel 2: Fashion",
+            "T10: Hobbies and Travel 3: Travel",
+            "T11: Education 1: School Life (Elementary, Junior & Senior High School)",
+            "T12: Education 2: School Life (University)",
+            "T13: Work 1: Jobs & Work"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-07",
+        "checked_at": "2026-12-07T04:32:08.925Z",
+        "replacedAt": "2026-12-07T04:46:32.760Z"
       }
     ]
   }
