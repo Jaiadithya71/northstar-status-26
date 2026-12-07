@@ -9334,12 +9334,12 @@
         "date": "2026-12-07",
         "track": "japanese",
         "status": "done",
-        "minutes": 144,
-        "reviewsDone": 1104,
+        "minutes": 147,
+        "reviewsDone": 1120,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 747,
-          "sessions": 26,
+          "sessions": 27,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9363,7 +9363,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-07",
-        "checked_at": "2026-12-07T05:40:16.941Z"
+        "checked_at": "2026-12-07T05:43:19.450Z"
       }
     ],
     "contests": [
@@ -21685,6 +21685,42 @@
         "source": "N3 app daily aggregate, 2026-12-07",
         "checked_at": "2026-12-07T05:30:18.893Z",
         "replacedAt": "2026-12-07T05:40:16.941Z"
+      },
+      {
+        "date": "2026-12-07",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 144,
+        "reviewsDone": 1104,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 747,
+          "sessions": 26,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T02: Human Relations 2: Relationships and Feelings",
+            "T03: Daily Life 1: Daily Routine & Housework",
+            "T04: Daily Life 2: Food and Dining",
+            "T05: Daily Life 3: Housing and Town",
+            "T06: Beauty and Health",
+            "T07: Hospital",
+            "T08: Hobbies and Travel 1: Sports and Arts",
+            "T09: Hobbies and Travel 2: Fashion",
+            "T10: Hobbies and Travel 3: Travel",
+            "T11: Education 1: School Life (Elementary, Junior & Senior High School)",
+            "T12: Education 2: School Life (University)",
+            "T13: Work 1: Jobs & Work",
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T15: Society 1: Incidents & Accidents",
+            "T16: Society 2: Politics and Economy"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-07",
+        "checked_at": "2026-12-07T05:40:16.941Z",
+        "replacedAt": "2026-12-07T05:43:19.450Z"
       }
     ]
   }
