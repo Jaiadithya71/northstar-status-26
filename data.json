@@ -9335,11 +9335,11 @@
         "track": "japanese",
         "status": "done",
         "minutes": 187,
-        "reviewsDone": 1300,
+        "reviewsDone": 1307,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 840,
-          "sessions": 35,
+          "sessions": 36,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9365,7 +9365,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-07",
-        "checked_at": "2026-12-07T14:17:48.067Z"
+        "checked_at": "2026-12-07T14:18:12.490Z"
       }
     ],
     "contests": [
@@ -22022,6 +22022,44 @@
         "source": "N3 app daily aggregate, 2026-12-07",
         "checked_at": "2026-12-07T14:15:40.567Z",
         "replacedAt": "2026-12-07T14:17:48.067Z"
+      },
+      {
+        "date": "2026-12-07",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 187,
+        "reviewsDone": 1300,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 840,
+          "sessions": 35,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T02: Human Relations 2: Relationships and Feelings",
+            "T03: Daily Life 1: Daily Routine & Housework",
+            "T04: Daily Life 2: Food and Dining",
+            "T05: Daily Life 3: Housing and Town",
+            "T06: Beauty and Health",
+            "T07: Hospital",
+            "T08: Hobbies and Travel 1: Sports and Arts",
+            "T09: Hobbies and Travel 2: Fashion",
+            "T10: Hobbies and Travel 3: Travel",
+            "T11: Education 1: School Life (Elementary, Junior & Senior High School)",
+            "T12: Education 2: School Life (University)",
+            "T13: Work 1: Jobs & Work",
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T15: Society 1: Incidents & Accidents",
+            "T16: Society 2: Politics and Economy",
+            "T17: Events and Religion",
+            "T18: Nature 1: Seasons/Weather, Geography"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-07",
+        "checked_at": "2026-12-07T14:17:48.067Z",
+        "replacedAt": "2026-12-07T14:18:12.490Z"
       }
     ]
   }
