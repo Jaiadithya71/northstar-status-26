@@ -9334,23 +9334,24 @@
         "date": "2026-12-07",
         "track": "japanese",
         "status": "done",
-        "minutes": 12,
-        "reviewsDone": 133,
+        "minutes": 17,
+        "reviewsDone": 186,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 126,
-          "sessions": 3,
+          "uniqueItems": 171,
+          "sessions": 4,
           "chapters": [
             "Part 1: Topics"
           ],
           "units": [
             "T01: Human Relations 1: Family, Friends, Personality",
             "T02: Human Relations 2: Relationships and Feelings",
-            "T03: Daily Life 1: Daily Routine & Housework"
+            "T03: Daily Life 1: Daily Routine & Housework",
+            "T04: Daily Life 2: Food and Dining"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-07",
-        "checked_at": "2026-12-07T02:21:49.083Z"
+        "checked_at": "2026-12-07T02:27:13.625Z"
       }
     ],
     "contests": [
@@ -20964,6 +20965,29 @@
         "source": "N3 app daily aggregate, 2026-12-07",
         "checked_at": "2026-12-07T02:17:10.629Z",
         "replacedAt": "2026-12-07T02:21:49.083Z"
+      },
+      {
+        "date": "2026-12-07",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 12,
+        "reviewsDone": 133,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 126,
+          "sessions": 3,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T02: Human Relations 2: Relationships and Feelings",
+            "T03: Daily Life 1: Daily Routine & Housework"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-07",
+        "checked_at": "2026-12-07T02:21:49.083Z",
+        "replacedAt": "2026-12-07T02:27:13.625Z"
       }
     ]
   }
