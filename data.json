@@ -1,7 +1,7 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-08T04:45:00+05:30",
-  "updatedLabel": "8 Dec 2026, 04:45 AM IST",
+  "updatedAt": "2026-12-08T06:20:00+05:30",
+  "updatedLabel": "8 Dec 2026, 06:20 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-12-08T23:30:00+05:30",
@@ -4595,7 +4595,7 @@
         "source": "agent",
         "label": "Japanese N3 · Dec 13 retry",
         "window": "Daily focus check-in · 08 Dec",
-        "target": "Revision week (class-pace pivot from Mon Dec 7): B reviews oldest first - 1,587 B due, untouched since Dec 2 (Dec 7 21:00 summary and 21:47 night check), then 757 A due. Snapshot not live. Revision exams: the 5 bunpo matome tests are in the app under Class Tests (76 questions each, agent answer key). 191 new words still unseen (no set quota; clearing them is his call alongside revision). New words do not count as cleared without B pairing. Reading words (365) excluded.",
+        "target": "Revision week (class-pace pivot from Mon Dec 7): B reviews oldest first - 1,587 B due, untouched since Dec 2 (Dec 7 21:00 summary and 21:47 night check), then 757 A due. Snapshot not live. Revision exams: the 5 bunpo matome tests are in the app under Class Tests (76 questions total: 15, 16, 15, 15, 15; agent answer key). 191 new words still unseen (no set quota; clearing them is his call alongside revision). New words do not count as cleared without B pairing. Reading words (365) excluded.",
         "status": "pending",
         "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 7: 1,358 A review events, 0 B; about 870 A cleared net; due 757 A / 1,587 B; 191 new still unseen.",
         "impact_done": "",
