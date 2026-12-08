@@ -9393,6 +9393,26 @@
         },
         "source": "N3 app daily aggregate, 2026-12-07",
         "checked_at": "2026-12-07T15:26:06.774Z"
+      },
+      {
+        "date": "2026-12-08",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 6,
+        "reviewsDone": 58,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 46,
+          "sessions": 1,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T20: Numbers and Quantities"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-08",
+        "checked_at": "2026-12-08T02:11:10.090Z"
       }
     ],
     "contests": [
