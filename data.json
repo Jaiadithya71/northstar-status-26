@@ -9458,22 +9458,24 @@
         "track": "japanese",
         "status": "done",
         "minutes": 19,
-        "reviewsDone": 187,
+        "reviewsDone": 188,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 135,
-          "sessions": 4,
+          "uniqueItems": 136,
+          "sessions": 5,
           "chapters": [
-            "Part 1: Topics"
+            "Part 1: Topics",
+            "Part 2: Characteristics"
           ],
           "units": [
+            "C01: Part 2 Chapter 1: Native Japanese Verbs (Wago)",
             "T19: Nature 2: Plants and Animals",
             "T20: Numbers and Quantities",
             "T21: Time"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-09",
-        "checked_at": "2026-12-09T14:23:04.921Z"
+        "checked_at": "2026-12-09T14:23:42.138Z"
       }
     ],
     "contests": [
@@ -22453,6 +22455,29 @@
         "source": "N3 app daily aggregate, 2026-12-09",
         "checked_at": "2026-12-09T14:20:48.278Z",
         "replacedAt": "2026-12-09T14:23:04.921Z"
+      },
+      {
+        "date": "2026-12-09",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 19,
+        "reviewsDone": 187,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 135,
+          "sessions": 4,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T19: Nature 2: Plants and Animals",
+            "T20: Numbers and Quantities",
+            "T21: Time"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-09",
+        "checked_at": "2026-12-09T14:23:04.921Z",
+        "replacedAt": "2026-12-09T14:23:42.138Z"
       }
     ]
   }
