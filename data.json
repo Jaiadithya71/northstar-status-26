@@ -9462,7 +9462,7 @@
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 369,
-          "sessions": 19,
+          "sessions": 20,
           "chapters": [
             "Part 1: Topics",
             "Part 2: Characteristics"
@@ -9493,7 +9493,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-09",
-        "checked_at": "2026-12-09T18:04:25.620Z"
+        "checked_at": "2026-12-09T18:04:48.568Z"
       }
     ],
     "contests": [
@@ -23008,6 +23008,49 @@
         "source": "N3 app daily aggregate, 2026-12-09",
         "checked_at": "2026-12-09T18:00:47.311Z",
         "replacedAt": "2026-12-09T18:04:25.620Z"
+      },
+      {
+        "date": "2026-12-09",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 77,
+        "reviewsDone": 683,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 369,
+          "sessions": 19,
+          "chapters": [
+            "Part 1: Topics",
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C01: Part 2 Chapter 1: Native Japanese Verbs (Wago)",
+            "T19: Nature 2: Plants and Animals",
+            "T20: Numbers and Quantities",
+            "T21: Time",
+            "T22: Reading Words 1",
+            "T23: Reading Words 2",
+            "T25: Reading Words 4",
+            "T26: Reading Words 5",
+            "T27: Reading Words 6",
+            "T28: Reading Words 7",
+            "T29: Reading Words 8",
+            "T30: Reading Words 9",
+            "T31: Kunyomi: Nouns",
+            "T32: Kunyomi: Verbs (1)",
+            "T33: Kunyomi: Verbs (2)",
+            "T34: Kunyomi: Adjectives & Others",
+            "T35: Multi-Word Building Kanji: Onyomi",
+            "T36: Kanji Forming Many Words: Onyomi & Kunyomi",
+            "T37: Politics, Economy & Society (1)",
+            "T38: Politics, Economy & Society (2)",
+            "T39: Politics, Economy & Society (3)",
+            "T40: Education, Culture & Daily Life (1)"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-09",
+        "checked_at": "2026-12-09T18:04:25.620Z",
+        "replacedAt": "2026-12-09T18:04:48.568Z"
       }
     ]
   }
