@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-09T04:45:00+05:30",
-  "updatedLabel": "9 Dec 2026, 04:45 AM IST",
+  "updatedAt": "2026-12-10T04:45:00+05:30",
+  "updatedLabel": "10 Dec 2026, 04:45 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
-    "date": "2026-12-09T23:30:00+05:30",
+    "date": "2026-12-10T23:30:00+05:30",
     "dateLabel": "Updated 04:45 IST",
-    "status": "09 Dec revision week",
-    "next": "NOW: Japanese N3 - Dec 13 retry, 4 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): revision week per the class-pace plan. Dec 8 (21:00 summary, last sync 07:57, snapshot not live): morning rounds L20 (79%, 16 saved) and L21 (70%, 27 saved) under the new Again rule; due 1,303 A + 1,587 B, B untouched since Dec 2; 191 new words still unseen; kanji K1-K25 complete in A and B. Today: oldest-due reviews first (B the biggest gap), then revision exams in the app. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 8 reports): Again-save rule verified on his real rounds (L20 79% saved 16, L21 70% saved 27; 87-89% rounds save nothing, as intended); VibeStream v1.3.3 download fix built and APK sent (install and retry pending with him); ReelSaga DramaBox blocked 3 more videos on a new series, no strike, no channel impact; Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern. | OPEN FOR HIM: VibeStream v1.3.3 install over the old app and retry the 3 failed downloads."
+    "status": "10 Dec revision week",
+    "next": "NOW: Japanese N3 - Dec 13 retry, 3 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): revision week per the class-pace plan. Dec 9 (21:00 summary, snapshot not live): 257 words reviewed in 13 sessions, 44 min; 2,972 reviews still due (1,385 A + 1,587 B), B untouched since Dec 2; 191 new words still unseen; kanji K1-K25 complete in A and B. Today: oldest-due reviews first (B the biggest gap), then revision exams in the app. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 9 reports): VibeStream downloads confirmed fixed by him on v1.3.3, closed; N3 review-due Options drill-down mockup sent 23:24 (overlap-word counting, build not confirmed); Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -3315,6 +3315,11 @@
           "next": "Run the daily sprint target: 75 new A words with same-day matched B plus 19 carryover B, reviews oldest-first at home; record practice and review taps; confirm the Nov 15 result when published.",
           "dailyLog": [
             {
+              "at": "2026-12-10T04:42:00+05:30",
+              "source": "Agent · rollover (Dec 10 header rewrite)",
+              "text": "Superseded Dec 9 header text, kept verbatim: NOW: Japanese N3 - Dec 13 retry, 4 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): revision week per the class-pace plan. Dec 8 (21:00 summary, last sync 07:57, snapshot not live): morning rounds L20 (79%, 16 saved) and L21 (70%, 27 saved) under the new Again rule; due 1,303 A + 1,587 B, B untouched since Dec 2; 191 new words still unseen; kanji K1-K25 complete in A and B. Today: oldest-due reviews first (B the biggest gap), then revision exams in the app. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 8 reports): Again-save rule verified on his real rounds (L20 79% saved 16, L21 70% saved 27; 87-89% rounds save nothing, as intended); VibeStream v1.3.3 download fix built and APK sent (install and retry pending with him); ReelSaga DramaBox blocked 3 more videos on a new series, no strike, no channel impact; Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern. | OPEN FOR HIM: VibeStream v1.3.3 install over the old app and retry the 3 failed downloads."
+            },
+            {
               "at": "2026-12-09T04:42:00+05:30",
               "source": "Agent · rollover (Dec 9 header rewrite)",
               "text": "Superseded Dec 8 header text, kept verbatim: NOW: Japanese N3 - Dec 13 retry, 5 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): revision week per the class-pace plan. Dec 7 (21:00 summary, sync 20:48, snapshot not live): 1,358 review events on A, 0 on B, about 870 A cleared net; due 757 A and 1,587 B, B untouched since Dec 2; 191 new words still unseen; kanji K1-K25 complete in A and B. Today: B reviews oldest first, then A; revision exams in the app (5 bunpo matome tests under Class Tests). Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 7 reports): N3 app build day on his approvals - 119 grammar cards with full vocab parity (furigana and romaji on the back), 5 bunpo matome tests in Class Tests, last-rounds log syncing to the Gist, Again-save rule fixed per his spec (Again-then-Hard saves; Again-then-Good/Easy does not); bunpo matome form submitted (about 47/76 by the agent key, unconfirmed); Mind 034 at 89 views, queue empty after 034; Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
@@ -4588,33 +4593,21 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-12-09",
-    "label": "Wednesday, 09 Dec",
+    "date": "2026-12-10",
+    "label": "Thursday, 10 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
     "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
     "items": [
       {
-        "id": "dec09-focus-n3",
+        "id": "dec10-focus-n3",
         "projectId": "focus-n3",
         "source": "agent",
         "label": "Japanese N3 · Dec 13 retry",
-        "window": "Daily focus check-in · 09 Dec",
-        "target": "Revision week, 4 days to the retry: start with oldest-due reviews - 1,303 A + 1,587 B due (Dec 8 21:47 night check, snapshot not live); B untouched since Dec 2 is the biggest gap. Then revision exams in the app (5 bunpo matome tests under Class Tests, 76 questions total; agent answer key). 191 new words still unseen (no set quota; his call alongside revision). Sync the app after so the work can be read. New words do not count as cleared without B pairing. Reading words (365) excluded.",
+        "window": "Daily focus check-in · 10 Dec",
+        "target": "Revision week, 3 days to the retry: oldest-due reviews first - 2,972 due (1,385 A + 1,587 B; Dec 9 21:00 summary, snapshot not live); B untouched since Dec 2 is the biggest gap. Then revision exams in the app (5 bunpo matome tests under Class Tests, 76 questions total; agent answer key). 191 new words still unseen (no set quota; his call alongside revision). Sync the app after so the work can be read. New words do not count as cleared without B pairing. Reading words (365) excluded.",
         "status": "pending",
-        "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 8: morning rounds L20 (79%) and L21 (70%), 43 words saved under the new Again rule; due 1,303 A + 1,587 B; 191 new still unseen.",
-        "impact_done": "",
-        "impact_skipped": ""
-      },
-      {
-        "id": "dec09-gym",
-        "projectId": "gym",
-        "source": "user",
-        "label": "Gym (QuestFit-guided A/B)",
-        "window": "20:00-21:00 · Mon/Wed/Fri (his own schedule)",
-        "target": "Wednesday session, 20:00-21:00. QuestFit app alternates A/B; report after the session.",
-        "status": "pending",
-        "progress_text": "Confirmed Nov 19 08:48: 'I am doing the gym plan.' Schedule from his own meal-prep documents. Every scheduled session since Nov 19 is unreported (last: Monday Dec 7).",
+        "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 9: 257 words reviewed in 13 sessions, 44 min; 2,972 due (1,385 A + 1,587 B); 191 new still unseen.",
         "impact_done": "",
         "impact_skipped": ""
       }
@@ -7844,6 +7837,39 @@
           "target": "Revision week (class-pace pivot from Mon Dec 7): B reviews oldest first - 1,587 B due, untouched since Dec 2 (Dec 7 21:00 summary and 21:47 night check), then 757 A due. Snapshot not live. Revision exams: the 5 bunpo matome tests are in the app under Class Tests (76 questions total: 15, 16, 15, 15, 15; agent answer key). 191 new words still unseen (no set quota; clearing them is his call alongside revision). New words do not count as cleared without B pairing. Reading words (365) excluded.",
           "status": "pending",
           "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 7: 1,358 A review events, 0 B; about 870 A cleared net; due 757 A / 1,587 B; 191 new still unseen. | Dec 8 (21:00 summary, last sync 07:57): morning review rounds L20 (79%, 16 saved) and L21 (70%, 27 saved) under the new Again rule; due 1,303 A + 1,587 B, B untouched since Dec 2; 191 new still unseen; no evening sync. No D/P/M reply, so the check-in stays pending.",
+          "impact_done": "",
+          "impact_skipped": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "label": "Wednesday, 09 Dec",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
+      "items": [
+        {
+          "id": "dec09-focus-n3",
+          "projectId": "focus-n3",
+          "source": "agent",
+          "label": "Japanese N3 · Dec 13 retry",
+          "window": "Daily focus check-in · 09 Dec",
+          "target": "Revision week, 4 days to the retry: start with oldest-due reviews - 1,303 A + 1,587 B due (Dec 8 21:47 night check, snapshot not live); B untouched since Dec 2 is the biggest gap. Then revision exams in the app (5 bunpo matome tests under Class Tests, 76 questions total; agent answer key). 191 new words still unseen (no set quota; his call alongside revision). Sync the app after so the work can be read. New words do not count as cleared without B pairing. Reading words (365) excluded.",
+          "status": "pending",
+          "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 8: morning rounds L20 (79%) and L21 (70%), 43 words saved under the new Again rule; due 1,303 A + 1,587 B; 191 new still unseen. | Dec 9 (21:00 summary): 257 words reviewed in 13 sessions, 44 min; 2,972 reviews still due (1,385 A + 1,587 B), B untouched since Dec 2; 191 new still unseen. No D/P/M reply, so the check-in stays pending.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec09-gym",
+          "projectId": "gym",
+          "source": "user",
+          "label": "Gym (QuestFit-guided A/B)",
+          "window": "20:00-21:00 · Mon/Wed/Fri (his own schedule)",
+          "target": "Wednesday session, 20:00-21:00. QuestFit app alternates A/B; report after the session.",
+          "status": "pending",
+          "progress_text": "Confirmed Nov 19 08:48: 'I am doing the gym plan.' Schedule from his own meal-prep documents. Every scheduled session since Nov 19 is unreported (this Wednesday session included; the Dec 9 08:31 ask about Monday went unanswered).",
           "impact_done": "",
           "impact_skipped": ""
         }
