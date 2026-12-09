@@ -9457,12 +9457,12 @@
         "date": "2026-12-09",
         "track": "japanese",
         "status": "done",
-        "minutes": 22,
-        "reviewsDone": 217,
+        "minutes": 25,
+        "reviewsDone": 254,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 149,
-          "sessions": 7,
+          "uniqueItems": 180,
+          "sessions": 8,
           "chapters": [
             "Part 1: Topics",
             "Part 2: Characteristics"
@@ -9479,11 +9479,12 @@
             "T27: Reading Words 6",
             "T28: Reading Words 7",
             "T29: Reading Words 8",
-            "T30: Reading Words 9"
+            "T30: Reading Words 9",
+            "T31: Kunyomi: Nouns"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-09",
-        "checked_at": "2026-12-09T14:27:16.261Z"
+        "checked_at": "2026-12-09T14:30:05.849Z"
       }
     ],
     "contests": [
@@ -22544,6 +22545,39 @@
         "source": "N3 app daily aggregate, 2026-12-09",
         "checked_at": "2026-12-09T14:26:22.437Z",
         "replacedAt": "2026-12-09T14:27:16.261Z"
+      },
+      {
+        "date": "2026-12-09",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 22,
+        "reviewsDone": 217,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 149,
+          "sessions": 7,
+          "chapters": [
+            "Part 1: Topics",
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C01: Part 2 Chapter 1: Native Japanese Verbs (Wago)",
+            "T19: Nature 2: Plants and Animals",
+            "T20: Numbers and Quantities",
+            "T21: Time",
+            "T22: Reading Words 1",
+            "T23: Reading Words 2",
+            "T25: Reading Words 4",
+            "T26: Reading Words 5",
+            "T27: Reading Words 6",
+            "T28: Reading Words 7",
+            "T29: Reading Words 8",
+            "T30: Reading Words 9"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-09",
+        "checked_at": "2026-12-09T14:27:16.261Z",
+        "replacedAt": "2026-12-09T14:30:05.849Z"
       }
     ]
   }
