@@ -9457,12 +9457,12 @@
         "date": "2026-12-09",
         "track": "japanese",
         "status": "done",
-        "minutes": 29,
-        "reviewsDone": 301,
+        "minutes": 31,
+        "reviewsDone": 321,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 211,
-          "sessions": 9,
+          "sessions": 10,
           "chapters": [
             "Part 1: Topics",
             "Part 2: Characteristics"
@@ -9486,7 +9486,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-09",
-        "checked_at": "2026-12-09T14:34:51.502Z"
+        "checked_at": "2026-12-09T14:36:55.225Z"
       }
     ],
     "contests": [
@@ -22614,6 +22614,42 @@
         "source": "N3 app daily aggregate, 2026-12-09",
         "checked_at": "2026-12-09T14:30:05.849Z",
         "replacedAt": "2026-12-09T14:34:51.502Z"
+      },
+      {
+        "date": "2026-12-09",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 29,
+        "reviewsDone": 301,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 211,
+          "sessions": 9,
+          "chapters": [
+            "Part 1: Topics",
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C01: Part 2 Chapter 1: Native Japanese Verbs (Wago)",
+            "T19: Nature 2: Plants and Animals",
+            "T20: Numbers and Quantities",
+            "T21: Time",
+            "T22: Reading Words 1",
+            "T23: Reading Words 2",
+            "T25: Reading Words 4",
+            "T26: Reading Words 5",
+            "T27: Reading Words 6",
+            "T28: Reading Words 7",
+            "T29: Reading Words 8",
+            "T30: Reading Words 9",
+            "T31: Kunyomi: Nouns",
+            "T32: Kunyomi: Verbs (1)",
+            "T33: Kunyomi: Verbs (2)"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-09",
+        "checked_at": "2026-12-09T14:34:51.502Z",
+        "replacedAt": "2026-12-09T14:36:55.225Z"
       }
     ]
   }
