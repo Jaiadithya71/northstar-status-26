@@ -9457,12 +9457,12 @@
         "date": "2026-12-09",
         "track": "japanese",
         "status": "done",
-        "minutes": 62,
-        "reviewsDone": 578,
+        "minutes": 64,
+        "reviewsDone": 601,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 334,
-          "sessions": 16,
+          "sessions": 17,
           "chapters": [
             "Part 1: Topics",
             "Part 2: Characteristics"
@@ -9491,7 +9491,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-09",
-        "checked_at": "2026-12-09T17:46:49.356Z"
+        "checked_at": "2026-12-09T17:49:38.008Z"
       }
     ],
     "contests": [
@@ -22881,6 +22881,47 @@
         "source": "N3 app daily aggregate, 2026-12-09",
         "checked_at": "2026-12-09T17:39:03.834Z",
         "replacedAt": "2026-12-09T17:46:49.356Z"
+      },
+      {
+        "date": "2026-12-09",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 62,
+        "reviewsDone": 578,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 334,
+          "sessions": 16,
+          "chapters": [
+            "Part 1: Topics",
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C01: Part 2 Chapter 1: Native Japanese Verbs (Wago)",
+            "T19: Nature 2: Plants and Animals",
+            "T20: Numbers and Quantities",
+            "T21: Time",
+            "T22: Reading Words 1",
+            "T23: Reading Words 2",
+            "T25: Reading Words 4",
+            "T26: Reading Words 5",
+            "T27: Reading Words 6",
+            "T28: Reading Words 7",
+            "T29: Reading Words 8",
+            "T30: Reading Words 9",
+            "T31: Kunyomi: Nouns",
+            "T32: Kunyomi: Verbs (1)",
+            "T33: Kunyomi: Verbs (2)",
+            "T34: Kunyomi: Adjectives & Others",
+            "T35: Multi-Word Building Kanji: Onyomi",
+            "T36: Kanji Forming Many Words: Onyomi & Kunyomi",
+            "T37: Politics, Economy & Society (1)",
+            "T38: Politics, Economy & Society (2)"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-09",
+        "checked_at": "2026-12-09T17:46:49.356Z",
+        "replacedAt": "2026-12-09T17:49:38.008Z"
       }
     ]
   }
