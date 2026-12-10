@@ -9535,7 +9535,7 @@
           "units": []
         },
         "source": "N3 app daily aggregate, 2026-12-10",
-        "checked_at": "2026-12-10T03:21:25.622Z"
+        "checked_at": "2026-12-10T03:22:31.883Z"
       }
     ],
     "contests": [
@@ -23110,6 +23110,23 @@
         "source": "N3 app daily aggregate, 2026-12-10",
         "checked_at": "2026-12-10T02:15:21.825Z",
         "replacedAt": "2026-12-10T03:21:25.622Z"
+      },
+      {
+        "date": "2026-12-10",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 83,
+        "reviewsDone": 120,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 119,
+          "sessions": 2,
+          "chapters": [],
+          "units": []
+        },
+        "source": "N3 app daily aggregate, 2026-12-10",
+        "checked_at": "2026-12-10T03:21:25.622Z",
+        "replacedAt": "2026-12-10T03:22:31.883Z"
       }
     ]
   }
