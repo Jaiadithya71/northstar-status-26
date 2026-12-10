@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-10T13:12:00+05:30",
-  "updatedLabel": "10 Dec 2026, 01:12 PM IST",
+  "updatedAt": "2026-12-10T13:15:00+05:30",
+  "updatedLabel": "10 Dec 2026, 01:15 PM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-12-10T23:30:00+05:30",
-    "dateLabel": "Updated 04:45 IST",
+    "dateLabel": "Updated 13:15 IST",
     "status": "10 Dec revision week",
-    "next": "NOW: Japanese N3 - Dec 13 retry, 3 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): revision week per the class-pace plan. Dec 9 (21:00 summary, snapshot not live): 257 words reviewed in 13 sessions, 44 min; 2,972 reviews still due (1,385 A + 1,587 B), B untouched since Dec 2; 191 new words still unseen; kanji K1-K25 complete in A and B. Today: oldest-due reviews first (B the biggest gap), then revision exams in the app. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 9 reports): VibeStream downloads confirmed fixed by him on v1.3.3, closed; N3 review-due Options drill-down mockup sent 23:24 (overlap-word counting, build not confirmed); Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "next": "NOW: Japanese N3 - Dec 13 retry, 3 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): revision week per the class-pace plan. Dec 10 (08:57 sync, snapshot not live): 158 non-R words still unseen, grammar A all introduced (116); B unpaired 70 words + 119 grammar, grammar B out of targets by his word (10:44); due 2,857 (1,272 vocab A + 1,585 kana B); kanji K1-K25 complete in A and B. Scores as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); 1st mock Dec 10 = 117 (45 / 32.5 / 39.5); weakest grammar+reading. Today: oldest-due reviews first (B the biggest gap), then revision exams in the app. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 9 reports): VibeStream downloads confirmed fixed by him on v1.3.3, closed; N3 review-due Options drill-down mockup sent 23:24 (overlap-word counting, build not confirmed); Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -3314,6 +3314,11 @@
           "status": "Target: NAT-TEST 3Q pass before planned Japan landing. Nov 15 exam written; Jai's estimate ~70 marks, result pending - Dec 13 retry planned. Daily targets from Nov 16: 75 new words on weekdays, 90 on weekends, 900-1,200 review taps a day. Goal, not a reported pass. Earlier card wording said JLPT N3; the Nov 15 exam was NAT-TEST 3Q.",
           "next": "Run the daily sprint target: 75 new A words with same-day matched B plus 19 carryover B, reviews oldest-first at home; record practice and review taps; confirm the Nov 15 result when published.",
           "dailyLog": [
+            {
+              "at": "2026-12-10T13:15:00+05:30",
+              "source": "Agent · header refresh (Dec 10 08:57 read + scores)",
+              "text": "Superseded Dec 10 morning header text, kept verbatim: NOW: Japanese N3 - Dec 13 retry, 3 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): revision week per the class-pace plan. Dec 9 (21:00 summary, snapshot not live): 257 words reviewed in 13 sessions, 44 min; 2,972 reviews still due (1,385 A + 1,587 B), B untouched since Dec 2; 191 new words still unseen; kanji K1-K25 complete in A and B. Today: oldest-due reviews first (B the biggest gap), then revision exams in the app. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 9 reports): VibeStream downloads confirmed fixed by him on v1.3.3, closed; N3 review-due Options drill-down mockup sent 23:24 (overlap-word counting, build not confirmed); Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+            },
             {
               "at": "2026-12-10T04:42:00+05:30",
               "source": "Agent · rollover (Dec 10 header rewrite)",
