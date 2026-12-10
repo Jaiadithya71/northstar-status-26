@@ -1,7 +1,7 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-10T04:45:00+05:30",
-  "updatedLabel": "10 Dec 2026, 04:45 AM IST",
+  "updatedAt": "2026-12-10T13:12:00+05:30",
+  "updatedLabel": "10 Dec 2026, 01:12 PM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-12-10T23:30:00+05:30",
@@ -4605,9 +4605,9 @@
         "source": "agent",
         "label": "Japanese N3 · Dec 13 retry",
         "window": "Daily focus check-in · 10 Dec",
-        "target": "Revision week, 3 days to the retry: oldest-due reviews first - 2,972 due (1,385 A + 1,587 B; Dec 9 21:00 summary, snapshot not live); B untouched since Dec 2 is the biggest gap. Then revision exams in the app (5 bunpo matome tests under Class Tests, 76 questions total; agent answer key). 191 new words still unseen (no set quota; his call alongside revision). Sync the app after so the work can be read. New words do not count as cleared without B pairing. Reading words (365) excluded.",
+        "target": "Revision week, 3 days to the retry. Latest coach read (Dec 10 08:57 sync, snapshot not live): 158 non-R words still unseen, grammar A all introduced (116). B unpaired: 70 words + 119 grammar, but grammar B is out of targets by his word (10:44: leaving out B part grammar for now). Due 2,857 (1,272 vocab A + 1,585 kana B). Today: oldest-due reviews first, B the biggest gap; then revision exams in the app (5 bunpo matome tests under Class Tests, 76 questions total; agent answer key). Sync the app after so the work can be read. New words do not count as cleared without B pairing. Reading words (365) excluded. Scores as reported (maxima unconfirmed): Term 3, Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); 1st mock, Dec 10 = 117 (45 / 32.5 / 39.5). Weakest: grammar+reading. Nov 15 real test for reference: 81.",
         "status": "pending",
-        "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 9: 257 words reviewed in 13 sessions, 44 min; 2,972 due (1,385 A + 1,587 B); 191 new still unseen.",
+        "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 9: 257 words reviewed in 13 sessions, 44 min; 2,972 due (1,385 A + 1,587 B); 191 new still unseen. | Dec 10 (08:57 sync): 33 new words with 32 B-paired, all 116 grammar A introduced, 87 min in 3 sessions; 158 words unseen, 0 grammar unseen; due 2,857 (1,272 vocab A + 1,585 kana B). Scores as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); 1st mock Dec 10 = 117 (45 / 32.5 / 39.5); weakest grammar+reading; Nov 15 real test 81.",
         "impact_done": "",
         "impact_skipped": ""
       }
