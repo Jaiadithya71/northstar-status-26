@@ -9530,21 +9530,28 @@
         "date": "2026-12-10",
         "track": "japanese",
         "status": "done",
-        "minutes": 87,
-        "reviewsDone": 192,
+        "minutes": 90,
+        "reviewsDone": 754,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 191,
-          "sessions": 3,
+          "uniqueItems": 681,
+          "sessions": 4,
           "chapters": [
             "Part 2: Characteristics"
           ],
           "units": [
+            "C01: Part 2 Chapter 1: Native Japanese Verbs (Wago)",
+            "C02: Part 2 Chapter 2: Sino-Japanese Verbs (Kango)",
+            "C03: Part 2 Chapter 3: Adjectives",
+            "C04: Part 2 Chapter 4: Adverbs",
+            "C05: Part 2 Chapter 5: Onomatopoeia",
+            "C06: Part 2 Chapter 6: Easily Confused Words",
+            "C07: Part 2 Chapter 7: Similar Words (Synonyms and Paraphrases)",
             "C08: Part 2 Chapter 8: Word Formation (Compounds & Affixes)"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-10",
-        "checked_at": "2026-12-10T03:26:56.346Z"
+        "checked_at": "2026-12-10T07:58:48.782Z"
       }
     ],
     "contests": [
@@ -23153,6 +23160,27 @@
         "source": "N3 app daily aggregate, 2026-12-10",
         "checked_at": "2026-12-10T03:22:31.883Z",
         "replacedAt": "2026-12-10T03:26:56.345Z"
+      },
+      {
+        "date": "2026-12-10",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 87,
+        "reviewsDone": 192,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 191,
+          "sessions": 3,
+          "chapters": [
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C08: Part 2 Chapter 8: Word Formation (Compounds & Affixes)"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-10",
+        "checked_at": "2026-12-10T03:26:56.346Z",
+        "replacedAt": "2026-12-10T07:58:48.782Z"
       }
     ]
   }
