@@ -9525,17 +9525,21 @@
         "date": "2026-12-10",
         "track": "japanese",
         "status": "done",
-        "minutes": 83,
-        "reviewsDone": 120,
+        "minutes": 87,
+        "reviewsDone": 192,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 119,
-          "sessions": 2,
-          "chapters": [],
-          "units": []
+          "uniqueItems": 191,
+          "sessions": 3,
+          "chapters": [
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C08: Part 2 Chapter 8: Word Formation (Compounds & Affixes)"
+          ]
         },
         "source": "N3 app daily aggregate, 2026-12-10",
-        "checked_at": "2026-12-10T03:22:31.883Z"
+        "checked_at": "2026-12-10T03:26:56.346Z"
       }
     ],
     "contests": [
@@ -23127,6 +23131,23 @@
         "source": "N3 app daily aggregate, 2026-12-10",
         "checked_at": "2026-12-10T03:21:25.622Z",
         "replacedAt": "2026-12-10T03:22:31.883Z"
+      },
+      {
+        "date": "2026-12-10",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 83,
+        "reviewsDone": 120,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 119,
+          "sessions": 2,
+          "chapters": [],
+          "units": []
+        },
+        "source": "N3 app daily aggregate, 2026-12-10",
+        "checked_at": "2026-12-10T03:22:31.883Z",
+        "replacedAt": "2026-12-10T03:26:56.345Z"
       }
     ]
   }
