@@ -9582,18 +9582,23 @@
       {
         "date": "2026-12-11",
         "track": "japanese",
-        "status": "partial",
-        "minutes": 0,
-        "reviewsDone": 0,
+        "status": "done",
+        "minutes": 8,
+        "reviewsDone": 61,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 0,
-          "sessions": 1,
-          "chapters": [],
-          "units": []
+          "uniqueItems": 41,
+          "sessions": 2,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T41: Education, Culture & Daily Life (2)",
+            "T42: Education, Culture & Daily Life (3)"
+          ]
         },
         "source": "N3 app daily aggregate, 2026-12-11",
-        "checked_at": "2026-12-11T02:13:09.750Z"
+        "checked_at": "2026-12-11T02:20:54.661Z"
       }
     ],
     "contests": [
@@ -23223,6 +23228,23 @@
         "source": "N3 app daily aggregate, 2026-12-10",
         "checked_at": "2026-12-10T03:26:56.346Z",
         "replacedAt": "2026-12-10T07:58:48.782Z"
+      },
+      {
+        "date": "2026-12-11",
+        "track": "japanese",
+        "status": "partial",
+        "minutes": 0,
+        "reviewsDone": 0,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 0,
+          "sessions": 1,
+          "chapters": [],
+          "units": []
+        },
+        "source": "N3 app daily aggregate, 2026-12-11",
+        "checked_at": "2026-12-11T02:13:09.750Z",
+        "replacedAt": "2026-12-11T02:20:54.661Z"
       }
     ]
   }
