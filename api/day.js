@@ -4,7 +4,11 @@ const api=`https://api.github.com/repos/${OWNER}/${REPO}/contents/${PATH}`;
 const headers=()=>({Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',Authorization:`Bearer ${process.env.GITHUB_DATA_TOKEN}`});
 const istDate=()=>new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'});
 const uuid=()=>crypto.randomUUID();
-async function current(){const r=await fetch(api,{headers:headers(),cache:'no-store'});if(!r.ok)throw Error(`Repository read failed: ${r.status}`);const file=await r.json();return {data:JSON.parse(Buffer.from(file.content,'base64').toString('utf8')),sha:file.sha};}
+// GitHub's contents API stops returning inline content once a file passes 1 MB
+// (encoding:'none', content:''), which made every read throw and /api/day answer 502.
+// Fall back to the git blob for that sha, which serves the same bytes at any size.
+async function fileText(file){if(file.content&&file.encoding==='base64')return Buffer.from(file.content,'base64').toString('utf8');const b=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/git/blobs/${file.sha}`,{headers:{...headers(),Accept:'application/vnd.github.raw'},cache:'no-store'});if(!b.ok)throw Error(`Repository blob read failed: ${b.status}`);return await b.text();}
+async function current(){const r=await fetch(api,{headers:headers(),cache:'no-store'});if(!r.ok)throw Error(`Repository read failed: ${r.status}`);const file=await r.json();return {data:JSON.parse(await fileText(file)),sha:file.sha};}
 function view(data){const day=istDate();return {date:day,today:data.today?.date===day?data.today:null,training:data.training||null,milestones:(data.groups||[]).flatMap(g=>g.items||[]).filter(x=>x.milestones).map(x=>({projectId:x.id,items:x.milestones})),archive:(data.archive||[]).slice().reverse().map(x=>({date:x.date,label:x.label,items:x.items,note:x.note}))};}
 const limit=new Map();
 function limited(req){const key=(req.headers['x-forwarded-for']||req.socket?.remoteAddress||'unknown').split(',')[0];const now=Date.now();const v=limit.get(key)||{at:now,n:0};if(now-v.at>15*60*1000){v.at=now;v.n=0}v.n++;limit.set(key,v);return v.n>15;}
