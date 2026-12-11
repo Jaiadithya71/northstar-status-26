@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-11T04:45:00+05:30",
-  "updatedLabel": "11 Dec 2026, 04:45 AM IST",
+  "updatedAt": "2026-12-12T04:45:00+05:30",
+  "updatedLabel": "12 Dec 2026, 04:45 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
-    "date": "2026-12-11T23:30:00+05:30",
+    "date": "2026-12-12T23:30:00+05:30",
     "dateLabel": "Updated 04:45 IST",
-    "status": "11 Dec revision week",
-    "next": "NOW: Japanese N3 - Dec 13 retry, 2 days out (Nov 15 real test 81/180; reading 16/60 the only section under its bar): revision week per the class-pace plan. Dec 10 (13:28 sync, snapshot not live): every new word and all grammar A introduced - 0 non-R words and 0 grammar unseen; 182 of 191 words B-paired, 12 still unpaired; due 2,752 (1,193 vocab A + 1,559 kana B), with evening reviews unrecorded after 13:28. Scores as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40, best so far). Agent's suggestion, not a rule: 120+ on each remaining mock, under 110 a warning. Today: C1-C8 (281 words) come due at the 17:45 slot; reviews oldest first, then revision exams in the app. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. GYM PAUSED (his word Dec 10 22:11): membership ended, renewal planned after the exam - no gym check-in until then. | HANDLED BY INSTINCT (per Dec 10 reports): LinkedIn profile rebuilt and live (headline, About, Chennai, Thirdwave and Acies entries, projects, six skills; Acies corrected to Mar-Jun 2026 on his word); Featured cleanup, the two skills that would not save and the weekly posting cadence all wait until after Dec 13; N3 review-due overlap option live; grammar romaji ha fix live; Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern. | OPEN FOR HIM: add the two LinkedIn skills that would not save (Machine Learning, Deep Learning) in his app - under a minute; Featured cleanup waits until after Dec 13."
+    "status": "12 Dec, day before the retry",
+    "next": "NOW: Japanese N3 - retry tomorrow, Sun Dec 13 (Nov 15 real test 81/180; reading 16/60 was the section under its bar): Dec 11 (08:37 sync, snapshot not live, no sync after it): nothing unseen left - 0 words and 0 grammar A; due 2,963 (1,404 vocab A + 1,559 kana B), rising to about 3,641 by day end as 115 grammar A and the rest of B come due; 148 words reviewed by then with the kana B side untouched. Scores as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40); Dec 11 = 111 (37 / 37 / 37), reading 37 up from 16 in November. Today: reviews oldest first (kana B the bigger untouched half), sync after each block; confirm the hall ticket's venue and reporting time. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. GYM PAUSED (his word Dec 10 22:11): membership ended, renewal planned after the exam - no gym check-in until then. | HANDLED BY INSTINCT (per Dec 11 reports): N3 app fixes live (grammar chips under the overlap option, the count line moved behind a small i, legend only inside Options); Aspire Leaders India Foundation roles noted, reminder set for Dec 15 morning; Happpy Agent spec parked until after the exam on his word; Northstar /api/day fixed (data.json passed GitHub's 1 MB inline-read limit); Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern. | OPEN FOR HIM: the Dec 13 hall ticket (venue and reporting time) if it is not already in hand; add the two LinkedIn skills that would not save."
   },
   "groups": [
     {
@@ -3315,6 +3315,11 @@
           "next": "Run the daily sprint target: 75 new A words with same-day matched B plus 19 carryover B, reviews oldest-first at home; record practice and review taps; confirm the Nov 15 result when published.",
           "dailyLog": [
             {
+              "at": "2026-12-12T04:42:00+05:30",
+              "source": "Agent · rollover (Dec 12 header rewrite)",
+              "text": "Superseded Dec 11 header text, kept verbatim: NOW: Japanese N3 - Dec 13 retry, 2 days out (Nov 15 real test 81/180; reading 16/60 the only section under its bar): revision week per the class-pace plan. Dec 10 (13:28 sync, snapshot not live): every new word and all grammar A introduced - 0 non-R words and 0 grammar unseen; 182 of 191 words B-paired, 12 still unpaired; due 2,752 (1,193 vocab A + 1,559 kana B), with evening reviews unrecorded after 13:28. Scores as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40, best so far). Agent's suggestion, not a rule: 120+ on each remaining mock, under 110 a warning. Today: C1-C8 (281 words) come due at the 17:45 slot; reviews oldest first, then revision exams in the app. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. GYM PAUSED (his word Dec 10 22:11): membership ended, renewal planned after the exam - no gym check-in until then. | HANDLED BY INSTINCT (per Dec 10 reports): LinkedIn profile rebuilt and live (headline, About, Chennai, Thirdwave and Acies entries, projects, six skills; Acies corrected to Mar-Jun 2026 on his word); Featured cleanup, the two skills that would not save and the weekly posting cadence all wait until after Dec 13; N3 review-due overlap option live; grammar romaji ha fix live; Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern. | OPEN FOR HIM: add the two LinkedIn skills that would not save (Machine Learning, Deep Learning) in his app - under a minute; Featured cleanup waits until after Dec 13."
+            },
+            {
               "at": "2026-12-11T04:42:00+05:30",
               "source": "Agent · rollover (Dec 11 header rewrite)",
               "text": "Superseded Dec 10 header text, kept verbatim: NOW: Japanese N3 - Dec 13 retry, 3 days out (Nov 15 score 81/180 vs 95 pass; reading 16/60 the only section under its bar): revision week per the class-pace plan. Dec 10 (08:57 sync, snapshot not live): 158 non-R words still unseen, grammar A all introduced (116); B unpaired 70 words + 119 grammar, grammar B out of targets by his word (10:44); due 2,857 (1,272 vocab A + 1,585 kana B); kanji K1-K25 complete in A and B. Scores as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); 1st mock Dec 10 = 117 (45 / 32.5 / 39.5); weakest grammar+reading. Today: oldest-due reviews first (B the biggest gap), then revision exams in the app. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. | HANDLED BY INSTINCT (per Dec 9 reports): VibeStream downloads confirmed fixed by him on v1.3.3, closed; N3 review-due Options drill-down mockup sent 23:24 (overlap-word counting, build not confirmed); Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
@@ -4603,21 +4608,33 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-12-11",
-    "label": "Friday, 11 Dec",
+    "date": "2026-12-12",
+    "label": "Saturday, 12 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
     "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
     "items": [
       {
-        "id": "dec11-focus-n3",
+        "id": "dec12-focus-n3",
         "projectId": "focus-n3",
         "source": "agent",
-        "label": "Japanese N3 · Dec 13 retry",
-        "window": "Daily focus check-in · 11 Dec",
-        "target": "2 days to the retry. Latest coach read (Dec 10 13:28 sync, snapshot not live): every new word and all grammar A introduced - 0 non-R words and 0 grammar unseen; 182 of the 191 words B-paired, 12 words still unpaired on B. Due 2,752 (1,193 vocab A + 1,559 kana B), and the feed had not moved after 13:28, so unrecorded evening reviews are not in that figure. Today: C1-C8 (281 words, all graded Dec 10) come due in Review due at the 17:45 slot; reviews oldest first; then revision exams in the app (5 bunpo matome tests under Class Tests, 76 questions total; agent answer key). Sync the app after so the work can be read. Reading words (365) excluded. Scores as reported (maxima unconfirmed): Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40, best so far). Agent's suggestion, not a rule: aim 120+ on each remaining mock, treat under 110 as a warning. Nov 15 real test for reference: 81.",
+        "label": "Japanese N3 · retry tomorrow",
+        "window": "Daily focus check-in · 12 Dec",
+        "target": "Retry is tomorrow, Sun Dec 13. Latest coach read (Dec 11 08:37 sync, snapshot not live, and no sync after it): nothing unseen left - 0 words and 0 grammar A. Due 2,963 (1,404 vocab A + 1,559 kana B), rising to about 3,641 by day end as 115 grammar A and the rest of B come due. Today: reviews oldest first - the kana B side (1,559) was still untouched at that sync and is the bigger half - and sync the app after each block so the work is readable. Then revision exams in the app (5 bunpo matome tests under Class Tests, 76 questions total; agent answer key). Reading words (365) excluded. Scores as reported (maxima unconfirmed): Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40); Dec 11 = 111 (37 / 37 / 37), with reading 37 up from 16 in November. Nov 15 real test for reference: 81.",
         "status": "pending",
-        "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180; reading 16/60 is the section under its bar. Dec 10: all new words and grammar A introduced, 12 words still unpaired on B, 2,752 reviews due at the 13:28 sync; mocks 117 and 128.5. Gym paused: membership lapsed, renewal planned after the exam (his word Dec 10 22:11).",
+        "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180; reading 16/60 was the section under its bar. Dec 11: 0 unseen, due 2,963 at the 08:37 sync, 148 words reviewed with the kana B side untouched; evening mock 111 (37/37/37). Gym paused: membership lapsed, renewal planned after the exam (his word Dec 10 22:11).",
+        "impact_done": "",
+        "impact_skipped": ""
+      },
+      {
+        "id": "dec12-n3-ticket",
+        "projectId": "focus-n3",
+        "source": "agent",
+        "label": "N3 hall ticket · venue and reporting time",
+        "window": "Before tomorrow's retry · 12 Dec",
+        "target": "Confirm you have the Dec 13 hall ticket in hand and read the venue and reporting time off it. The coach could not find a December ticket in connected mail (only the November score sheet), which is not proof it is missing. If it is not there, check the inbox that got the November mail and call the centre today rather than reuse November's details.",
+        "status": "pending",
+        "progress_text": "Asked by the coach on Dec 11 08:33; no reply on record. Wording keeps the possibility that the ticket is already in hand.",
         "impact_done": "",
         "impact_skipped": ""
       }
@@ -7901,6 +7918,27 @@
           "target": "Revision week, 3 days to the retry. Latest coach read (Dec 10 08:57 sync, snapshot not live): 158 non-R words still unseen, grammar A all introduced (116). B unpaired: 70 words + 119 grammar, but grammar B is out of targets by his word (10:44: leaving out B part grammar for now). Due 2,857 (1,272 vocab A + 1,585 kana B). Today: oldest-due reviews first, B the biggest gap; then revision exams in the app (5 bunpo matome tests under Class Tests, 76 questions total; agent answer key). Sync the app after so the work can be read. New words do not count as cleared without B pairing. Reading words (365) excluded. Scores as reported (maxima unconfirmed): Term 3, Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); 1st mock, Dec 10 = 117 (45 / 32.5 / 39.5). Weakest: grammar+reading. Nov 15 real test for reference: 81.",
           "status": "pending",
           "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180 (pass 95); reading 16/60 is the section under its bar. Dec 9: 257 words reviewed in 13 sessions, 44 min; 2,972 due (1,385 A + 1,587 B); 191 new still unseen. | Dec 10 (08:57 sync): 33 new words with 32 B-paired, all 116 grammar A introduced, 87 min in 3 sessions; 158 words unseen, 0 grammar unseen; due 2,857 (1,272 vocab A + 1,585 kana B). Scores as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); 1st mock Dec 10 = 117 (45 / 32.5 / 39.5); weakest grammar+reading; Nov 15 real test 81. | Dec 10 close (13:28 sync, Dec 10 20:58 summary): all new words and grammar A introduced - 0 non-R words and 0 grammar left; 191 words + 116 grammar introduced, 182 of the 191 B-paired, 12 words still unpaired on B; 2,752 reviews due (1,193 vocab A + 1,559 kana B) and the feed had not moved since 13:28, so evening reviews are unrecorded. Scores: mocks 117 (morning) and 128.5 (evening, 47/41.5/40 - best so far). No D/P/M reply, so the check-in stays pending.",
+          "impact_done": "",
+          "impact_skipped": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Friday, 11 Dec",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
+      "items": [
+        {
+          "id": "dec11-focus-n3",
+          "projectId": "focus-n3",
+          "source": "agent",
+          "label": "Japanese N3 · Dec 13 retry",
+          "window": "Daily focus check-in · 11 Dec",
+          "target": "2 days to the retry. Latest coach read (Dec 10 13:28 sync, snapshot not live): every new word and all grammar A introduced - 0 non-R words and 0 grammar unseen; 182 of the 191 words B-paired, 12 words still unpaired on B. Due 2,752 (1,193 vocab A + 1,559 kana B), and the feed had not moved after 13:28, so unrecorded evening reviews are not in that figure. Today: C1-C8 (281 words, all graded Dec 10) come due in Review due at the 17:45 slot; reviews oldest first; then revision exams in the app (5 bunpo matome tests under Class Tests, 76 questions total; agent answer key). Sync the app after so the work can be read. Reading words (365) excluded. Scores as reported (maxima unconfirmed): Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40, best so far). Agent's suggestion, not a rule: aim 120+ on each remaining mock, treat under 110 as a warning. Nov 15 real test for reference: 81.",
+          "status": "pending",
+          "progress_text": "Target: NAT-TEST 3Q pass at the Dec 13 retry before planned Japan landing. Goal, not a reported pass. Nov 15 score: 81/180; reading 16/60 is the section under its bar. Dec 10: all new words and grammar A introduced, 12 words still unpaired on B, 2,752 reviews due at the 13:28 sync; mocks 117 and 128.5. Gym paused: membership lapsed, renewal planned after the exam (his word Dec 10 22:11). | Dec 11 (08:37 sync, the only sync that day): 0 words and 0 grammar A unseen; due 2,963 (1,404 vocab A + 1,559 kana B), reaching about 3,641 by day end as 115 grammar A and the rest of B come due; 148 vocab words reviewed, 0 kana B, 4 grammar points, 45 min in 11 sessions. Evening mock 111 (37/37/37). No D/P/M reply, so the check-in stays pending.",
           "impact_done": "",
           "impact_skipped": ""
         }
