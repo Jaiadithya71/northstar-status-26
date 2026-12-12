@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-13T04:45:00+05:30",
-  "updatedLabel": "13 Dec 2026, 04:45 AM IST",
+  "updatedAt": "2026-12-13T05:12:00+05:30",
+  "updatedLabel": "13 Dec 2026, 05:12 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-12-13T23:30:00+05:30",
     "dateLabel": "Updated 04:45 IST",
     "status": "13 Dec - exam day",
-    "next": "EXAM TODAY: NAT-TEST 3Q retry, forenoon session 10:00-12:50 at Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024. Gate by 09:15. Printed ticket (exam number 26 1200 4823 0095) and original photo ID both required. Last read before the exam: Dec 12 app aggregate 833 review events / 90 min, last write 18:28 IST, with 618 words reviewed across 20 sessions (21:09 app-chat summary). Dec 13 had already logged 496 review events / 48 min at the 01:56 IST sync. Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40); Dec 11 = 111 (37 / 37 / 37). Nov 15 real test 81/180 for reference. Result date not yet known - nothing is claimed about it here. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. GYM PAUSED (his word Dec 10 22:11): membership ended; renewal reminder set for Dec 14 10:00. | HANDLED BY INSTINCT (per Dec 12 reports): N3 app sync failure root-caused and fixed (progress file 948 KB hit GitHub's 1 MB truncation; now gzipped to about a sixth, old files still read; he confirmed Synced 13:41); ticket, venue and reporting time confirmed with him 21:30; Aspire Leaders India Foundation roles noted with a Dec 15 morning reminder; Entraply contact held until he passes N3; Northstar /api/day fix from Dec 11 holding. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "next": "EXAM TODAY: NAT-TEST 3Q retry, forenoon session 10:00-12:50 at Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024. Gate by 09:15 - a suggested arrival time, since the ticket prints no reporting time. Printed ticket and original photo ID both required. Last read before the exam: Dec 12 app aggregate 833 review events / 90 min, last write 18:28 IST, with 618 words reviewed across 20 sessions (21:09 app-chat summary). Dec 13 had already logged 496 review events / 48 min at the 01:56 IST sync. Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40); Dec 11 = 111 (37 / 37 / 37). Nov 15 real test 81/180 for reference. Result date not yet known - nothing is claimed about it here. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. GYM PAUSED (his word Dec 10 22:11): membership ended; renewal reminder set for Dec 14 10:00. | HANDLED BY INSTINCT (per Dec 12 reports): N3 app sync failure root-caused and fixed (progress file 948 KB hit GitHub's 1 MB truncation; now gzipped to about a sixth, old files still read; he confirmed Synced 13:41); ticket, venue and reporting time confirmed with him 21:30; Aspire Leaders India Foundation roles noted with a Dec 15 morning reminder; Entraply contact held until he passes N3; Northstar /api/day fix from Dec 11 holding. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -4624,8 +4624,8 @@
         "projectId": "focus-n3",
         "source": "agent",
         "label": "NAT-TEST 3Q retry · exam today",
-        "window": "Forenoon session 10:00-12:50 · gate by 09:15",
-        "target": "Be at the gate by 09:15. Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024. Session 10:00-12:50 (ABK-AOTS forenoon slot, confirmed from the November mail). Take the printed ticket (exam number 26 1200 4823 0095) and your original photo ID - the ticket asks for both. Tap this done once you have written it.",
+        "window": "Forenoon session 10:00-12:50 · suggested arrival 09:15",
+        "target": "Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024. Session 10:00-12:50 (ABK-AOTS forenoon slot, confirmed from the November mail). Be at the gate by 09:15 - a suggested arrival time, not a reporting time: the ticket prints none. Take the printed ticket and your original photo ID; the ticket asks for both. Tap this done once you have written it.",
         "status": "pending",
         "progress_text": "Retry day. Nov 15 real test: 81/180 (reading 16/60 the section under its bar). Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 and 128.5; Dec 11 = 111 (37/37/37), reading up to 37. Dec 12: 618 words reviewed across 20 sessions, 90 min. Result date not yet known.",
         "impact_done": "",
@@ -7964,7 +7964,7 @@
           "window": "Before tomorrow's retry · 12 Dec",
           "target": "Confirm you have the Dec 13 hall ticket in hand and read the venue and reporting time off it. The coach could not find a December ticket in connected mail (only the November score sheet), which is not proof it is missing. If it is not there, check the inbox that got the November mail and call the centre today rather than reuse November's details.",
           "status": "done",
-          "progress_text": "Resolved Dec 12: he sent the Dec 13 ticket (exam number 26 1200 4823 0095), gave the venue, and the time was confirmed from the ABK-AOTS mail - Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024; forenoon session 10:00-12:50; gate by 9:15; printed ticket and original photo ID.",
+          "progress_text": "Resolved Dec 12: he sent the Dec 13 ticket, gave the venue, and the time was confirmed from the ABK-AOTS mail - Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024; forenoon session 10:00-12:50; gate by 9:15 as a suggested arrival time (the ticket prints no reporting time); printed ticket and original photo ID.",
           "impact_done": "",
           "impact_skipped": ""
         }
