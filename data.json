@@ -9663,12 +9663,12 @@
         "date": "2026-12-12",
         "track": "japanese",
         "status": "done",
-        "minutes": 55,
-        "reviewsDone": 537,
+        "minutes": 57,
+        "reviewsDone": 560,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 431,
-          "sessions": 12,
+          "sessions": 13,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9686,7 +9686,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-12",
-        "checked_at": "2026-12-12T09:07:15.873Z"
+        "checked_at": "2026-12-12T09:09:08.796Z"
       }
     ],
     "contests": [
@@ -24111,6 +24111,36 @@
         "source": "N3 app daily aggregate, 2026-12-12",
         "checked_at": "2026-12-12T08:52:36.595Z",
         "replacedAt": "2026-12-12T09:07:15.873Z"
+      },
+      {
+        "date": "2026-12-12",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 55,
+        "reviewsDone": 537,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 431,
+          "sessions": 12,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality",
+            "T02: Human Relations 2: Relationships and Feelings",
+            "T03: Daily Life 1: Daily Routine & Housework",
+            "T04: Daily Life 2: Food and Dining",
+            "T05: Daily Life 3: Housing and Town",
+            "T06: Beauty and Health",
+            "T07: Hospital",
+            "T08: Hobbies and Travel 1: Sports and Arts",
+            "T09: Hobbies and Travel 2: Fashion",
+            "T10: Hobbies and Travel 3: Travel"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-12",
+        "checked_at": "2026-12-12T09:07:15.873Z",
+        "replacedAt": "2026-12-12T09:09:08.796Z"
       }
     ]
   }
