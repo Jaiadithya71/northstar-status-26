@@ -9696,12 +9696,12 @@
         "date": "2026-12-13",
         "track": "japanese",
         "status": "done",
-        "minutes": 13,
-        "reviewsDone": 120,
+        "minutes": 15,
+        "reviewsDone": 151,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 92,
-          "sessions": 2,
+          "sessions": 3,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9711,7 +9711,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-13",
-        "checked_at": "2026-12-12T19:49:43.047Z"
+        "checked_at": "2026-12-12T19:52:11.307Z"
       }
     ],
     "contests": [
@@ -24413,6 +24413,28 @@
         "source": "N3 app daily aggregate, 2026-12-13",
         "checked_at": "2026-12-12T19:44:02.086Z",
         "replacedAt": "2026-12-12T19:49:43.047Z"
+      },
+      {
+        "date": "2026-12-13",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 13,
+        "reviewsDone": 120,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 92,
+          "sessions": 2,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T15: Society 1: Incidents & Accidents"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-13",
+        "checked_at": "2026-12-12T19:49:43.047Z",
+        "replacedAt": "2026-12-12T19:52:11.307Z"
       }
     ]
   }
