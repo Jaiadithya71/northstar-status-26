@@ -9658,6 +9658,26 @@
         },
         "source": "N3 app daily aggregate, 2026-12-11",
         "checked_at": "2026-12-12T07:31:17.802Z"
+      },
+      {
+        "date": "2026-12-12",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 2,
+        "reviewsDone": 37,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 37,
+          "sessions": 1,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-12",
+        "checked_at": "2026-12-12T07:33:35.478Z"
       }
     ],
     "contests": [
