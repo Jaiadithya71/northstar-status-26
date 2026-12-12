@@ -9696,23 +9696,24 @@
         "date": "2026-12-13",
         "track": "japanese",
         "status": "done",
-        "minutes": 27,
-        "reviewsDone": 279,
+        "minutes": 33,
+        "reviewsDone": 341,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 132,
-          "sessions": 6,
+          "uniqueItems": 174,
+          "sessions": 7,
           "chapters": [
             "Part 1: Topics"
           ],
           "units": [
             "T14: Work 2: Computers, Mail, Phone, etc.",
             "T15: Society 1: Incidents & Accidents",
-            "T16: Society 2: Politics and Economy"
+            "T16: Society 2: Politics and Economy",
+            "T17: Events and Religion"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-13",
-        "checked_at": "2026-12-12T20:05:40.140Z"
+        "checked_at": "2026-12-12T20:11:45.275Z"
       }
     ],
     "contests": [
@@ -24503,6 +24504,29 @@
         "source": "N3 app daily aggregate, 2026-12-13",
         "checked_at": "2026-12-12T20:01:36.790Z",
         "replacedAt": "2026-12-12T20:05:40.140Z"
+      },
+      {
+        "date": "2026-12-13",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 27,
+        "reviewsDone": 279,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 132,
+          "sessions": 6,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T15: Society 1: Incidents & Accidents",
+            "T16: Society 2: Politics and Economy"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-13",
+        "checked_at": "2026-12-12T20:05:40.140Z",
+        "replacedAt": "2026-12-12T20:11:45.274Z"
       }
     ]
   }
