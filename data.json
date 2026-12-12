@@ -9696,12 +9696,12 @@
         "date": "2026-12-13",
         "track": "japanese",
         "status": "done",
-        "minutes": 42,
-        "reviewsDone": 427,
+        "minutes": 48,
+        "reviewsDone": 496,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 219,
-          "sessions": 8,
+          "sessions": 9,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9714,7 +9714,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-13",
-        "checked_at": "2026-12-12T20:20:45.663Z"
+        "checked_at": "2026-12-12T20:26:51.772Z"
       }
     ],
     "contests": [
@@ -24552,6 +24552,31 @@
         "source": "N3 app daily aggregate, 2026-12-13",
         "checked_at": "2026-12-12T20:11:45.275Z",
         "replacedAt": "2026-12-12T20:20:45.662Z"
+      },
+      {
+        "date": "2026-12-13",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 42,
+        "reviewsDone": 427,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 219,
+          "sessions": 8,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T15: Society 1: Incidents & Accidents",
+            "T16: Society 2: Politics and Economy",
+            "T17: Events and Religion",
+            "T18: Nature 1: Seasons/Weather, Geography"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-13",
+        "checked_at": "2026-12-12T20:20:45.663Z",
+        "replacedAt": "2026-12-12T20:26:51.772Z"
       }
     ]
   }
