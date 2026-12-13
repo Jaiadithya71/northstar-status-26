@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-13T05:12:00+05:30",
-  "updatedLabel": "13 Dec 2026, 05:12 AM IST",
+  "updatedAt": "2026-12-14T04:45:00+05:30",
+  "updatedLabel": "14 Dec 2026, 04:45 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
-    "date": "2026-12-13T23:30:00+05:30",
+    "date": "2026-12-14T23:30:00+05:30",
     "dateLabel": "Updated 04:45 IST",
-    "status": "13 Dec - exam day",
-    "next": "EXAM TODAY: NAT-TEST 3Q retry, forenoon session 10:00-12:50 at Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024. Gate by 09:15 - a suggested arrival time, since the ticket prints no reporting time. Printed ticket and original photo ID both required. Last read before the exam: Dec 12 app aggregate 833 review events / 90 min, last write 18:28 IST, with 618 words reviewed across 20 sessions (21:09 app-chat summary). Dec 13 had already logged 496 review events / 48 min at the 01:56 IST sync. Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40); Dec 11 = 111 (37 / 37 / 37). Nov 15 real test 81/180 for reference. Result date not yet known - nothing is claimed about it here. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. GYM PAUSED (his word Dec 10 22:11): membership ended; renewal reminder set for Dec 14 10:00. | HANDLED BY INSTINCT (per Dec 12 reports): N3 app sync failure root-caused and fixed (progress file 948 KB hit GitHub's 1 MB truncation; now gzipped to about a sixth, old files still read; he confirmed Synced 13:41); ticket, venue and reporting time confirmed with him 21:30; Aspire Leaders India Foundation roles noted with a Dec 15 morning reminder; Entraply contact held until he passes N3; Northstar /api/day fix from Dec 11 holding. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "status": "14 Dec - result watch",
+    "next": "EXAM WRITTEN: NAT-TEST 3Q retry sat on Sun Dec 13 at Meenakshi Sundararajan Engineering College, Kodambakkam. His own read at 13:46: 'Done my exam well, I think', with his own pass estimate around 65%, which he lowered after hearing the room - his estimate, not a result. Result expected Wed Dec 16 or Thu Dec 17 and checked then; nothing is claimed about it here. Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 and 128.5; Dec 11 = 111 (37 / 37 / 37). Last app activity: Dec 13 aggregate 1,430 review events / 421 min, written 09:20 IST before the paper. His word Dec 13 13:56: everything stays paused until the result, treated as cool-down time - no study checkpoints, no review counts until he says so. | PAUSED UNTIL THE RESULT (his word Dec 13; earlier scope from Nov 26 and Dec 8): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, the reminder list he asked me to hold; ACK-style reel idea parked. GYM: membership ended Dec 10, renewal due today - reminder at 10:00; sessions stay Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 13 reports): exam-day logistics done (gate 09:15, paper 10:00-12:50, printed ticket and original photo ID); the candidate number is kept off this public board after the Dec 13 privacy fix, and the two older commits holding it in the public repo stay as they are by his and your call; Aspire Leaders India Foundation roles with a Dec 15 morning reminder; Entraply contact held until he passes N3. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -3315,6 +3315,11 @@
           "next": "Run the daily sprint target: 75 new A words with same-day matched B plus 19 carryover B, reviews oldest-first at home; record practice and review taps; confirm the Nov 15 result when published.",
           "dailyLog": [
             {
+              "at": "2026-12-14T04:42:00+05:30",
+              "source": "Agent · rollover (Dec 14 header rewrite, post-exam)",
+              "text": "Superseded Dec 13 header text, kept verbatim: EXAM TODAY: NAT-TEST 3Q retry, forenoon session 10:00-12:50 at Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024. Gate by 09:15 - a suggested arrival time, since the ticket prints no reporting time. Printed ticket and original photo ID both required. Last read before the exam: Dec 12 app aggregate 833 review events / 90 min, last write 18:28 IST, with 618 words reviewed across 20 sessions (21:09 app-chat summary). Dec 13 had already logged 496 review events / 48 min at the 01:56 IST sync. Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40); Dec 11 = 111 (37 / 37 / 37). Nov 15 real test 81/180 for reference. Result date not yet known - nothing is claimed about it here. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. GYM PAUSED (his word Dec 10 22:11): membership ended; renewal reminder set for Dec 14 10:00. | HANDLED BY INSTINCT (per Dec 12 reports): N3 app sync failure root-caused and fixed (progress file 948 KB hit GitHub's 1 MB truncation; now gzipped to about a sixth, old files still read; he confirmed Synced 13:41); ticket, venue and reporting time confirmed with him 21:30; Aspire Leaders India Foundation roles noted with a Dec 15 morning reminder; Entraply contact held until he passes N3; Northstar /api/day fix from Dec 11 holding. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+            },
+            {
               "at": "2026-12-13T04:42:00+05:30",
               "source": "Agent · rollover (Dec 13 header rewrite, exam day)",
               "text": "Superseded Dec 12 header text, kept verbatim: NOW: Japanese N3 - retry tomorrow, Sun Dec 13 (Nov 15 real test 81/180; reading 16/60 was the section under its bar): Dec 11, last verified sync 12:17 IST: nothing unseen left - 0 words and 0 grammar A; 156 distinct vocab A, 0 kana B and 4 grammar A reviewed. Due 3,635 at the 19:40 IST evening check (1,680 vocab A + 1,840 kana B + 115 grammar A). The 08:37 IST morning snapshot (148 vocab A, 2,963 due) was not the day's last word. Scores as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 (45 / 32.5 / 39.5) and 128.5 (47 / 41.5 / 40); Dec 11 = 111 (37 / 37 / 37), reading 37 up from 16 in November. Today: reviews oldest first (kana B the bigger untouched half), sync after each block; confirm the hall ticket's venue and reporting time. Reading words (365) excluded. App feed counts are grade events with idle-inclusive minutes, not verified study | PAUSED UNTIL HE PASSES N3 (his word Nov 26; Mind, Gently batches added Dec 8, his word): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches; ACK-style reel idea parked. GYM PAUSED (his word Dec 10 22:11): membership ended, renewal planned after the exam - no gym check-in until then. | HANDLED BY INSTINCT (per Dec 11 reports): N3 app fixes live (grammar chips under the overlap option, the count line moved behind a small i, legend only inside Options); Aspire Leaders India Foundation roles noted, reminder set for Dec 15 morning; Happpy Agent spec parked until after the exam on his word; Northstar /api/day fixed (data.json passed GitHub's 1 MB inline-read limit); Dean SWAS refund follow-up sent Nov 30, reply watch in place. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern. | OPEN FOR HIM: the Dec 13 hall ticket (venue and reporting time) if it is not already in hand; add the two LinkedIn skills that would not save."
@@ -4613,21 +4618,21 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-12-13",
-    "label": "Sunday, 13 Dec",
+    "date": "2026-12-14",
+    "label": "Monday, 14 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
     "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
     "items": [
       {
-        "id": "dec13-exam-n3",
-        "projectId": "focus-n3",
-        "source": "agent",
-        "label": "NAT-TEST 3Q retry · exam today",
-        "window": "Forenoon session 10:00-12:50 · suggested arrival 09:15",
-        "target": "Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024. Session 10:00-12:50 (ABK-AOTS forenoon slot, confirmed from the November mail). Be at the gate by 09:15 - a suggested arrival time, not a reporting time: the ticket prints none. Take the printed ticket and your original photo ID; the ticket asks for both. Tap this done once you have written it.",
+        "id": "dec14-gym-renewal",
+        "projectId": "gym",
+        "source": "user",
+        "label": "Gym membership renewal",
+        "window": "After the exam · reminder at 10:00",
+        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Nothing is scheduled until it is renewed, so tap this once it is paid for.",
         "status": "pending",
-        "progress_text": "Retry day. Nov 15 real test: 81/180 (reading 16/60 the section under its bar). Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 and 128.5; Dec 11 = 111 (37/37/37), reading up to 37. Dec 12: 618 words reviewed across 20 sessions, 90 min. Result date not yet known.",
+        "progress_text": "His word Dec 10 22:11. Reminder set with him for Dec 14 10:00. Session schedule stays Mon/Wed/Fri 20:00-21:00 from his own meal-prep documents.",
         "impact_done": "",
         "impact_skipped": ""
       }
@@ -7965,6 +7970,27 @@
           "target": "Confirm you have the Dec 13 hall ticket in hand and read the venue and reporting time off it. The coach could not find a December ticket in connected mail (only the November score sheet), which is not proof it is missing. If it is not there, check the inbox that got the November mail and call the centre today rather than reuse November's details.",
           "status": "done",
           "progress_text": "Resolved Dec 12: he sent the Dec 13 ticket, gave the venue, and the time was confirmed from the ABK-AOTS mail - Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024; forenoon session 10:00-12:50; gate by 9:15 as a suggested arrival time (the ticket prints no reporting time); printed ticket and original photo ID.",
+          "impact_done": "",
+          "impact_skipped": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "label": "Sunday, 13 Dec",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
+      "items": [
+        {
+          "id": "dec13-exam-n3",
+          "projectId": "focus-n3",
+          "source": "agent",
+          "label": "NAT-TEST 3Q retry · exam today",
+          "window": "Forenoon session 10:00-12:50 · suggested arrival 09:15",
+          "target": "Meenakshi Sundararajan Engineering College, 363 Arcot Road, Kodambakkam, Chennai 600024. Session 10:00-12:50 (ABK-AOTS forenoon slot, confirmed from the November mail). Be at the gate by 09:15 - a suggested arrival time, not a reporting time: the ticket prints none. Take the printed ticket and your original photo ID; the ticket asks for both. Tap this done once you have written it.",
+          "status": "done",
+          "progress_text": "Retry day. Nov 15 real test: 81/180 (reading 16/60 the section under its bar). Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 and 128.5; Dec 11 = 111 (37/37/37), reading up to 37. Dec 12: 618 words reviewed across 20 sessions, 90 min. Result date not yet known. | Dec 13: exam written. His own report at 13:46 - 'Done my exam well, I think', with his own pass estimate at about 65%, which he lowered after hearing the room. He asked that everything stay paused until the result, calling it cool-down time; agreed, and the result is expected Wed Dec 16 or Thu Dec 17, checked then.",
           "impact_done": "",
           "impact_skipped": ""
         }
