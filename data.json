@@ -9722,12 +9722,12 @@
         "date": "2026-12-13",
         "track": "japanese",
         "status": "done",
-        "minutes": 333,
-        "reviewsDone": 608,
+        "minutes": 338,
+        "reviewsDone": 660,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 315,
-          "sessions": 11,
+          "uniqueItems": 354,
+          "sessions": 12,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9738,11 +9738,12 @@
             "T17: Events and Religion",
             "T18: Nature 1: Seasons/Weather, Geography",
             "T19: Nature 2: Plants and Animals",
-            "T20: Numbers and Quantities"
+            "T20: Numbers and Quantities",
+            "T21: Time"
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-13",
-        "checked_at": "2026-12-13T01:15:04.436Z"
+        "checked_at": "2026-12-13T01:20:33.565Z"
       }
     ],
     "contests": [
@@ -24656,6 +24657,33 @@
         "source": "N3 app daily aggregate, 2026-12-13",
         "checked_at": "2026-12-13T01:13:03.838Z",
         "replacedAt": "2026-12-13T01:15:04.436Z"
+      },
+      {
+        "date": "2026-12-13",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 333,
+        "reviewsDone": 608,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 315,
+          "sessions": 11,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T15: Society 1: Incidents & Accidents",
+            "T16: Society 2: Politics and Economy",
+            "T17: Events and Religion",
+            "T18: Nature 1: Seasons/Weather, Geography",
+            "T19: Nature 2: Plants and Animals",
+            "T20: Numbers and Quantities"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-13",
+        "checked_at": "2026-12-13T01:15:04.436Z",
+        "replacedAt": "2026-12-13T01:20:33.565Z"
       }
     ]
   }
