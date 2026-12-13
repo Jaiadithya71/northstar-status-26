@@ -9722,12 +9722,12 @@
         "date": "2026-12-13",
         "track": "japanese",
         "status": "done",
-        "minutes": 385,
-        "reviewsDone": 1032,
+        "minutes": 387,
+        "reviewsDone": 1049,
         "metricVersion": 2,
         "dayStats": {
           "uniqueItems": 549,
-          "sessions": 23,
+          "sessions": 24,
           "chapters": [
             "Part 1: Topics",
             "Part 2: Characteristics"
@@ -9757,7 +9757,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-13",
-        "checked_at": "2026-12-13T02:59:12.378Z"
+        "checked_at": "2026-12-13T03:12:17.930Z"
       }
     ],
     "contests": [
@@ -25083,6 +25083,48 @@
         "source": "N3 app daily aggregate, 2026-12-13",
         "checked_at": "2026-12-13T02:47:24.650Z",
         "replacedAt": "2026-12-13T02:59:12.378Z"
+      },
+      {
+        "date": "2026-12-13",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 385,
+        "reviewsDone": 1032,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 549,
+          "sessions": 23,
+          "chapters": [
+            "Part 1: Topics",
+            "Part 2: Characteristics"
+          ],
+          "units": [
+            "C01: Part 2 Chapter 1: Native Japanese Verbs (Wago)",
+            "C02: Part 2 Chapter 2: Sino-Japanese Verbs (Kango)",
+            "C04: Part 2 Chapter 4: Adverbs",
+            "C06: Part 2 Chapter 6: Easily Confused Words",
+            "C08: Part 2 Chapter 8: Word Formation (Compounds & Affixes)",
+            "T14: Work 2: Computers, Mail, Phone, etc.",
+            "T15: Society 1: Incidents & Accidents",
+            "T16: Society 2: Politics and Economy",
+            "T17: Events and Religion",
+            "T18: Nature 1: Seasons/Weather, Geography",
+            "T19: Nature 2: Plants and Animals",
+            "T20: Numbers and Quantities",
+            "T21: Time",
+            "T31: Kunyomi: Nouns",
+            "T32: Kunyomi: Verbs (1)",
+            "T33: Kunyomi: Verbs (2)",
+            "T34: Kunyomi: Adjectives & Others",
+            "T35: Multi-Word Building Kanji: Onyomi",
+            "T36: Kanji Forming Many Words: Onyomi & Kunyomi",
+            "T37: Politics, Economy & Society (1)",
+            "T38: Politics, Economy & Society (2)"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-13",
+        "checked_at": "2026-12-13T02:59:12.378Z",
+        "replacedAt": "2026-12-13T03:12:17.929Z"
       }
     ]
   }
