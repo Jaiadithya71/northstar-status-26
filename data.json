@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-14T04:45:00+05:30",
-  "updatedLabel": "14 Dec 2026, 04:45 AM IST",
+  "updatedAt": "2026-12-14T04:43:00+05:30",
+  "updatedLabel": "14 Dec 2026, 04:43 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-12-14T23:30:00+05:30",
     "dateLabel": "Updated 04:45 IST",
     "status": "14 Dec - result watch",
-    "next": "EXAM WRITTEN: NAT-TEST 3Q retry sat on Sun Dec 13 at Meenakshi Sundararajan Engineering College, Kodambakkam. His own read at 13:46: 'Done my exam well, I think', with his own pass estimate around 65%, which he lowered after hearing the room - his estimate, not a result. Result expected Wed Dec 16 or Thu Dec 17 and checked then; nothing is claimed about it here. Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 and 128.5; Dec 11 = 111 (37 / 37 / 37). Last app activity: Dec 13 aggregate 1,430 review events / 421 min, written 09:20 IST before the paper. His word Dec 13 13:56: everything stays paused until the result, treated as cool-down time - no study checkpoints, no review counts until he says so. | PAUSED UNTIL THE RESULT (his word Dec 13; earlier scope from Nov 26 and Dec 8): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, the reminder list he asked me to hold; ACK-style reel idea parked. GYM: membership ended Dec 10, renewal due today - reminder at 10:00; sessions stay Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 13 reports): exam-day logistics done (gate 09:15, paper 10:00-12:50, printed ticket and original photo ID); the candidate number is kept off this public board after the Dec 13 privacy fix, and the two older commits holding it in the public repo stay as they are by his and your call; Aspire Leaders India Foundation roles with a Dec 15 morning reminder; Entraply contact held until he passes N3. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "next": "EXAM WRITTEN: NAT-TEST 3Q retry sat on Sun Dec 13 at Meenakshi Sundararajan Engineering College, Kodambakkam. His own read at 13:46: 'Done my exam well, I think', with his own pass estimate around 65%, which he lowered after hearing the room - his estimate, not a result. Result expected Wed Dec 16 or Thu Dec 17 and checked then; nothing is claimed about it here. Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 and 128.5; Dec 11 = 111 (37 / 37 / 37). Last app activity: Dec 13 aggregate 1,430 review events / 421 min, written 09:20 IST before the paper. His word Dec 13 13:56: everything stays paused until the result, treated as cool-down time - no study checkpoints, no review counts until he says so. | PAUSED UNTIL THE RESULT (his word Dec 13; earlier scope from Nov 26 and Dec 8): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, the reminder list he asked me to hold; ACK-style reel idea parked. GYM: membership ended Dec 10 and renewal is due, his to do whenever he likes; the nudge is gated to Dec 18 with the rest of the paused list, so none is coming today; sessions stay Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 13 reports): exam-day logistics done (gate 09:15, paper 10:00-12:50, printed ticket and original photo ID); the candidate number is kept off this public board after the Dec 13 privacy fix, and the two older commits holding it in the public repo stay as they are by his and your call; Aspire Leaders India Foundation roles with a Dec 15 morning reminder; Entraply contact held until he passes N3. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -4629,10 +4629,10 @@
         "projectId": "gym",
         "source": "user",
         "label": "Gym membership renewal",
-        "window": "After the exam · reminder at 10:00",
-        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Nothing is scheduled until it is renewed, so tap this once it is paid for.",
+        "window": "Due after the exam · nudge after the result",
+        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Nothing is scheduled until it is renewed, and it is his to do whenever he likes. The reminder for it was moved to Dec 18 because he asked everything to stay paused until the result, so no nudge is coming today. Tap this once it is paid for.",
         "status": "pending",
-        "progress_text": "His word Dec 10 22:11. Reminder set with him for Dec 14 10:00. Session schedule stays Mon/Wed/Fri 20:00-21:00 from his own meal-prep documents.",
+        "progress_text": "His word Dec 10 22:11. The Dec 14 10:00 reminder was gated to Dec 18 at his Dec 13 request that everything stay paused until the result; the card stays as a thing he may do whenever he likes. Session schedule stays Mon/Wed/Fri 20:00-21:00 from his own meal-prep documents, once renewed.",
         "impact_done": "",
         "impact_skipped": ""
       }
