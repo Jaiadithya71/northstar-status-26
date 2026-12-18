@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-18T04:45:00+05:30",
-  "updatedLabel": "18 Dec 2026, 04:45 AM IST",
+  "updatedAt": "2026-12-19T04:45:00+05:30",
+  "updatedLabel": "19 Dec 2026, 04:45 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
-    "date": "2026-12-18T23:30:00+05:30",
+    "date": "2026-12-19T23:30:00+05:30",
     "dateLabel": "Updated 04:45 IST",
-    "status": "18 Dec - N3 passed",
-    "next": "PASSED: NAT-TEST 3Q, December sitting. His number is on the December 3Q pass list - https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html - confirmed Dec 17 12:15 and re-verified 20:45. The results index still shows nothing for December, so anyone checking the index alone will think it is not out; the pass list has its own address. Score report not read yet, so no score is claimed here. The Dec 13 pause was 'until I get the result', and the result is in, so the restart list is live: 25 rows at https://n3-start-line-7q2x.vercel.app, read open to anyone with the link, edits behind his PIN, notes public. Nearest deadline on it: Infosys assessment Sun 20 Dec, with no venue mail in the synced inbox yet - the 2020 Gmail is where it would land. DSA restarts at LeetCode 1,571 against the 1,850 gate. | UNPAUSED BY THE PASS, but each waits on his word: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, Aspire Leaders roles; ACK-style reel idea was parked until N3, so it is due an ask now. GYM: membership ended Dec 10, renewal due and the held nudge lands today; sessions Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 17 reports): the 5 Year Plan site rebuilt on his own budget and live at https://eight-crore-roadmap.vercel.app - ¥8M base gives Rs 94,10,859 by Dec 2031 (Rs 70,32,342 in today's rupees), and on computed net pay the India path at Rs 28.5L gives Rs 1,08,02,334, so the tie broke toward India with a break-even salary of Rs 23.94L; the restart checklist shipped as a tickable site (n3-start-line-7q2x.vercel.app, PIN 2004, no-index); N3 app got Google sign-in with per-user storage on a preview, restore proven after a full storage wipe; Outlier account found deactivated after a review for a Community Guidelines violation (notice in the 71 inbox), pending payments may be reviewed or withheld - alternatives checked, DataAnnotation first and micro1 second; Dean SWAS closed with the Rs 2,000 refund received. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "status": "19 Dec - post-N3 restart",
+    "next": "N3 PASSED (Dec 13 sitting): his number is on the December 3Q pass list - https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html - confirmed Dec 17 12:15, re-verified 20:45, and re-shown to him Dec 18 10:49 with the 合格者発表 page. The results index still shows nothing for December, so anyone checking the index alone will think it is not out. Score report not read, so no score is claimed. NEXT HARD DEADLINE: Infosys assessment tomorrow, Sun 20 Dec, Chennai - venue and time unconfirmed, the confirmation goes to the 2020 Gmail and nothing has reached the connected inbox. | RESTART: 25-row list at https://n3-start-line-7q2x.vercel.app (read open, edits behind his PIN, notes public) - no rows ticked as of Dec 18. DSA restarts at LeetCode 1,571 against the 1,850 gate, and the A2Z revision app is rebuilt on his own notes at https://a2z-revision.vercel.app. Still waiting on his word, each unpaused by the pass: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, ALIF roles (both roles resurfaced Dec 18), ACK-style reel idea. GYM: membership ended Dec 10, renewal still due, nudge landed Dec 18; sessions Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 18 reports): N3 app cloud sync live (merge 958bcfd - Google sign-in and per-user progress for new users, his Gist card untouched underneath); onboarding built (start card, per-tab hints, permanent lesson key for K/R/C/G, grade explanation moved to a pre-session sheet and behind the question mark, buttons unmoved); a real scheduler defect found and fixed - every review interval was clamped to the hardcoded 13 Dec exam date, which collapsed all gaps to one day, and the scheduler now reads the date from Settings; A2Z revision app rebuilt with his own prose on the card back and code behind a button (his option 3), after a Claude-driven card redesign; ALIF Program and Technology Coordinator roles brought back for him; asked Maha's Instinct about taking on the saree and astro channels with images from the private repo, no answer yet; 15-word N3 vocabulary set for the AI-and-me discussion. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -3315,6 +3315,11 @@
           "next": "Run the daily sprint target: 75 new A words with same-day matched B plus 19 carryover B, reviews oldest-first at home; record practice and review taps; confirm the Nov 15 result when published.",
           "dailyLog": [
             {
+              "at": "2026-12-19T04:42:00+05:30",
+              "source": "Agent · rollover (Dec 19 header rewrite)",
+              "text": "Superseded Dec 18 header text, kept verbatim: PASSED: NAT-TEST 3Q, December sitting. His number is on the December 3Q pass list - https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html - confirmed Dec 17 12:15 and re-verified 20:45. The results index still shows nothing for December, so anyone checking the index alone will think it is not out; the pass list has its own address. Score report not read yet, so no score is claimed here. The Dec 13 pause was 'until I get the result', and the result is in, so the restart list is live: 25 rows at https://n3-start-line-7q2x.vercel.app, read open to anyone with the link, edits behind his PIN, notes public. Nearest deadline on it: Infosys assessment Sun 20 Dec, with no venue mail in the synced inbox yet - the 2020 Gmail is where it would land. DSA restarts at LeetCode 1,571 against the 1,850 gate. | UNPAUSED BY THE PASS, but each waits on his word: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, Aspire Leaders roles; ACK-style reel idea was parked until N3, so it is due an ask now. GYM: membership ended Dec 10, renewal due and the held nudge lands today; sessions Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 17 reports): the 5 Year Plan site rebuilt on his own budget and live at https://eight-crore-roadmap.vercel.app - ¥8M base gives Rs 94,10,859 by Dec 2031 (Rs 70,32,342 in today's rupees), and on computed net pay the India path at Rs 28.5L gives Rs 1,08,02,334, so the tie broke toward India with a break-even salary of Rs 23.94L; the restart checklist shipped as a tickable site (n3-start-line-7q2x.vercel.app, PIN 2004, no-index); N3 app got Google sign-in with per-user storage on a preview, restore proven after a full storage wipe; Outlier account found deactivated after a review for a Community Guidelines violation (notice in the 71 inbox), pending payments may be reviewed or withheld - alternatives checked, DataAnnotation first and micro1 second; Dean SWAS closed with the Rs 2,000 refund received. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+            },
+            {
               "at": "2026-12-18T04:42:00+05:30",
               "source": "Agent · rollover (Dec 18 header rewrite, passed)",
               "text": "Superseded Dec 17 header text, kept verbatim: RESULT WATCH: NAT-TEST 3Q retry was sat Sun Dec 13. Still not published as of the last check on Dec 16 - nat-test.jp still showed November as the newest month at 12:47 and 13:47 IST, and the page is being checked hourly now. Nothing is claimed about the outcome. His own read right after the paper: 'Done my exam well, I think', with his own pass estimate around 65%. Build-up as reported, maxima unconfirmed: Term 3 Dec 9 = 121 (45 kanji / 32 grammar+reading / 44 listening); mocks Dec 10 = 117 and 128.5; Dec 11 = 111 (37 / 37 / 37). His word Dec 13 13:56: everything stays paused until the result. | PAUSED UNTIL THE RESULT (his word Dec 13; earlier scope from Nov 26 and Dec 8): daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, the reminder list he asked me to hold (gym renewal nudge and Aspire Leaders roles, both gated to Dec 18); ACK-style reel idea parked. GYM: membership ended Dec 10 and renewal is due, his to do whenever he likes; sessions stay Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 16 reports): result page checked hourly from 12:06, nothing published; class-leave message drafted in the register his own group uses (English, Sensei) and he sent it, so Dec 16 was a missed class day; subtitle extension 0.5.0 on the drop page; UBS 2027 metals read translated into 22K per-8g rupees for him; dowry-gold analysis run on the paper's published tables only (the microdata is not public, said so up front); ReelSaga Gold Digger - two parts found Public and blocked were set to Private, plus a fourth part flagged, all verified in Studio, no appeals filed; Muse referral checked as genuine but not signed up for him. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
@@ -4638,33 +4643,33 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-12-18",
-    "label": "Friday, 18 Dec",
+    "date": "2026-12-19",
+    "label": "Saturday, 19 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
     "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
     "items": [
       {
-        "id": "dec18-restart-list",
-        "projectId": "focus-n3",
+        "id": "dec19-infosys-confirm",
+        "projectId": "focus-job-switch",
         "source": "agent",
-        "label": "Work the restart list (25 rows)",
-        "window": "Starts now that N3 is passed · 18 Dec",
-        "target": "N3 is passed, so the list he asked for after the exam is live: 25 rows at https://n3-start-line-7q2x.vercel.app - deadline first, then what moves the switch, then the nine that only move on his word. Read is open to anyone with the link, ticking needs the PIN he set (2004) once per device, and the note lines are public, so nothing private goes in them. The nearest deadline on it is the Infosys assessment on Sunday 20 Dec; no venue mail has reached the synced inbox yet. Tick rows as they are done.",
+        "label": "Infosys assessment · venue and time",
+        "window": "Exam tomorrow, Sun 20 Dec · confirm today",
+        "target": "The assessment is tomorrow, Sunday 20 December, in Chennai. The venue and reporting time are still unconfirmed: the confirmation goes to the 2020 Gmail, and nothing has reached the inbox that is connected. Check that inbox today and forward the mail; if it never arrived, say go and it gets chased with Infosys today rather than Monday. Tap this once the venue and time are in hand.",
         "status": "pending",
-        "progress_text": "Built Dec 17 at his request (a site he can tick rather than a page), verified with ticks surviving a reload and a read-back from storage. 25 rows: deadlines, then the switch, then nine that wait on his word.",
+        "progress_text": "Asked Dec 18 13:35 and repeated in the restart list as the nearest deadline. No venue mail seen in the synced inbox as of this rollover.",
         "impact_done": "",
         "impact_skipped": ""
       },
       {
-        "id": "dec18-gym-renewal",
+        "id": "dec19-gym-renewal",
         "projectId": "gym",
         "source": "user",
         "label": "Gym membership renewal",
-        "window": "Due since Dec 10 · nudge lands today",
-        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). The nudge he asked to hold until the result was gated to today, so this is the day it lands. Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
+        "window": "Due since Dec 10 · nudge landed Dec 18",
+        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). The nudge landed on Dec 18 as gated. Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
         "status": "pending",
-        "progress_text": "His word Dec 10 22:11. Carried from Dec 14 to Dec 17, all unreported. The nudge was gated to Dec 18 at his Dec 13 request that everything stay paused until the result, and the result is in.",
+        "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 18, all unreported.",
         "impact_done": "",
         "impact_skipped": ""
       }
@@ -8107,6 +8112,39 @@
           "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Nothing is scheduled until it is renewed, and it is his to do whenever he likes. The reminder for it is gated to Dec 18 with the rest of the paused list, so no nudge is coming today. Tap this once it is paid for.",
           "status": "pending",
           "progress_text": "His word Dec 10 22:11. Carried from Dec 14, 15 and 16, all unreported. The nudge was gated to Dec 18 at his Dec 13 request that everything stay paused until the result. Session schedule stays Mon/Wed/Fri 20:00-21:00 from his own meal-prep documents, once renewed. | Dec 17: not reported again, so it stays pending and carries forward.",
+          "impact_done": "",
+          "impact_skipped": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Friday, 18 Dec",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
+      "items": [
+        {
+          "id": "dec18-restart-list",
+          "projectId": "focus-n3",
+          "source": "agent",
+          "label": "Work the restart list (25 rows)",
+          "window": "Starts now that N3 is passed · 18 Dec",
+          "target": "N3 is passed, so the list he asked for after the exam is live: 25 rows at https://n3-start-line-7q2x.vercel.app - deadline first, then what moves the switch, then the nine that only move on his word. Read is open to anyone with the link, ticking needs the PIN he set (2004) once per device, and the note lines are public, so nothing private goes in them. The nearest deadline on it is the Infosys assessment on Sunday 20 Dec; no venue mail has reached the synced inbox yet. Tick rows as they are done.",
+          "status": "pending",
+          "progress_text": "Built Dec 17 at his request (a site he can tick rather than a page), verified with ticks surviving a reload and a read-back from storage. 25 rows: deadlines, then the switch, then nine that wait on his word. | Dec 18: no row ticks reported. The day went into the N3 app cloud sync, the onboarding build and the A2Z rebuild instead, so the list stays open and is carried as the Infosys deadline below.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec18-gym-renewal",
+          "projectId": "gym",
+          "source": "user",
+          "label": "Gym membership renewal",
+          "window": "Due since Dec 10 · nudge lands today",
+          "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). The nudge he asked to hold until the result was gated to today, so this is the day it lands. Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
+          "status": "pending",
+          "progress_text": "His word Dec 10 22:11. Carried from Dec 14 to Dec 17, all unreported. The nudge was gated to Dec 18 at his Dec 13 request that everything stay paused until the result, and the result is in. | Dec 18: not reported, so it stays pending and carries forward.",
           "impact_done": "",
           "impact_skipped": ""
         }
