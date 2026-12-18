@@ -9931,11 +9931,11 @@
         "track": "japanese",
         "status": "done",
         "minutes": 1,
-        "reviewsDone": 3,
+        "reviewsDone": 4,
         "metricVersion": 2,
         "dayStats": {
-          "uniqueItems": 3,
-          "sessions": 3,
+          "uniqueItems": 4,
+          "sessions": 4,
           "chapters": [
             "Part 1: Topics"
           ],
@@ -9944,7 +9944,7 @@
           ]
         },
         "source": "N3 app daily aggregate, 2026-12-18",
-        "checked_at": "2026-12-18T12:28:31.787Z"
+        "checked_at": "2026-12-18T12:28:48.204Z"
       }
     ],
     "contests": [
@@ -25753,6 +25753,27 @@
         "source": "N3 app daily aggregate, 2026-12-18",
         "checked_at": "2026-12-18T12:28:15.898Z",
         "replacedAt": "2026-12-18T12:28:31.787Z"
+      },
+      {
+        "date": "2026-12-18",
+        "track": "japanese",
+        "status": "done",
+        "minutes": 1,
+        "reviewsDone": 3,
+        "metricVersion": 2,
+        "dayStats": {
+          "uniqueItems": 3,
+          "sessions": 3,
+          "chapters": [
+            "Part 1: Topics"
+          ],
+          "units": [
+            "T01: Human Relations 1: Family, Friends, Personality"
+          ]
+        },
+        "source": "N3 app daily aggregate, 2026-12-18",
+        "checked_at": "2026-12-18T12:28:31.787Z",
+        "replacedAt": "2026-12-18T12:28:48.204Z"
       }
     ]
   }
