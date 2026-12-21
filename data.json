@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-21T04:45:00+05:30",
-  "updatedLabel": "21 Dec 2026, 04:45 AM IST",
+  "updatedAt": "2026-12-22T04:45:00+05:30",
+  "updatedLabel": "22 Dec 2026, 04:45 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
-    "date": "2026-12-21T23:30:00+05:30",
+    "date": "2026-12-22T23:30:00+05:30",
     "dateLabel": "Updated 04:45 IST",
-    "status": "21 Dec - both exams behind him",
-    "next": "BOTH EXAMS DONE. N3: PASSED (Dec 13 sitting), on the December 3Q pass list - https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html - confirmed Dec 17 12:15 and re-verified 20:45; the results index still shows nothing for December; score report not read, so no score is claimed. Infosys: paper sat Sun 20 Dec at Vel Tech, Avadi (reporting 08:45, paper 10:00-13:00); how it went was asked at 14:02 and never reported, and no result is out. | TODAY'S HARD CLOCK: an Outlier Honeybee task runs to 08:11 AM (task 6b281c0f2f21508da1fd0f7d) - he was still on it at 01:16, with the walkthrough documented in the private repo outlier-ultra-evals-task-notes. | RESTART after N3: 25-row list at https://n3-start-line-7q2x.vercel.app (read open, edits behind his PIN, notes public) - no rows ticked as of Dec 19. DSA restarts at LeetCode 1,571 against the 1,850 gate; A2Z revision app rebuilt on his own notes at https://a2z-revision.vercel.app. He said on Dec 19 that three things need him and he would discuss them; they stay held, not dropped. Still waiting on his word: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, ALIF roles, ACK-style reel idea. | GYM: membership ended Dec 10, renewal still due; sessions Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 20 reports): the Outlier task walked through step by step, numbered, one step at a time as he asked - model-A sign-in, persona reset, mock-site link checks, target outcome - and the whole walkthrough written into a private repo so the source video could be deleted (it was, trashed and confirmed); his 76.5 MiB Drive video could not be pulled directly, so the phone sign-in route was used and the limit stated honestly after an earlier wrong yes; Japanese class topic for him remains 謝ることと許すこと、どちらが難しいですか with the group post written. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "status": "22 Dec - post-exam week",
+    "next": "N3 PASSED (Dec 13 sitting): his number is on the December 3Q pass list - https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html - confirmed Dec 17 12:15 and re-verified 20:45. The results index still shows nothing for December. Score report not read, so no score is claimed. | INFOSYS: paper scheduled Sun 20 Dec at Vel Tech, Avadi (reporting 08:45, paper 10:00-13:00). Whether he sat it was never confirmed - asked Dec 20 14:02 and again listed as held on Dec 21 08:30 - so the board claims nothing about it and no result is out. | OUTLIER: yesterday's Honeybee task ran to a deadline of about 11:28 (his correction; the earlier 08:11 was stale). At 10:47 he was 40 minutes out with Model B's share link opening in a browser but the sandbox capture returning nothing, and nothing has been said since, so submission is unknown. The walkthrough is in the private repo outlier-ultra-evals-task-notes. | RESTART after N3, still untouched: 25-row list at https://n3-start-line-7q2x.vercel.app (read open, edits behind his PIN, notes public) - no rows ticked as of Dec 19. DSA restarts at LeetCode 1,571 against the 1,850 gate; A2Z app at https://a2z-revision.vercel.app. He said on Dec 19 that three things need him and he would discuss them; they stay held. Waiting on his word: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, ALIF roles, ACK-style reel idea. | GYM: membership ended Dec 10, renewal still due; sessions Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 21 reports): the Outlier run guided end to end - persona and workspace checks, both model runs, turn-row order, the invalid-vs-same-turn call explained honestly, and the sanctioned capture-report exit at the deadline; class-leave message written again for the group in its own register. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -3315,6 +3315,11 @@
           "next": "Run the daily sprint target: 75 new A words with same-day matched B plus 19 carryover B, reviews oldest-first at home; record practice and review taps; confirm the Nov 15 result when published.",
           "dailyLog": [
             {
+              "at": "2026-12-22T04:45:00+05:30",
+              "source": "Agent · rollover (Dec 22 header rewrite)",
+              "text": "Superseded Dec 21 header text, kept verbatim: BOTH EXAMS DONE. N3: PASSED (Dec 13 sitting), on the December 3Q pass list - https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html - confirmed Dec 17 12:15 and re-verified 20:45; the results index still shows nothing for December; score report not read, so no score is claimed. Infosys: paper sat Sun 20 Dec at Vel Tech, Avadi (reporting 08:45, paper 10:00-13:00); how it went was asked at 14:02 and never reported, and no result is out. | TODAY'S HARD CLOCK: an Outlier Honeybee task runs to 08:11 AM (task 6b281c0f2f21508da1fd0f7d) - he was still on it at 01:16, with the walkthrough documented in the private repo outlier-ultra-evals-task-notes. | RESTART after N3: 25-row list at https://n3-start-line-7q2x.vercel.app (read open, edits behind his PIN, notes public) - no rows ticked as of Dec 19. DSA restarts at LeetCode 1,571 against the 1,850 gate; A2Z revision app rebuilt on his own notes at https://a2z-revision.vercel.app. He said on Dec 19 that three things need him and he would discuss them; they stay held, not dropped. Still waiting on his word: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, ALIF roles, ACK-style reel idea. | GYM: membership ended Dec 10, renewal still due; sessions Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 20 reports): the Outlier task walked through step by step, numbered, one step at a time as he asked - model-A sign-in, persona reset, mock-site link checks, target outcome - and the whole walkthrough written into a private repo so the source video could be deleted (it was, trashed and confirmed); his 76.5 MiB Drive video could not be pulled directly, so the phone sign-in route was used and the limit stated honestly after an earlier wrong yes; Japanese class topic for him remains 謝ることと許すこと、どちらが難しいですか with the group post written. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+            },
+            {
               "at": "2026-12-21T04:45:00+05:30",
               "source": "Agent · rollover (Dec 21 header rewrite)",
               "text": "Superseded Dec 20 header text, kept verbatim: TODAY: Infosys assessment, Slot 1 at Vel Tech R&D Institute, Avadi-Vel Tech Road, Chennai 600 062. Reporting 08:45 (hard gate), paper 10:00-13:00, leave by 06:30 for the 38 km cross-city run. Printed hall ticket, government photo ID and a pen; phones and watches banned in the hall. Role: Specialist Programmer (Trainee) and Digital Specialist Engineer (Trainee). The admit card is where the venue and time came from - the Dec 18 confirmation mail had only the date. | N3: PASSED (Dec 13 sitting), on the December 3Q pass list - https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html - confirmed Dec 17 12:15 and re-verified 20:45. The results index still shows nothing for December. No score claimed, the report has not been read. | RESTART after the pass: 25-row list at https://n3-start-line-7q2x.vercel.app (read open, edits behind his PIN, notes public) - no rows ticked as of Dec 19. DSA restarts at LeetCode 1,571 against the 1,850 gate; the A2Z revision app is rebuilt on his own notes at https://a2z-revision.vercel.app. Waiting on his word: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, ALIF roles, ACK-style reel idea. He said on Dec 19 that three things need him and he would discuss them, so they are held rather than dropped. | GYM: membership ended Dec 10, renewal still due; sessions Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 19 reports): admit card obtained end to end - he reset the portal password himself, sent the PDF, and the venue, slot and travel plan were read back from it; travel numbers corrected twice and settled at 38 km via ORR with a 06:30 departure; Japanese class speech topic picked for him (謝ることと許すこと、どちらが難しいですか) with the group post written in the class's own format and N3 vocabulary pulled from his own word list; Honeybee eval recording transcribed without doing the task for him; Skydive checked (macOS and Windows only, needs a paid ChatGPT tier) with DeskDive named as the free Linux-capable clone. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
@@ -4653,33 +4658,33 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-12-21",
-    "label": "Monday, 21 Dec",
+    "date": "2026-12-22",
+    "label": "Tuesday, 22 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
     "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
     "items": [
       {
-        "id": "dec21-outlier-task",
+        "id": "dec22-outlier-closeout",
         "projectId": "focus-monetize",
         "source": "user",
-        "label": "Outlier Honeybee task · submit by 08:11",
-        "window": "Due 08:11 AM · task 6b281c0f2f21508da1fd0f7d",
-        "target": "The task clock runs to 08:11 this morning and he was still working it at 01:16. Both model runs have to be finished and judged by him, one run fully before the other, with the trajectory kept and no task chat deleted. The task notes are in the private repo outlier-ultra-evals-task-notes, so the videos are no longer needed. Tap this once it is submitted.",
+        "label": "Outlier task · confirm it went in",
+        "window": "Deadline was Mon 11:28 · close it out",
+        "target": "Yesterday's Honeybee task hit its deadline at about 11:28 and nothing has been said since, so the one open question is whether the submission actually went through. If it did, nothing more is needed and this can be tapped. If the capture still failed, the sanctioned route was to report it rather than leave it silent, and that report is worth confirming. The walkthrough stays in the private repo outlier-ultra-evals-task-notes either way.",
         "status": "pending",
-        "progress_text": "Started Dec 20 after the Infosys paper; he asked for numbered steps one at a time and got through the model-A sign-in, the persona reset, the mock-site links and the target outcome before the night ended. Due 08:11 AM Dec 21.",
+        "progress_text": "Left at 10:47 on Dec 21, 40 minutes from the deadline, with Model B's share link opening in a browser but the sandbox capture returning nothing. No word since.",
         "impact_done": "",
         "impact_skipped": ""
       },
       {
-        "id": "dec21-gym-renewal",
+        "id": "dec22-gym-renewal",
         "projectId": "gym",
         "source": "user",
         "label": "Gym membership renewal",
         "window": "Due since Dec 10 · nudge landed Dec 18",
-        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Both exams are now behind him. Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
+        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Both exams are behind him. Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
         "status": "pending",
-        "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 20, all unreported.",
+        "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 21, all unreported.",
         "impact_done": "",
         "impact_skipped": ""
       }
@@ -8208,7 +8213,7 @@
           "window": "Report 08:45 · paper 10:00-13:00 · leave by 06:30",
           "target": "Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, No. 42, Avadi-Vel Tech Road, Vel Nagar, Avadi, Chennai 600 062. Slot 1: reporting 08:45, assessment 10:00 to 13:00. Entry after the reporting time is refused, so 08:45 is a hard gate. Leave by 06:30 - the campus pin is 38 km by the Outer Ring Road, about 1 hour 2 minutes on the pessimistic estimate and 1 hour 40 on the no-highway route, and 08:45 needs parking and finding the block on top of that. Carry the printed hall ticket, a government photo ID and a pen or pencil. Phones, smartwatches and earphones are banned inside the hall, so no copy on the phone. Watch the name: there is a similarly named Multi Tech college nearby, this is the Vel Tech one. Role on the card: Specialist Programmer (Trainee) and Digital Specialist Engineer (Trainee). Tap this once the paper is written.",
           "status": "pending",
-          "progress_text": "Admit card read at 00:45 Dec 20. The Dec 18 confirmation mail had the date but no venue or time; those exist only on the admit card, which he downloaded himself after resetting the portal password. | Dec 20: the paper was sat - he was at the gate for the 08:45 reporting. How it went was asked at 14:02 and never reported, so the check-in stays pending and no outcome is claimed.",
+          "progress_text": "Admit card read at 00:45 Dec 20. The Dec 18 confirmation mail had the date but no venue or time; those exist only on the admit card, which he downloaded himself after resetting the portal password. | Dec 20: whether he sat the paper was never confirmed by him - asked at 14:02 and unanswered, and the Dec 21 08:30 note still lists 'whether you sat the Infosys paper' as held. Corrected Dec 22: an earlier version of this line asserted he was at the gate, which was my inference, not his word. The check-in stays pending and no outcome is claimed.",
           "impact_done": "",
           "impact_skipped": ""
         },
@@ -8221,6 +8226,39 @@
           "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
           "status": "pending",
           "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 19, all unreported. | Dec 20: not reported, so it stays pending and carries forward.",
+          "impact_done": "",
+          "impact_skipped": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "label": "Monday, 21 Dec",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
+      "items": [
+        {
+          "id": "dec21-outlier-task",
+          "projectId": "focus-monetize",
+          "source": "user",
+          "label": "Outlier Honeybee task · submit by 08:11",
+          "window": "Due 08:11 AM · task 6b281c0f2f21508da1fd0f7d",
+          "target": "The task clock runs to 08:11 this morning and he was still working it at 01:16. Both model runs have to be finished and judged by him, one run fully before the other, with the trajectory kept and no task chat deleted. The task notes are in the private repo outlier-ultra-evals-task-notes, so the videos are no longer needed. Tap this once it is submitted.",
+          "status": "pending",
+          "progress_text": "Started Dec 20 after the Infosys paper; he asked for numbered steps one at a time and got through the model-A sign-in, the persona reset, the mock-site links and the target outcome before the night ended. Due 08:11 AM Dec 21. | Dec 21: the deadline was actually about 11:28, not 08:11 - he corrected that at 07:43. The day went on the two model runs, the turn rows and the sandbox capture problem, and at 10:47 he was 40 minutes out and being told to file a capture report. Nothing after that was reported, so whether it was submitted is unknown and the check-in stays pending.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec21-gym-renewal",
+          "projectId": "gym",
+          "source": "user",
+          "label": "Gym membership renewal",
+          "window": "Due since Dec 10 · nudge landed Dec 18",
+          "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Both exams are now behind him. Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
+          "status": "pending",
+          "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 20, all unreported. | Dec 21: not reported, so it stays pending and carries forward.",
           "impact_done": "",
           "impact_skipped": ""
         }
