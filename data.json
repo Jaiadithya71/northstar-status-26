@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-22T08:05:00+05:30",
-  "updatedLabel": "22 Dec 2026, 08:05 AM IST",
+  "updatedAt": "2026-12-23T04:45:00+05:30",
+  "updatedLabel": "23 Dec 2026, 04:45 AM IST",
   "focus": {
-    "title": "N3 first through the Dec 13 retry",
-    "date": "2026-12-22T23:30:00+05:30",
+    "title": "N3 passed - speaking practice, then the switch",
+    "date": "2026-12-23T23:30:00+05:30",
     "dateLabel": "Updated 04:45 IST",
-    "status": "22 Dec - post-exam week",
-    "next": "N3 PASSED (Dec 13 sitting): his number is on the December 3Q pass list - https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html - confirmed Dec 17 12:15 and re-verified 20:45. The results index still shows nothing for December. Score report not read, so no score is claimed. | INFOSYS: paper scheduled Sun 20 Dec at Vel Tech, Avadi (reporting 08:45, paper 10:00-13:00). Whether he sat it was never confirmed - asked Dec 20 14:02 and again listed as held on Dec 21 08:30 - so the board claims nothing about it and no result is out. | OUTLIER: yesterday's Honeybee task ran to a deadline of about 11:28 (his correction; the earlier 08:11 was stale). At 10:47 he was 40 minutes out with Model B's share link opening in a browser but the sandbox capture returning nothing, and nothing has been said since, so submission is unknown. The walkthrough is in the private repo outlier-ultra-evals-task-notes. | RESTART after N3, still untouched: 25-row list at https://n3-start-line-7q2x.vercel.app (read open, edits behind his PIN, notes public) - no rows ticked as of Dec 19. DSA restarts at LeetCode 1,571 against the 1,850 gate; A2Z app at https://a2z-revision.vercel.app. He said on Dec 19 that three things need him and he would discuss them; they stay held. Waiting on his word: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, ALIF roles (the application is filled and checked but not sent - photo, video and declaration outstanding, deadline Dec 26 23:59), ACK-style reel idea. | GYM: membership ended Dec 10, renewal still due; sessions Mon/Wed/Fri 20:00-21:00 once renewed. FIXED WEEKLY ANCHOR: basketball Fridays from 20:30, so Friday evenings are not free after that. | HANDLED BY INSTINCT (per Dec 21 reports): the Outlier run guided end to end - persona and workspace checks, both model runs, turn-row order, the invalid-vs-same-turn call explained honestly, and the sanctioned capture-report exit at the deadline; class-leave message written again for the group in its own register. | 90-DAY REVIEW DUE TODAY (his instruction Dec 22): five questions in the Journal tab, covering 22 Sep to 22 Dec, answered in his own words and kept as history; next one 22 March 2027. TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "status": "23 Dec - N3 done, speaking next",
+    "next": "N3 PASSED WITH A SCORE: 119/180 against the 95 line, every section over its bar - his own score report, sent Dec 22 17:47 and read then; reading 47/60 against 16/60 in November. Pass-list entry confirmed Dec 17 12:15 and re-verified 20:45 (https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html). | STUDY SHIFT (his word Dec 23 00:07): N3 drilling dropped - the daily drill pushes and the review-count checkpoints stop, and the 3,801-card backlog stops being something he owes. Speaking practice on Hanashite takes its place; whether the SRS reviews themselves stay alive is still unanswered. | HANASHITE: built and live at https://hanashite-k7q4m2.netlify.app/ - 54 Irodori lessons, 1,103 words, 2,417 sentences, 460 audio clips, offline, private Netlify visibility. Permission letter to the Japan Foundation sent Dec 22 10:42, no reply yet. Speak-back shipped Dec 23 00:38 and the recording path has never run on a real microphone, so his first take is the test. | GYM: membership ended Dec 10 and renewal is still unreported, so it stays open. His Dec 22 change (08:17-08:19): the plan is now 5 days a week, 7:30-8:45 in the evening, in the QuestFit app v1.1.0 at sanctuary-gate-7x2kq9.pages.dev, Sunday arms the optional sixth - that replaces the old Mon/Wed/Fri 20:00-21:00 pattern. Unresolved, not decided by me: a 19:30-20:45 session runs into the Friday 20:30 basketball anchor. | FIXED WEEKLY ANCHOR: basketball Fridays from 20:30 (his Dec 22 08:01 word). Today is Wednesday, so no anchored slot falls today. | ALIF: the application is filled and checked but not sent - photo, video and declaration outstanding, deadline 26 Dec 23:59. | 90-DAY REVIEW: the first round opened 22 Dec in the Journal tab (five questions, 22 Sep to 22 Dec) and is still unanswered. Next dated round 22 Mar 2027, so nothing to flag yet. | OUTLIER: whether the Honeybee task went in is still unconfirmed - at 10:47 on Dec 21 he was 40 minutes out with the capture returning nothing, and nothing has been said since. Walkthrough in the private repo outlier-ultra-evals-task-notes. | INFOSYS: paper was scheduled Sun 20 Dec at Vel Tech, Avadi (reporting 08:45, paper 10:00-13:00). Whether he sat it was never confirmed, so the board claims nothing about it and no result is out. | STILL WAITING ON HIS WORD: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, Hanashite private vs unlisted, and the seven decisions he asked to be asked one at a time (1 of 7 put at Dec 23 00:39). Also blocked on him: a GitHub 2FA code for QuestFit's deploy key, and one phone tap to add Machine Learning and Deep Learning to his LinkedIn skills. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -2811,6 +2811,11 @@
           "focusProject": true,
           "dailyLog": [
             {
+              "at": "2026-12-23T04:45:00+05:30",
+              "source": "Agent · rollover (Dec 23)",
+              "text": "Dec 23 04:45: Hanashite is built and hosted, and it is the app his speaking practice now runs on. Private address https://hanashite-k7q4m2.netlify.app/ - 54 Irodori lessons, 1,103 word cards, 2,417 sentence cards, 460 audio clips, offline, installable, Netlify private visibility rather than a public page, because Irodori's terms allow a copy on his own device. Permission request sent to the Japan Foundation's Irodori desk Dec 22 10:42 (message id 1a29c29e48f461b0), no reply yet. Speak-back mode shipped Dec 23 00:38 - reveal, record, play the book clip and his take back to back - and its recording path has never run on a real microphone, so his first take is the real test. Distribution and the 500-user aim stay paused; this is a personal-use app for now."
+            },
+            {
               "at": "2026-11-09T00:36:00+05:30",
               "source": "Agent · app work",
               "text": "Nov 9 00:36: Kanji status box live on the N3 app's Kanji tab (Japanese_Practice_intermediate commits 6f0bbfd + d494103, verified on nihongo-n3-study.vercel.app on desktop AND 390px mobile viewport). His 00:24 report: Kanji had no status box like the Vocab one. New box mirrors Home's Vocab status - Part A (kanji front, reading facet) and Part B kana rows with Mastered/Learning/Hard/New counts over the 865 compound words, placed between the lesson picker and Kanji study activity. Counts are read-only (non-mutating peeks; no SRS records created); classification covered by a new isolated in-memory test (scripts/test-kanji-status-classification.mjs, 24 checks, no writes to real records). Also fixed a mixed-cache hazard: fresh kanji.js now version-tags its srs.js import so a stale cached srs.js can't break the whole module graph. Request + verification screenshots saved privately in Drive."
@@ -3311,9 +3316,14 @@
           "name": "Japanese N3 · before landing",
           "state": "active",
           "focusProject": true,
-          "status": "Target: NAT-TEST 3Q pass before planned Japan landing. Nov 15 exam written; Jai's estimate ~70 marks, result pending - Dec 13 retry planned. Daily targets from Nov 16: 75 new words on weekdays, 90 on weekends, 900-1,200 review taps a day. Goal, not a reported pass. Earlier card wording said JLPT N3; the Nov 15 exam was NAT-TEST 3Q.",
-          "next": "Run the daily sprint target: 75 new A words with same-day matched B plus 19 carryover B, reviews oldest-first at home; record practice and review taps; confirm the Nov 15 result when published.",
+          "status": "Target met: NAT-TEST 3Q pass before the planned Japan landing. PASSED with a score - 119/180 against the 95 line, every section over its bar, from his own score report of the Dec 13 sitting (sent Dec 22 17:47). Earlier card wording said JLPT N3; the exam was NAT-TEST 3Q. Daily drill targets stopped on his word Dec 23 00:07 - see the log.",
+          "next": "No further drilling: he moved to speaking practice on Hanashite (Dec 23 00:07). Keep the N3 app and its 3,801-card backlog as history, not as an obligation. N2 is the next level if he wants it; nothing is set.",
           "dailyLog": [
+            {
+              "at": "2026-12-23T04:45:00+05:30",
+              "source": "Agent · rollover (Dec 23)",
+              "text": "Dec 23 04:45: N3 closed out with a score. His score report (sent Dec 22 17:47) reads 119/180 against the 95 line, every section over its bar, reading 47/60 against 16/60 in November. The pass-list entry had already been confirmed Dec 17 12:15 and re-verified 20:45. Separately, at Dec 23 00:07 he said to drop N3 drilling and move to speaking practice on Hanashite: the daily drill pushes and review-count checkpoints stop, and the 3,801-card backlog is no longer owed. Whether the SRS reviews stay alive was asked and is unanswered. The board no longer counts N3 study as his daily commitment; Hanashite speaking practice does."
+            },
             {
               "at": "2026-12-22T04:45:00+05:30",
               "source": "Agent · rollover (Dec 22 header rewrite)",
@@ -4658,69 +4668,45 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-12-22",
-    "label": "Tuesday, 22 Dec",
+    "date": "2026-12-23",
+    "label": "Wednesday, 23 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
-    "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. Fixed weekly anchor: basketball on Fridays from 20:30, so that evening slot stays free.",
+    "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. N3 is done - 119/180, every section over its bar. Drilling stopped on his word and speaking practice takes its place. Fixed weekly anchor: basketball on Fridays from 20:30, so that evening slot stays free.",
     "items": [
       {
-        "id": "dec22-outlier-closeout",
-        "projectId": "focus-monetize",
-        "source": "user",
-        "label": "Outlier task · confirm it went in",
-        "window": "Deadline was Mon 11:28 · close it out",
-        "target": "Yesterday's Honeybee task hit its deadline at about 11:28 and nothing has been said since, so the one open question is whether the submission actually went through. If it did, nothing more is needed and this can be tapped. If the capture still failed, the sanctioned route was to report it rather than leave it silent, and that report is worth confirming. The walkthrough stays in the private repo outlier-ultra-evals-task-notes either way.",
-        "status": "pending",
-        "progress_text": "Left at 10:47 on Dec 21, 40 minutes from the deadline, with Model B's share link opening in a browser but the sandbox capture returning nothing. No word since.",
-        "impact_done": "",
-        "impact_skipped": ""
-      },
-      {
-        "id": "dec22-buy-medicine",
-        "projectId": "personal",
-        "source": "user",
-        "label": "Buy medicine",
-        "window": "After home · this evening",
-        "target": "Buy the medicine on the way home tonight - his own list on Dec 22: 'After coming back home - need to buy medicine, get printout of the A4 created, buy and electronic part, gym renew'.",
-        "status": "pending",
-        "progress_text": "His words, Dec 22 07:39. No items or chemist named.",
-        "impact_done": "",
-        "impact_skipped": ""
-      },
-      {
-        "id": "dec22-a4-printout",
-        "projectId": "personal",
-        "source": "user",
-        "label": "Get the A4 printout",
-        "window": "After home · this evening",
-        "target": "Get a printout of the A4 that was created - his own list on Dec 22, in his order: medicine, then the A4 printout, then the electronic part, then the gym renewal.",
-        "status": "pending",
-        "progress_text": "His words, Dec 22 07:39. Which A4 document is not stated on the board.",
-        "impact_done": "",
-        "impact_skipped": ""
-      },
-      {
-        "id": "dec22-buy-electronic-part",
-        "projectId": "personal",
-        "source": "user",
-        "label": "Buy the electronic part",
-        "window": "After home · this evening",
-        "target": "Buy the electronic part - his own list on Dec 22. The part is not named, so the card does not guess at one.",
-        "status": "pending",
-        "progress_text": "His words, Dec 22 07:39.",
-        "impact_done": "",
-        "impact_skipped": ""
-      },
-      {
-        "id": "dec22-gym-renewal",
+        "id": "dec23-gym-renewal",
         "projectId": "gym",
         "source": "user",
         "label": "Gym membership renewal",
-        "window": "After home · renewal due since Dec 10",
-        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'), and he put it on tonight's list himself on Dec 22: 'gym renew'. Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
+        "window": "Due since Dec 10 · carried every day, unreported",
+        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Both exams are behind him and N3 is passed. His Dec 22 change: the plan is now 5 days a week, 7:30-8:45 in the evening, so the sessions only start once this is paid for. Tap this once it is paid for.",
         "status": "pending",
-        "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 21, all unreported.",
+        "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 22, all unreported. | Dec 23: nothing reported, so it stays pending and carries forward.",
+        "impact_done": "",
+        "impact_skipped": ""
+      },
+      {
+        "id": "dec23-hanashite-speaking",
+        "projectId": "focus-japanese",
+        "source": "user",
+        "label": "Hanashite speaking practice · first take",
+        "window": "His word Dec 23 00:07",
+        "target": "He dropped N3 drilling on Dec 23 00:07 and moved to speaking practice on Hanashite (https://hanashite-k7q4m2.netlify.app/). Say it back shipped at 00:38: reveal a sentence, record yourself, then play the book clip and your take back to back. The recording path has never run on a real microphone, so this first take is also the test - if the phone blocks it the app says so instead of pretending. Tap once he has done a lesson.",
+        "status": "pending",
+        "progress_text": "App built and hosted Dec 22, speak-back live Dec 23 00:38, never tested with a real mic. Nothing reported yet.",
+        "impact_done": "Speaking practice starts on the app he will actually use in Japan.",
+        "impact_skipped": "N3 drilling is already stopped, so nothing takes its place in the study routine yet."
+      },
+      {
+        "id": "dec23-outlier-confirm",
+        "projectId": "focus-monetize",
+        "source": "agent",
+        "label": "Outlier task · did it go in?",
+        "window": "Deadline was 21 Dec, about 11:28 · unconfirmed since",
+        "target": "The Honeybee task ran to a deadline of about 11:28 on Dec 21 (his correction; the earlier 08:11 was stale). At 10:47 he was 40 minutes out with Model B's share link opening but the sandbox capture returning nothing, and nothing has been said since. Tap done if it went in, skipped if it did not - either answer closes it.",
+        "status": "pending",
+        "progress_text": "Carried from Dec 22; still unanswered. The walkthrough and task notes are in the private repo outlier-ultra-evals-task-notes.",
         "impact_done": "",
         "impact_skipped": ""
       }
@@ -8295,6 +8281,75 @@
           "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Both exams are now behind him. Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
           "status": "pending",
           "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 20, all unreported. | Dec 21: not reported, so it stays pending and carries forward.",
+          "impact_done": "",
+          "impact_skipped": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Tuesday, 22 Dec",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. Fixed weekly anchor: basketball on Fridays from 20:30, so that evening slot stays free.",
+      "items": [
+        {
+          "id": "dec22-outlier-closeout",
+          "projectId": "focus-monetize",
+          "source": "user",
+          "label": "Outlier task · confirm it went in",
+          "window": "Deadline was Mon 11:28 · close it out",
+          "target": "Yesterday's Honeybee task hit its deadline at about 11:28 and nothing has been said since, so the one open question is whether the submission actually went through. If it did, nothing more is needed and this can be tapped. If the capture still failed, the sanctioned route was to report it rather than leave it silent, and that report is worth confirming. The walkthrough stays in the private repo outlier-ultra-evals-task-notes either way.",
+          "status": "pending",
+          "progress_text": "Left at 10:47 on Dec 21, 40 minutes from the deadline, with Model B's share link opening in a browser but the sandbox capture returning nothing. No word since.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec22-buy-medicine",
+          "projectId": "personal",
+          "source": "user",
+          "label": "Buy medicine",
+          "window": "After home · this evening",
+          "target": "Buy the medicine on the way home tonight - his own list on Dec 22: 'After coming back home - need to buy medicine, get printout of the A4 created, buy and electronic part, gym renew'.",
+          "status": "pending",
+          "progress_text": "His words, Dec 22 07:39. No items or chemist named.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec22-a4-printout",
+          "projectId": "personal",
+          "source": "user",
+          "label": "Get the A4 printout",
+          "window": "After home · this evening",
+          "target": "Get a printout of the A4 that was created - his own list on Dec 22, in his order: medicine, then the A4 printout, then the electronic part, then the gym renewal.",
+          "status": "pending",
+          "progress_text": "His words, Dec 22 07:39. Which A4 document is not stated on the board.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec22-buy-electronic-part",
+          "projectId": "personal",
+          "source": "user",
+          "label": "Buy the electronic part",
+          "window": "After home · this evening",
+          "target": "Buy the electronic part - his own list on Dec 22. The part is not named, so the card does not guess at one.",
+          "status": "pending",
+          "progress_text": "His words, Dec 22 07:39.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec22-gym-renewal",
+          "projectId": "gym",
+          "source": "user",
+          "label": "Gym membership renewal",
+          "window": "After home · renewal due since Dec 10",
+          "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'), and he put it on tonight's list himself on Dec 22: 'gym renew'. Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
+          "status": "pending",
+          "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 21, all unreported.",
           "impact_done": "",
           "impact_skipped": ""
         }
