@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-22T08:04:00+05:30",
-  "updatedLabel": "22 Dec 2026, 08:04 AM IST",
+  "updatedAt": "2026-12-22T08:05:00+05:30",
+  "updatedLabel": "22 Dec 2026, 08:05 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-12-22T23:30:00+05:30",
     "dateLabel": "Updated 04:45 IST",
     "status": "22 Dec - post-exam week",
-    "next": "N3 PASSED (Dec 13 sitting): his number is on the December 3Q pass list - https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html - confirmed Dec 17 12:15 and re-verified 20:45. The results index still shows nothing for December. Score report not read, so no score is claimed. | INFOSYS: paper scheduled Sun 20 Dec at Vel Tech, Avadi (reporting 08:45, paper 10:00-13:00). Whether he sat it was never confirmed - asked Dec 20 14:02 and again listed as held on Dec 21 08:30 - so the board claims nothing about it and no result is out. | OUTLIER: yesterday's Honeybee task ran to a deadline of about 11:28 (his correction; the earlier 08:11 was stale). At 10:47 he was 40 minutes out with Model B's share link opening in a browser but the sandbox capture returning nothing, and nothing has been said since, so submission is unknown. The walkthrough is in the private repo outlier-ultra-evals-task-notes. | RESTART after N3, still untouched: 25-row list at https://n3-start-line-7q2x.vercel.app (read open, edits behind his PIN, notes public) - no rows ticked as of Dec 19. DSA restarts at LeetCode 1,571 against the 1,850 gate; A2Z app at https://a2z-revision.vercel.app. He said on Dec 19 that three things need him and he would discuss them; they stay held. Waiting on his word: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, ALIF roles (the application is filled and checked but not sent - photo, video and declaration outstanding, deadline Dec 26 23:59), ACK-style reel idea. | GYM: membership ended Dec 10, renewal still due; sessions Mon/Wed/Fri 20:00-21:00 once renewed. | HANDLED BY INSTINCT (per Dec 21 reports): the Outlier run guided end to end - persona and workspace checks, both model runs, turn-row order, the invalid-vs-same-turn call explained honestly, and the sanctioned capture-report exit at the deadline; class-leave message written again for the group in its own register. | 90-DAY REVIEW DUE TODAY (his instruction Dec 22): five questions in the Journal tab, covering 22 Sep to 22 Dec, answered in his own words and kept as history; next one 22 March 2027. TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "next": "N3 PASSED (Dec 13 sitting): his number is on the December 3Q pass list - https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html - confirmed Dec 17 12:15 and re-verified 20:45. The results index still shows nothing for December. Score report not read, so no score is claimed. | INFOSYS: paper scheduled Sun 20 Dec at Vel Tech, Avadi (reporting 08:45, paper 10:00-13:00). Whether he sat it was never confirmed - asked Dec 20 14:02 and again listed as held on Dec 21 08:30 - so the board claims nothing about it and no result is out. | OUTLIER: yesterday's Honeybee task ran to a deadline of about 11:28 (his correction; the earlier 08:11 was stale). At 10:47 he was 40 minutes out with Model B's share link opening in a browser but the sandbox capture returning nothing, and nothing has been said since, so submission is unknown. The walkthrough is in the private repo outlier-ultra-evals-task-notes. | RESTART after N3, still untouched: 25-row list at https://n3-start-line-7q2x.vercel.app (read open, edits behind his PIN, notes public) - no rows ticked as of Dec 19. DSA restarts at LeetCode 1,571 against the 1,850 gate; A2Z app at https://a2z-revision.vercel.app. He said on Dec 19 that three things need him and he would discuss them; they stay held. Waiting on his word: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, ALIF roles (the application is filled and checked but not sent - photo, video and declaration outstanding, deadline Dec 26 23:59), ACK-style reel idea. | GYM: membership ended Dec 10, renewal still due; sessions Mon/Wed/Fri 20:00-21:00 once renewed. FIXED WEEKLY ANCHOR: basketball Fridays from 20:30, so Friday evenings are not free after that. | HANDLED BY INSTINCT (per Dec 21 reports): the Outlier run guided end to end - persona and workspace checks, both model runs, turn-row order, the invalid-vs-same-turn call explained honestly, and the sanctioned capture-report exit at the deadline; class-leave message written again for the group in its own register. | 90-DAY REVIEW DUE TODAY (his instruction Dec 22): five questions in the Journal tab, covering 22 Sep to 22 Dec, answered in his own words and kept as history; next one 22 March 2027. TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -4662,7 +4662,7 @@
     "label": "Tuesday, 22 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
-    "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover.",
+    "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. Fixed weekly anchor: basketball on Fridays from 20:30, so that evening slot stays free.",
     "items": [
       {
         "id": "dec22-outlier-closeout",
@@ -26104,5 +26104,15 @@
         "replacedAt": "2026-12-21T13:07:56.161Z"
       }
     ]
-  }
+  },
+  "weekAnchors": [
+    {
+      "id": "fri-basketball",
+      "day": "Friday",
+      "start": "20:30",
+      "label": "Basketball",
+      "kind": "fixed weekly anchor",
+      "source": "His instruction relayed Dec 22 08:01 - he plays basketball on Fridays at 8:30 pm from now on. Thursday reminder to ask his friends is handled outside this board."
+    }
+  ]
 }
