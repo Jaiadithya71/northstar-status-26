@@ -1,7 +1,7 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-22T08:02:00+05:30",
-  "updatedLabel": "22 Dec 2026, 08:02 AM IST",
+  "updatedAt": "2026-12-22T08:04:00+05:30",
+  "updatedLabel": "22 Dec 2026, 08:04 AM IST",
   "focus": {
     "title": "N3 first through the Dec 13 retry",
     "date": "2026-12-22T23:30:00+05:30",
@@ -8811,7 +8811,15 @@
           }
         ]
       }
-    ]
+    ],
+    "reviewSchedule": {
+      "cadenceDays": 90,
+      "firstDate": "2026-12-22",
+      "lastCompletedDate": null,
+      "nextDate": "2027-03-22",
+      "entryId": "2026-12-22-90-day-review",
+      "note": "Five questions, answered in his own words and kept as history. Flagged from 7 days out by the daily rollover; rolls forward after each review is answered."
+    }
   },
   "sleepWindow": {
     "bed": "23:30",
