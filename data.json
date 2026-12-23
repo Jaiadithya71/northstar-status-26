@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-23T04:50:00+05:30",
-  "updatedLabel": "23 Dec 2026, 04:50 AM IST",
+  "updatedAt": "2026-12-24T04:50:00+05:30",
+  "updatedLabel": "24 Dec 2026, 04:50 AM IST",
   "focus": {
-    "title": "N3 passed - speaking practice, then the switch",
-    "date": "2026-12-23T23:30:00+05:30",
+    "title": "AWS cert by 15 Jan, with speaking and gym around it",
+    "date": "2026-12-24T23:30:00+05:30",
     "dateLabel": "Updated 04:50 IST",
-    "status": "23 Dec - N3 done, speaking next",
-    "next": "N3 PASSED WITH A SCORE: 119/180 against the 95 line, every section over its bar - his own score report, sent Dec 22 17:47 and read then; reading 47/60 against 16/60 in November. Pass-list entry confirmed Dec 17 12:15 and re-verified 20:45 (https://nat-test.jp/contents/result/result-id26-12-3Q-bb.html). | STUDY SHIFT (his word Dec 23 00:07): N3 drilling dropped - the daily drill pushes and the review-count checkpoints stop, and the 3,801-card backlog stops being something he owes. Speaking practice on Hanashite takes its place; whether the SRS reviews themselves stay alive is still unanswered. | HANASHITE: built and live at https://hanashite-k7q4m2.netlify.app/ - 54 Irodori lessons, 1,103 words, 2,417 sentences, 460 audio clips, offline, private Netlify visibility. Permission letter to the Japan Foundation sent Dec 22 10:42, no reply yet. Speak-back shipped Dec 23 00:38 and the recording path has never run on a real microphone, so his first take is unverified until he reports back. | GYM: membership ended Dec 10 and renewal is still unreported, so it stays open. His Dec 22 change (08:17-08:19): the plan is now 5 days a week, 7:30-8:45 in the evening, in the QuestFit app v1.1.0 at sanctuary-gate-7x2kq9.pages.dev, Sunday arms the optional sixth - that replaces the old Mon/Wed/Fri 20:00-21:00 pattern. Unresolved, not decided by me: a 19:30-20:45 session runs into the Friday 20:30 basketball anchor. | FIXED WEEKLY ANCHOR: basketball Fridays from 20:30 (his Dec 22 08:01 word). Today is Wednesday, so no anchored slot falls today. | ALIF: the application is filled and checked but not sent - photo, video and declaration outstanding, deadline 26 Dec 23:59. | 90-DAY REVIEW: the first round opened 22 Dec in the Journal tab (five questions, 22 Sep to 22 Dec) and is still unanswered. Next dated round 22 Mar 2027, so nothing to flag yet. | OUTLIER: whether the Honeybee task went in is still unconfirmed - at 10:47 on Dec 21 he was 40 minutes out with the capture returning nothing, and nothing has been said since. Walkthrough in the private repo outlier-ultra-evals-task-notes. | INFOSYS: paper was scheduled Sun 20 Dec at Vel Tech, Avadi (reporting 08:45, paper 10:00-13:00). Whether he sat it was never confirmed, so the board claims nothing about it and no result is out. | STILL WAITING ON HIS WORD: daily timed LC + Sunday contest, Astro, Kaggle, ReelSaga restart picks, Mind batches, Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, Hanashite private vs unlisted, and the seven decisions he asked to be asked one at a time (1 of 7 put at Dec 23 00:39). Also blocked on him: a GitHub 2FA code for QuestFit's deploy key, and one phone tap to add Machine Learning and Deep Learning to his LinkedIn skills. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "status": "24 Dec - new weekday routine, day one",
+    "next": "N3 CLOSED: 119/180 against the 95 line, every section over its bar (his score report, Dec 22 17:47). Drilling stopped on his word Dec 23 00:07. | WEEKDAY SHAPE he set on Dec 23 (07:41, refined at 08:21): Japanese speaking practice on the train both ways; 19:30-20:45 gym; 20:45-21:15 shower and dinner; 21:15-22:15 AWS, Monday to Thursday; 22:15-23:00 one timed LeetCode medium; 23:00-23:30 wind down. Friday: gym, then basketball if the clock allows, with basketball winning. Weekends: the F&O tool with his uncle, freelancing (Outlier, about 8 hours), and cooking. | AWS CERT, AIMED AT 15 JAN: his uncle's 50% voucher expires 30 Jan and he says it covers his target exam. MLA-C01 ended in English on 28 Sep, so a 15 Jan sitting is MLA-C02, which opens 14 Jan and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher has not been seen. | LEETCODE: his word Dec 23 21:55 - nothing this week, restarting the week of 28 Dec, one timed medium a weekday. | INFOSYS: closed. He did not write the paper - his own word Dec 23 21:55 - so the board claims no result and asks nothing more. | GYM: renewal still unreported; his weekday slot is 19:30-20:45. | OUTLIER: whether the Dec 21 Honeybee task went in is still unconfirmed after asks on Dec 22, 23 and 24, so it is off My Day and stays here as an open question. Walkthrough in the private repo outlier-ultra-evals-task-notes. | HANASHITE: the Japan Foundation answered on Dec 23 at 11:05 - yes, with conditions. Saving Irodori to his own devices is allowed, a copy on a private server is allowed while access stays restricted to him alone, and nothing may be passed to anyone else. So the gate stays and the link does not go public. Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17. | ALIF: the application is filled and checked but not sent - photo, video and declaration outstanding, deadline 26 Dec 23:59. Nothing said about it since Dec 22. | 90-DAY REVIEW: opened 22 Dec in the Journal tab and still unanswered. Next dated round 22 Mar 2027. | STILL WAITING ON HIS WORD: Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, the elementary app session flow, ReelSaga restart picks, Mind batches, Astro, Kaggle, the LinkedIn first post, and the contacts database's open items. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -21,6 +21,11 @@
           "status": "Paused through Nov 15 while N3 comes first (his word Oct 29); targets below unchanged. Locked Oct 10: target Amazon Japan SDE I (L4), ¥14M annual TC, or Google Tokyo L3, ¥16M annual TC. Floor: ¥7.5-9M annual TC at PayPay / Mercari / LINE Yahoo tier. These are target figures, not offers.",
           "next": "Prepare for SWE interviews and angle for AI/data teams. Start ~Jul 2027, three months after planned landing, and keep interviewing until an offer lands; target switch completion by Oct 2027.",
           "dailyLog": [
+            {
+              "at": "2026-12-24T04:50:00+05:30",
+              "source": "Agent · rollover (Dec 24)",
+              "text": "Dec 24 04:50: prep restarted on his own plan rather than the parked one. On Dec 23 he set a weekday slot - 21:15-22:15 AWS Monday to Thursday, then 22:15-23:00 one timed LeetCode medium - and said LeetCode itself restarts the week of 28 Dec (his word Dec 23 21:55). The AWS certification is aimed at 15 Jan on his uncle's 50% voucher, which expires 30 Jan. Two facts still open: which exam the voucher names, and whether MLA-C02 registration is open at all (MLA-C01 ended in English on 28 Sep; C02 opens 14 Jan). Targets, floor and switch window are unchanged; this is study time, not an application."
+            },
             {
               "at": "2026-10-31T04:50:00+05:30",
               "source": "Agent · status reconciliation",
@@ -2811,6 +2816,11 @@
           "focusProject": true,
           "dailyLog": [
             {
+              "at": "2026-12-24T04:50:00+05:30",
+              "source": "Agent · rollover (Dec 24)",
+              "text": "Dec 24 04:50: the Japan Foundation answered the permission request on Dec 23 at 11:05 - a yes with conditions. Saving Irodori material to his own devices for individual learning is allowed; a copy on a private server is allowed while access stays restricted to him alone; nothing may be given to anyone else. So Hanashite keeps its gate and the link stays private, and unlisted was ruled out by their terms rather than by preference. Their credit line now sits under the Irodori heading and the gate was re-verified (401 on the page, the index and an audio file). Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17, all 468 files checked byte for byte against the deploy. Speaking practice on the train is now the weekday habit in My Day, on his Dec 23 plan."
+            },
+            {
               "at": "2026-12-23T04:45:00+05:30",
               "source": "Agent · rollover (Dec 23)",
               "text": "Dec 23 04:45: Hanashite is built and hosted, and it is the app his speaking practice now runs on. Private address https://hanashite-k7q4m2.netlify.app/ - 54 Irodori lessons, 1,103 word cards, 2,417 sentence cards, 460 audio clips, offline, installable, Netlify private visibility rather than a public page, because Irodori's terms allow a copy on his own device. Permission request sent to the Japan Foundation's Irodori desk Dec 22 10:42 (message id 1a29c29e48f461b0), no reply yet. Speak-back mode shipped Dec 23 00:38 - reveal, record, play the book clip and his take back to back - and its recording path has never run on a real microphone, so his first take is the real test. Distribution and the 500-user aim stay paused; this is a personal-use app for now."
@@ -4668,45 +4678,45 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-12-23",
-    "label": "Wednesday, 23 Dec",
+    "date": "2026-12-24",
+    "label": "Thursday, 24 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
-    "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. N3 is done - 119/180, every section over its bar. Drilling stopped on his word; speaking practice is the direction he named, and nothing is reported yet. Fixed weekly anchor: basketball on Fridays from 20:30, so that evening slot stays free.",
+    "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. Weekday shape he set on 23 Dec: Japanese on the train both ways, gym 19:30-20:45, AWS 21:15-22:15; LeetCode restarts the week of 28 Dec. Fixed weekly anchor: basketball on Fridays from 20:30, so that evening slot stays free.",
     "items": [
       {
-        "id": "dec23-gym-renewal",
+        "id": "dec24-speak-train",
+        "projectId": "focus-japanese",
+        "source": "user",
+        "label": "Speaking practice on the train · both ways",
+        "window": "His weekday plan, set 23 Dec",
+        "target": "His own shape for weekdays: Japanese speaking practice on Hanashite on the train, both directions, not split. The app is at https://hanashite-k7q4m2.netlify.app/ behind its gate. The first take is still unverified - the recording path has never run on a real microphone - so nothing is confirmed until he says it worked. Tap once he has done it today.",
+        "status": "pending",
+        "progress_text": "Set as the weekday habit on Dec 23 08:21. Nothing reported yet that he has opened the app or recorded anything.",
+        "impact_done": "The one habit that runs on time he already spends commuting.",
+        "impact_skipped": "No speaking practice happens anywhere else in the week as currently planned."
+      },
+      {
+        "id": "dec24-gym-renewal",
         "projectId": "gym",
         "source": "user",
         "label": "Gym membership renewal",
-        "window": "Due since Dec 10 · carried every day, unreported",
-        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Both exams are behind him and N3 is passed. His Dec 22 change: the plan is now 5 days a week, 7:30-8:45 in the evening, so the sessions only start once this is paid for. Tap this once it is paid for.",
+        "window": "Due since Dec 10 · his slot today is 19:30-20:45",
+        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11). His Dec 23 shape puts gym at 19:30-20:45 every weekday, so the sessions cannot start until this is paid. Tap once it is paid for.",
         "status": "pending",
-        "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 22, all unreported. | Dec 23: nothing reported, so it stays pending and carries forward.",
+        "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 23, all unreported. | Dec 24: still nothing reported, so it stays pending.",
         "impact_done": "",
         "impact_skipped": ""
       },
       {
-        "id": "dec23-hanashite-speaking",
-        "projectId": "focus-japanese",
+        "id": "dec24-aws-hour",
+        "projectId": "focus-job-switch",
         "source": "user",
-        "label": "Hanashite speaking practice · first take, unverified",
-        "window": "His word Dec 23 00:07",
-        "target": "He dropped N3 drilling on Dec 23 00:07 and named speaking practice on Hanashite as the replacement (https://hanashite-k7q4m2.netlify.app/). Say it back shipped at 00:38: reveal a sentence, record yourself, then play the book clip and your take back to back. That is his stated direction, not a started habit - the recording path has never run on a real microphone, so the first take is unverified until he reports back, and the app says so in place if the phone blocks it rather than pretending. Tap once he has actually done a lesson.",
+        "label": "AWS exam hour · 21:15-22:15",
+        "window": "Aimed at 15 Jan · voucher expires 30 Jan",
+        "target": "His Dec 23 words: the AWS certification is aimed at 15 January, using his uncle's 50% voucher that expires 30 January, and the weekday slot is 21:15-22:15, Monday to Thursday. In English MLA-C01 ended on 28 September, so a 15 January sitting is MLA-C02, which opens on 14 January and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher itself has not been seen. Tap once he has done the hour.",
         "status": "pending",
-        "progress_text": "Unverified: no report yet that he has opened it or recorded anything. The app is live and speak-back shipped Dec 23 00:38; its recording path has never run on a real microphone, so nothing about the practice is confirmed until he says so.",
-        "impact_done": "Speaking practice starts on the app he will actually use in Japan.",
-        "impact_skipped": "N3 drilling is already stopped, so nothing takes its place in the study routine yet."
-      },
-      {
-        "id": "dec23-outlier-confirm",
-        "projectId": "focus-monetize",
-        "source": "agent",
-        "label": "Outlier task · did it go in?",
-        "window": "Deadline was 21 Dec, about 11:28 · unconfirmed since",
-        "target": "The Honeybee task ran to a deadline of about 11:28 on Dec 21 (his correction; the earlier 08:11 was stale). At 10:47 he was 40 minutes out with Model B's share link opening but the sandbox capture returning nothing, and nothing has been said since. Tap done if it went in, skipped if it did not - either answer closes it.",
-        "status": "pending",
-        "progress_text": "Carried from Dec 22; still unanswered. The walkthrough and task notes are in the private repo outlier-ultra-evals-task-notes.",
+        "progress_text": "Plan set Dec 23 08:21. No study reported yet. Two open facts: which exam the voucher names, and whether MLA-C02 booking has opened.",
         "impact_done": "",
         "impact_skipped": ""
       }
@@ -8350,6 +8360,51 @@
           "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'), and he put it on tonight's list himself on Dec 22: 'gym renew'. Sessions return to Mon/Wed/Fri 20:00-21:00 once it is renewed. Tap this once it is paid for.",
           "status": "pending",
           "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 21, all unreported.",
+          "impact_done": "",
+          "impact_skipped": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Wednesday, 23 Dec",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. N3 is done - 119/180, every section over its bar. Drilling stopped on his word; speaking practice is the direction he named, and nothing is reported yet. Fixed weekly anchor: basketball on Fridays from 20:30, so that evening slot stays free.",
+      "items": [
+        {
+          "id": "dec23-gym-renewal",
+          "projectId": "gym",
+          "source": "user",
+          "label": "Gym membership renewal",
+          "window": "Due since Dec 10 · carried every day, unreported",
+          "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11: 'The gym membership ended, have to renew after the exam'). Both exams are behind him and N3 is passed. His Dec 22 change: the plan is now 5 days a week, 7:30-8:45 in the evening, so the sessions only start once this is paid for. Tap this once it is paid for.",
+          "status": "pending",
+          "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 22, all unreported. | Dec 23: nothing reported, so it stays pending and carries forward.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec23-hanashite-speaking",
+          "projectId": "focus-japanese",
+          "source": "user",
+          "label": "Hanashite speaking practice · first take, unverified",
+          "window": "His word Dec 23 00:07",
+          "target": "He dropped N3 drilling on Dec 23 00:07 and named speaking practice on Hanashite as the replacement (https://hanashite-k7q4m2.netlify.app/). Say it back shipped at 00:38: reveal a sentence, record yourself, then play the book clip and your take back to back. That is his stated direction, not a started habit - the recording path has never run on a real microphone, so the first take is unverified until he reports back, and the app says so in place if the phone blocks it rather than pretending. Tap once he has actually done a lesson.",
+          "status": "pending",
+          "progress_text": "Unverified: no report yet that he has opened it or recorded anything. The app is live and speak-back shipped Dec 23 00:38; its recording path has never run on a real microphone, so nothing about the practice is confirmed until he says so.",
+          "impact_done": "Speaking practice starts on the app he will actually use in Japan.",
+          "impact_skipped": "N3 drilling is already stopped, so nothing takes its place in the study routine yet."
+        },
+        {
+          "id": "dec23-outlier-confirm",
+          "projectId": "focus-monetize",
+          "source": "agent",
+          "label": "Outlier task · did it go in?",
+          "window": "Deadline was 21 Dec, about 11:28 · unconfirmed since",
+          "target": "The Honeybee task ran to a deadline of about 11:28 on Dec 21 (his correction; the earlier 08:11 was stale). At 10:47 he was 40 minutes out with Model B's share link opening but the sandbox capture returning nothing, and nothing has been said since. Tap done if it went in, skipped if it did not - either answer closes it.",
+          "status": "pending",
+          "progress_text": "Carried from Dec 22; still unanswered. The walkthrough and task notes are in the private repo outlier-ultra-evals-task-notes.",
           "impact_done": "",
           "impact_skipped": ""
         }
