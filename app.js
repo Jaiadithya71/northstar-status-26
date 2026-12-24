@@ -8,12 +8,13 @@ const duration=(ms)=>{if(ms<=0)return 'Routine day-end passed';const mins=Math.c
 function urgency(data){const el=document.querySelector('#urgency');el.replaceChildren();const t=data.today;if(!t||t.date!==dayLocal())return;const active=t.items.filter(i=>!['done','missed'].includes(i.status));const left=appendText(el,'div','urgency-time',duration(dayEnd(t)-Date.now()));left.setAttribute('aria-live','off');appendText(el,'p','urgency-context',`Until ${t.dayEnd||'22:15'} IST (${t.dayEndLabel||'routine, adjustable'}) · ${active.length} open task${active.length===1?'':'s'} of ${t.items.length}. Statuses reflect saved taps; unreported results stay unverified.`);}
 function navigation(){const nav=document.querySelector('#view-nav');nav.replaceChildren();nav.setAttribute('aria-label','Dashboard pages');for(const [key,label] of Object.entries(views)){const a=$('a','view-link',label);a.href=key==='overview'?'./':`?view=${key}`;if(view()===key)a.setAttribute('aria-current','page');nav.appendChild(a)}}
 const focusCountdown=(deadline)=>{const delta=deadline-Date.now();if(delta<=0)return 'Time passed';if(dayLocal()===new Date(deadline).toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'}))return 'Today';const n=Math.ceil(delta/86400000);return `${n} day${n===1?'':'s'} to go`};
+function shapeBlock(today,compact){if(!Array.isArray(today?.schedule)||!today.schedule.length)return null;const box=$('div',compact?'day-shape day-shape-compact':'day-shape');appendText(box,'h3','','Today’s shape');for(const row of today.schedule){const line=$('div','shape-row');if(row.time)appendText(line,'span','shape-time',row.time);appendText(line,'span','shape-label',row.label);box.appendChild(line)}return box}
 function renderToday(data){
   const section=document.querySelector('#today');section.replaceChildren();section.hidden=true;
   const today=data.today;if(!today||today.date!==dayLocal())return;
   section.hidden=false;
   const head=$('div','today-head');appendText(head,'span','focus-label','My Day');const count=$('span','count today-count');const updateCount=()=>{count.textContent=focusCountdown(new Date(data.focus.date).getTime())};updateCount();head.appendChild(count);section.appendChild(head);
-  appendText(section,'p','today-date',today.label||today.date);if(today.note)appendText(section,'p','today-note',today.note);
+  appendText(section,'p','today-date',today.label||today.date);if(today.note)appendText(section,'p','today-note',today.note);const shape=shapeBlock(today);if(shape)section.appendChild(shape);
   const items=today.items||[];const pct=progress(items);const bar=$('div','day-meter');bar.setAttribute('role','progressbar');bar.setAttribute('aria-valuemin','0');bar.setAttribute('aria-valuemax','100');bar.setAttribute('aria-valuenow',String(pct));appendText(bar,'span','meter-fill','').style.width=pct+'%';section.appendChild(bar);appendText(section,'p','day-score',`${pct}% complete · ${items.filter(x=>x.status==='done').length} done · ${items.filter(x=>x.status==='partial').length} partial · ${items.length} tasks`);
   const list=$('div','today-list');const known=new Set(['pending','in_progress','done','partial','missed']);
   for(const item of items){const status=known.has(item.status)?item.status:'pending';const card=$('details','day-item');
@@ -116,7 +117,7 @@ function render(data){
     appendText(overview,'h2','','Still open today');
     if(open.length){for(const item of open.slice(0,3)){const row=$('div','overview-task');appendText(row,'strong','',item.label);appendText(row,'span','',item.window||'');overview.appendChild(row)}}
     else appendText(overview,'p','muted','No open items in My Day.');
-    const link=$('a','more-link','Open My Day');link.href='?view=today';overview.appendChild(link);
+    const oshape=shapeBlock(data.today,true);if(oshape)overview.appendChild(oshape);const link=$('a','more-link','Open My Day');link.href='?view=today';overview.appendChild(link);
   }
   const later=page==='later',projects=page==='projects',personal=page==='personal';
   document.querySelector('#today').hidden=page!=='today';
@@ -193,4 +194,5 @@ function renderCareer(){
   appendText(section,'p','career-note','Plan revised 7 Oct 2026: global-first aim, original tier as fallback. Execution spine finalized; salary, savings and corpus targets remain conditional. This tab does not create calendar reminders or automatically track completion.');
 }
 
-Promise.all([fetch('data.json',{cache:'no-store'}).then(r=>r.json()),fetch('/api/day',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([data,live])=>{if(live){data.today=live.today;data.archive=live.archive;applyMilestones(data,live)}render(data)}).catch(()=>{document.querySelector('#fresh').textContent='Could not load the latest snapshot. Refresh to try again.'});
+const loadSnapshot=(tries=2)=>fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('snapshot '+r.status);return r.json()}).catch(err=>{if(tries>1)return new Promise(res=>setTimeout(res,1200)).then(()=>loadSnapshot(tries-1));throw err});
+Promise.all([loadSnapshot(),fetch('/api/day',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([data,live])=>{if(live){if(live.today)data.today=live.today;if(Array.isArray(live.archive)&&live.archive.length)data.archive=live.archive;applyMilestones(data,live)}render(data)}).catch(()=>{document.querySelector('#fresh').textContent='Could not load the latest snapshot. Refresh to try again.'});
