@@ -86,7 +86,7 @@ function renderRoadmap(data){
   row.appendChild(btns);slice.appendChild(row)}
  section.appendChild(slice);
  appendText(section,'h2','','Dated goals');
- for(const g of r.goals||[]){const card=$('article','roadmap-card');const head=$('div','roadmap-head');appendText(head,'h3','',g.label);appendText(head,'span','roadmap-date',g.targetDate?roadmapDate(g.targetDate)+' · '+roadmapDays(g.targetDate,today):'No target date');card.appendChild(head);
+ for(const g of r.goals||[]){const card=$('article','roadmap-card');const head=$('div','roadmap-head');appendText(head,'h3','',g.label);appendText(head,'span','roadmap-date',g.targetDate?roadmapDate(g.targetDate)+' · '+roadmapDays(g.targetDate,today)+(g.dateKind?' · '+g.dateKind:''):'No target date');card.appendChild(head);
   if(g.target)appendText(card,'p','roadmap-target',g.target);
   const meta=$('div','roadmap-meta');appendText(meta,'span','','Quota: '+g.weeklyQuota+' '+(g.quotaUnit||'sessions')+' a week');appendText(meta,'span','','Last 7 days: '+roadmapWeek(r,g.id,today)+'/'+g.weeklyQuota);if(g.startDate)appendText(meta,'span','','Starts '+roadmapDate(g.startDate));card.appendChild(meta);
   if(g.slice)appendText(card,'p','detail','Today: '+g.slice);

@@ -1,11 +1,11 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-24T18:10:00+05:30",
-  "updatedLabel": "24 Dec 2026, 06:10 PM IST",
+  "updatedAt": "2026-12-25T00:20:00+05:30",
+  "updatedLabel": "25 Dec 2026, 12:20 AM IST",
   "focus": {
     "title": "AWS cert by 15 Jan, with speaking and gym around it",
     "date": "2026-12-24T23:30:00+05:30",
-    "dateLabel": "Updated 06:10 PM IST",
+    "dateLabel": "Updated 12:20 AM IST",
     "status": "24 Dec - new weekday routine, day one",
     "next": "N3 CLOSED: 119/180 against the 95 line, every section over its bar (his score report, Dec 22 17:47). Drilling stopped on his word Dec 23 00:07. | WEEKDAY SHAPE he set on Dec 23 (07:41, refined at 08:21): Japanese speaking practice on the train both ways; 19:30-20:45 gym; 20:45-21:15 shower and dinner; AWS on the return train 17:52-19:00, Monday to Thursday (moved there on his Dec 24 call, so the 21:15-22:15 evening block is free time again); 22:15-23:00 one timed LeetCode medium; 23:00-23:30 wind down. Friday: gym, then basketball if the clock allows, with basketball winning. Weekends: the F&O tool with his uncle, freelancing (Outlier, about 8 hours), and cooking. | AWS CERT, AIMED AT 15 JAN: his uncle's 50% voucher expires 30 Jan and he says it covers his target exam. MLA-C01 ended in English on 28 Sep, so a 15 Jan sitting is MLA-C02, which opens 14 Jan and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher has not been seen. | LEETCODE: his word Dec 23 21:55 - nothing this week, restarting the week of 28 Dec, one timed medium a weekday. | INFOSYS: closed. He did not write the paper - his own word Dec 23 21:55 - so the board claims no result and asks nothing more. | GYM: renewal DONE - his own word Dec 24 08:03 in the app chat. The 19:30-20:45 weekday sessions can start; no claim that he has trained yet. | OUTLIER: whether the Dec 21 Honeybee task went in is still unconfirmed after asks on Dec 22, 23 and 24, so it is off My Day and stays here as an open question. Walkthrough in the private repo outlier-ultra-evals-task-notes. | HANASHITE: the Japan Foundation answered on Dec 23 at 11:05 - yes, with conditions. Saving Irodori to his own devices is allowed, a copy on a private server is allowed while access stays restricted to him alone, and nothing may be passed to anyone else. So the gate stays and the link does not go public. Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17. | 90-DAY REVIEW: opened 22 Dec in the Journal tab and still unanswered. Next dated round 22 Mar 2027. | STILL WAITING ON HIS WORD: Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, the elementary app session flow, ReelSaga restart picks, Mind batches, Astro, Kaggle, the LinkedIn first post, and the contacts database's open items. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
@@ -26355,8 +26355,8 @@
     "goals": [
       {
         "id": "aws-mla-c02",
-        "label": "AWS ML Engineer Associate (MLA-C02)",
-        "target": "Sit the exam on Sat 9 Jan 2027. The study plan is written to that sitting, with a full mock on Sun 3 Jan. His uncle's 50% voucher expires 30 Jan.",
+        "label": "AWS ML Engineer Associate",
+        "target": "Readiness target: be ready to sit by Sat 9 Jan 2027, with a full mock on Sun 3 Jan as the gate. His own stated aim is 15 Jan, kept here as provisional. Nothing is booked and no exam version is settled.",
         "targetDate": "2027-01-09",
         "days": [
           "Mon",
@@ -26367,18 +26367,23 @@
         "weeklyQuota": 4,
         "quotaUnit": "study sessions",
         "slice": "One session on the return train, 17:52-19:00",
-        "honesty": "From today to the sitting there are 9 weekday sessions, about 10 hours at the slot he set. Nothing on the board records a baseline score or a coverage plan, so this row cannot claim that is enough - the 3 Jan mock is the check. Booking is also unconfirmed: MLA-C01 has not been available in English since 28 Sep and MLA-C02 was listed as opening 14 Jan, so a 9 Jan sitting needs a confirmed booking before that date is real.",
+        "honesty": "Unverified, all three: the exam version, the booking and the voucher terms. MLA-C02 general availability opens 14 Jan, so a 9 Jan sitting could only be the beta ME1-C02, which is a single attempt and has no 720 pass mark - that is not a decision this board can make. On the voucher: he said his uncle told him it covers everything, and nothing confirms transferability, beta eligibility or any percentage, so no percentage is claimed here. The one voucher fact that came from him is the 30 Jan expiry. What is established is the work: 9 weekday sessions, about 10 hours at his slot, between today and 9 Jan, with no baseline score or coverage plan on the board. The 3 Jan mock is what will say whether the readiness target is met.",
         "checkpoints": [
           {
             "date": "2027-01-03",
-            "label": "Full mock"
+            "label": "Full mock · the readiness gate"
           },
           {
             "date": "2027-01-09",
-            "label": "MLA-C02 sitting"
+            "label": "Readiness target"
+          },
+          {
+            "date": "2027-01-15",
+            "label": "His provisional aim"
           }
         ],
-        "source": "His Dec 23 words on the exam aim and his uncle's voucher; the plan written to a 9 Jan sitting, relayed Dec 24."
+        "source": "His Dec 23 words on the exam and his uncle's voucher, relayed again on Dec 24. The 9 Jan date is a readiness target inside the prep plan, not a date he chose or booked.",
+        "dateKind": "readiness target"
       },
       {
         "id": "lc-timed-medium",
