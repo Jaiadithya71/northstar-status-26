@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-25T00:20:00+05:30",
-  "updatedLabel": "25 Dec 2026, 12:20 AM IST",
+  "updatedAt": "2026-12-25T02:55:00+05:30",
+  "updatedLabel": "25 Dec 2026, 02:55 AM IST",
   "focus": {
     "title": "AWS cert by 15 Jan, with speaking and gym around it",
-    "date": "2026-12-24T23:30:00+05:30",
-    "dateLabel": "Updated 12:20 AM IST",
-    "status": "24 Dec - new weekday routine, day one",
-    "next": "N3 CLOSED: 119/180 against the 95 line, every section over its bar (his score report, Dec 22 17:47). Drilling stopped on his word Dec 23 00:07. | WEEKDAY SHAPE he set on Dec 23 (07:41, refined at 08:21): Japanese speaking practice on the train both ways; 19:30-20:45 gym; 20:45-21:15 shower and dinner; AWS on the return train 17:52-19:00, Monday to Thursday (moved there on his Dec 24 call, so the 21:15-22:15 evening block is free time again); 22:15-23:00 one timed LeetCode medium; 23:00-23:30 wind down. Friday: gym, then basketball if the clock allows, with basketball winning. Weekends: the F&O tool with his uncle, freelancing (Outlier, about 8 hours), and cooking. | AWS CERT, AIMED AT 15 JAN: his uncle's 50% voucher expires 30 Jan and he says it covers his target exam. MLA-C01 ended in English on 28 Sep, so a 15 Jan sitting is MLA-C02, which opens 14 Jan and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher has not been seen. | LEETCODE: his word Dec 23 21:55 - nothing this week, restarting the week of 28 Dec, one timed medium a weekday. | INFOSYS: closed. He did not write the paper - his own word Dec 23 21:55 - so the board claims no result and asks nothing more. | GYM: renewal DONE - his own word Dec 24 08:03 in the app chat. The 19:30-20:45 weekday sessions can start; no claim that he has trained yet. | OUTLIER: whether the Dec 21 Honeybee task went in is still unconfirmed after asks on Dec 22, 23 and 24, so it is off My Day and stays here as an open question. Walkthrough in the private repo outlier-ultra-evals-task-notes. | HANASHITE: the Japan Foundation answered on Dec 23 at 11:05 - yes, with conditions. Saving Irodori to his own devices is allowed, a copy on a private server is allowed while access stays restricted to him alone, and nothing may be passed to anyone else. So the gate stays and the link does not go public. Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17. | 90-DAY REVIEW: opened 22 Dec in the Journal tab and still unanswered. Next dated round 22 Mar 2027. | STILL WAITING ON HIS WORD: Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, the elementary app session flow, ReelSaga restart picks, Mind batches, Astro, Kaggle, the LinkedIn first post, and the contacts database's open items. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "date": "2026-12-25T23:30:00+05:30",
+    "dateLabel": "Updated 02:55 IST",
+    "status": "25 Dec - holiday plan, no class",
+    "next": "TODAY (Fri 25 Dec, holiday, no class): church 09:00, eight gig hours across 10:30-19:45, chore 18:00, Japanese speech prep 19:45-20:15, basketball 20:30 if the group is in, eat out 22:00 optional. He was awake at 02:50 and wakes at 07:50, so the eight hours sit on about five hours of sleep - the plan is his and it stays, but the board will not call the load light. | N3 CLOSED: 119/180 against the 95 line, every section over its bar (his score report, Dec 22 17:47). Drilling stopped on his word Dec 23 00:07. | WEEKDAY SHAPE he set on Dec 23 (07:41, refined at 08:21): Japanese speaking practice on the train both ways; 19:30-20:45 gym; 20:45-21:15 shower and dinner; AWS on the return train 17:52-19:00, Monday to Thursday (moved there on his Dec 24 call, so the 21:15-22:15 evening block is free time again); 22:15-23:00 one timed LeetCode medium; 23:00-23:30 wind down. Friday: gym, then basketball if the clock allows, with basketball winning. Weekends: the F&O tool with his uncle, freelancing (Outlier, about 8 hours), and cooking. | AWS CERT, AIMED AT 15 JAN: his uncle's 50% voucher expires 30 Jan and he says it covers his target exam. MLA-C01 ended in English on 28 Sep, so a 15 Jan sitting is MLA-C02, which opens 14 Jan and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher has not been seen. | LEETCODE: his word Dec 23 21:55 - nothing this week, restarting the week of 28 Dec, one timed medium a weekday. | INFOSYS: closed. He did not write the paper - his own word Dec 23 21:55 - so the board claims no result and asks nothing more. | GYM: renewal DONE - his own word Dec 24 08:03 in the app chat. The 19:30-20:45 weekday sessions can start; no claim that he has trained yet. | OUTLIER: whether the Dec 21 Honeybee task went in is still unconfirmed after asks on Dec 22, 23 and 24, so it is off My Day and stays here as an open question. Walkthrough in the private repo outlier-ultra-evals-task-notes. | HANASHITE: the Japan Foundation answered on Dec 23 at 11:05 - yes, with conditions. Saving Irodori to his own devices is allowed, a copy on a private server is allowed while access stays restricted to him alone, and nothing may be passed to anyone else. So the gate stays and the link does not go public. Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17. | 90-DAY REVIEW: opened 22 Dec in the Journal tab and still unanswered. Next dated round 22 Mar 2027. | STILL WAITING ON HIS WORD: Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, the elementary app session flow, ReelSaga restart picks, Mind batches, Astro, Kaggle, the LinkedIn first post, and the contacts database's open items. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -4683,100 +4683,93 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-12-24",
-    "label": "Thursday, 24 Dec",
+    "date": "2026-12-25",
+    "label": "Friday, 25 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
-    "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. Fixed weekly anchor: basketball on Fridays from 20:30, so that evening slot stays free.",
-    "items": [
-      {
-        "id": "dec24-speak-train",
-        "projectId": "focus-japanese",
-        "source": "user",
-        "label": "Speaking practice on the train · both ways",
-        "window": "His weekday plan, set 23 Dec",
-        "target": "His own shape for weekdays: Japanese speaking practice on Hanashite on the train, both directions, not split. The app is at https://hanashite-k7q4m2.netlify.app/ behind its gate. The first take is still unverified - the recording path has never run on a real microphone - so nothing is confirmed until he says it worked. Tap once he has done it today.",
-        "status": "pending",
-        "progress_text": "Set as the weekday habit on Dec 23 08:21. Nothing reported yet that he has opened the app or recorded anything.",
-        "impact_done": "The one habit that runs on time he already spends commuting.",
-        "impact_skipped": "No speaking practice happens anywhere else in the week as currently planned."
-      },
-      {
-        "id": "dec24-gym-renewal",
-        "projectId": "gym",
-        "source": "user",
-        "label": "Gym membership renewal",
-        "window": "Due since Dec 10 · his slot today is 19:30-20:45",
-        "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11). His Dec 23 shape puts gym at 19:30-20:45 every weekday, so the sessions cannot start until this is paid. Tap once it is paid for.",
-        "status": "done",
-        "progress_text": "His word Dec 10 22:11, carried from Dec 14 through Dec 23, all unreported. | Dec 24 08:03, app chat, his own words: 'Gym renewal done'. Marked complete on that and nothing more - the board does not claim which plan or for how long.",
-        "impact_done": "The 19:30-20:45 weekday sessions can start now.",
-        "impact_skipped": ""
-      },
-      {
-        "id": "dec24-aws-hour",
-        "projectId": "focus-job-switch",
-        "source": "user",
-        "label": "AWS exam hour · return train 17:52-19:00",
-        "window": "Plan written to Sat 9 Jan · voucher expires 30 Jan",
-        "target": "His Dec 23 words: the AWS certification is aimed at 15 January, using his uncle's 50% voucher that expires 30 January. The slot moved on Dec 24: AWS now rides the return train, 17:52-19:00, Monday to Thursday. The morning train stays Japanese speaking practice, and the old 21:15-22:15 evening block is free time again. In English MLA-C01 ended on 28 September, so a 15 January sitting is MLA-C02, which opens on 14 January and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher itself has not been seen. Tap once he has done the hour.",
-        "status": "pending",
-        "progress_text": "Plan set Dec 23 08:21 as an evening block; moved to the return train on his word Dec 24 08:04. No study reported yet. Two open facts: which exam the voucher names, and whether MLA-C02 booking has opened.",
-        "impact_done": "",
-        "impact_skipped": ""
-      }
-    ],
+    "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. Holiday: no class. Eight gig hours on about five hours of sleep - he was still awake at 02:50 and wakes at 07:50. Fixed weekly anchor: basketball on Fridays from 20:30, today if the others are going.",
     "schedule": [
       {
-        "time": "06:00",
+        "time": "07:50",
         "label": "Wake"
       },
       {
-        "time": "07:10–07:20",
-        "label": "Walk to the station"
+        "time": "08:30",
+        "label": "Leave for church"
       },
       {
-        "time": "07:20–08:17",
-        "label": "Morning train · Japanese speaking practice on Hanashite"
+        "time": "09:00–10:15",
+        "label": "Church"
       },
       {
-        "time": "08:17–08:37",
-        "label": "Walk and audio"
+        "time": "10:30–13:00",
+        "label": "Gig block · 2.5 hours"
       },
       {
-        "time": "08:40–09:00",
-        "label": "Desk buffer"
+        "time": "13:00–14:00",
+        "label": "Lunch out"
       },
       {
-        "time": "09:00–17:30",
-        "label": "Class"
+        "time": "14:00–18:00",
+        "label": "Gig block · 4 hours"
       },
       {
-        "time": "17:30–17:50",
-        "label": "Walk"
+        "time": "18:00–18:30",
+        "label": "Chore"
       },
       {
-        "time": "17:52–19:00",
-        "label": "Return train · AWS study"
+        "time": "18:30–19:45",
+        "label": "Gig block · 1.25 hours · makes eight"
       },
       {
-        "time": "19:30–20:45",
-        "label": "Gym"
+        "time": "19:45–20:15",
+        "label": "Japanese speech prep"
       },
       {
-        "time": "20:45–21:15",
-        "label": "Shower and dinner"
+        "time": "20:30",
+        "label": "Basketball · if the others are going"
       },
       {
-        "time": "22:15–23:00",
-        "label": "One timed LeetCode medium · from 28 Dec"
-      },
-      {
-        "time": "23:30",
-        "label": "Sleep"
+        "time": "22:00",
+        "label": "Eat out · optional, droppable if the game runs late"
       }
     ],
-    "scheduleNote": "Times from the September schedule he gave, with the wake moved to the current 06:00 sleep window. Correct them if they have moved."
+    "scheduleNote": "His own plan for a holiday Friday, no class. The eight gig hours sit on about five hours of sleep: he was still awake at 02:50 and the plan wakes him at 07:50. The load is not light and this line is here so the board does not pretend it is.",
+    "items": [
+      {
+        "id": "dec25-gig-block",
+        "source": "user",
+        "label": "Gig block · 8 hours in three blocks",
+        "window": "10:30-19:45 · his plan for today",
+        "target": "His own day: 10:30-13:00 (2.5 hours), 14:00-18:00 (4 hours), 18:30-19:45 (1.25 hours), which makes eight. Lunch out at 13:00 and the chore at 18:00 sit between the blocks. Tap this once the eight hours are done.",
+        "status": "pending",
+        "progress_text": "Set from his 02:50 message on 25 Dec. Kept as one item with its blocks listed, so the board does not become eight rows.",
+        "impact_done": "",
+        "impact_skipped": "This is the day's main block. Without it the day is church, speech prep and basketball only."
+      },
+      {
+        "id": "dec25-speech-prep",
+        "source": "user",
+        "label": "Japanese speech prep · 19:45-20:15",
+        "window": "30 minutes · which speech is still open",
+        "target": "Prepare the Japanese speech in the half hour before basketball. He has not said which speech or what it is for, so the board cannot say what to prepare - once he names it, it can be drafted for him.",
+        "status": "pending",
+        "progress_text": "His 02:50 message names 'prepare for japanese speech'. No speech, audience or date identified yet.",
+        "impact_done": "",
+        "impact_skipped": "Nothing else this week is set aside for the speech."
+      },
+      {
+        "id": "dec25-basketball",
+        "source": "user",
+        "label": "Basketball 20:30 · if the others are going",
+        "window": "Fixed weekly anchor · conditional today",
+        "target": "The Friday 20:30 anchor. Today it depends on whether the others are in, which he will know by the evening. Eat out at 22:00 only if the game does not run late.",
+        "status": "pending",
+        "progress_text": "Anchor from his 22 Dec word; today conditional on the group, per his 25 Dec message.",
+        "impact_done": "",
+        "impact_skipped": ""
+      }
+    ]
   },
   "archive": [
     {
@@ -8465,6 +8458,102 @@
           "impact_skipped": ""
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "label": "Thursday, 24 Dec",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. Fixed weekly anchor: basketball on Fridays from 20:30, so that evening slot stays free.",
+      "items": [
+        {
+          "id": "dec24-speak-train",
+          "projectId": "focus-japanese",
+          "source": "user",
+          "label": "Speaking practice on the train · both ways",
+          "window": "His weekday plan, set 23 Dec",
+          "target": "His own shape for weekdays: Japanese speaking practice on Hanashite on the train, both directions, not split. The app is at https://hanashite-k7q4m2.netlify.app/ behind its gate. The first take is still unverified - the recording path has never run on a real microphone - so nothing is confirmed until he says it worked. Tap once he has done it today.",
+          "status": "pending",
+          "progress_text": "Set as the weekday habit on Dec 23 08:21. Nothing reported yet that he has opened the app or recorded anything.",
+          "impact_done": "The one habit that runs on time he already spends commuting.",
+          "impact_skipped": "No speaking practice happens anywhere else in the week as currently planned."
+        },
+        {
+          "id": "dec24-gym-renewal",
+          "projectId": "gym",
+          "source": "user",
+          "label": "Gym membership renewal",
+          "window": "Due since Dec 10 · his slot today is 19:30-20:45",
+          "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11). His Dec 23 shape puts gym at 19:30-20:45 every weekday, so the sessions cannot start until this is paid. Tap once it is paid for.",
+          "status": "done",
+          "progress_text": "His word Dec 10 22:11, carried from Dec 14 through Dec 23, all unreported. | Dec 24 08:03, app chat, his own words: 'Gym renewal done'. Marked complete on that and nothing more - the board does not claim which plan or for how long.",
+          "impact_done": "The 19:30-20:45 weekday sessions can start now.",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec24-aws-hour",
+          "projectId": "focus-job-switch",
+          "source": "user",
+          "label": "AWS exam hour · return train 17:52-19:00",
+          "window": "Plan written to Sat 9 Jan · voucher expires 30 Jan",
+          "target": "His Dec 23 words: the AWS certification is aimed at 15 January, using his uncle's 50% voucher that expires 30 January. The slot moved on Dec 24: AWS now rides the return train, 17:52-19:00, Monday to Thursday. The morning train stays Japanese speaking practice, and the old 21:15-22:15 evening block is free time again. In English MLA-C01 ended on 28 September, so a 15 January sitting is MLA-C02, which opens on 14 January and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher itself has not been seen. Tap once he has done the hour.",
+          "status": "pending",
+          "progress_text": "Plan set Dec 23 08:21 as an evening block; moved to the return train on his word Dec 24 08:04. No study reported yet. Two open facts: which exam the voucher names, and whether MLA-C02 booking has opened.",
+          "impact_done": "",
+          "impact_skipped": ""
+        }
+      ],
+      "schedule": [
+        {
+          "time": "06:00",
+          "label": "Wake"
+        },
+        {
+          "time": "07:10–07:20",
+          "label": "Walk to the station"
+        },
+        {
+          "time": "07:20–08:17",
+          "label": "Morning train · Japanese speaking practice on Hanashite"
+        },
+        {
+          "time": "08:17–08:37",
+          "label": "Walk and audio"
+        },
+        {
+          "time": "08:40–09:00",
+          "label": "Desk buffer"
+        },
+        {
+          "time": "09:00–17:30",
+          "label": "Class"
+        },
+        {
+          "time": "17:30–17:50",
+          "label": "Walk"
+        },
+        {
+          "time": "17:52–19:00",
+          "label": "Return train · AWS study"
+        },
+        {
+          "time": "19:30–20:45",
+          "label": "Gym"
+        },
+        {
+          "time": "20:45–21:15",
+          "label": "Shower and dinner"
+        },
+        {
+          "time": "22:15–23:00",
+          "label": "One timed LeetCode medium · from 28 Dec"
+        },
+        {
+          "time": "23:30",
+          "label": "Sleep"
+        }
+      ],
+      "scheduleNote": "Times from the September schedule he gave, with the wake moved to the current 06:00 sleep window. Correct them if they have moved."
     }
   ],
   "shorts": {
@@ -26383,7 +26472,13 @@
           }
         ],
         "source": "His Dec 23 words on the exam and his uncle's voucher, relayed again on Dec 24. The 9 Jan date is a readiness target inside the prep plan, not a date he chose or booked.",
-        "dateKind": "readiness target"
+        "dateKind": "readiness target",
+        "skipDates": [
+          {
+            "date": "2026-12-25",
+            "reason": "Holiday: no commute, and the gig runs instead"
+          }
+        ]
       },
       {
         "id": "lc-timed-medium",
@@ -26422,7 +26517,13 @@
         "slice": "Morning train, 07:20-08:17",
         "honesty": "No end date, so the row measures the daily habit only. The app's recording path has never run on a real microphone, so the first tick is also the test of it.",
         "checkpoints": [],
-        "source": "His Dec 23 weekday plan; speak-back shipped Dec 23 00:38."
+        "source": "His Dec 23 weekday plan; speak-back shipped Dec 23 00:38.",
+        "skipDates": [
+          {
+            "date": "2026-12-25",
+            "reason": "Holiday: no class and no train today"
+          }
+        ]
       },
       {
         "id": "gym-session",
@@ -26434,14 +26535,14 @@
           "Tue",
           "Wed",
           "Thu",
-          "Fri"
+          "Sat"
         ],
         "weeklyQuota": 5,
         "quotaUnit": "sessions",
         "slice": "Gym, 19:30-20:45",
         "honesty": "Renewal was paid on Dec 24, so the sessions can start. No end date, so the row measures the habit only.",
         "checkpoints": [],
-        "source": "His Dec 22 plan of five days a week at 7:30-8:45 in the evening, and the Dec 24 renewal."
+        "source": "His Dec 22 plan of five days a week at 7:30-8:45 in the evening, the Dec 24 renewal, and his 25 Dec word that Saturday's gym is a must while Friday belongs to basketball."
       }
     ],
     "undated": [
