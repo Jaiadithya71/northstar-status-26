@@ -1,11 +1,11 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-24T18:05:00+05:30",
-  "updatedLabel": "24 Dec 2026, 06:05 PM IST",
+  "updatedAt": "2026-12-24T18:10:00+05:30",
+  "updatedLabel": "24 Dec 2026, 06:10 PM IST",
   "focus": {
     "title": "AWS cert by 15 Jan, with speaking and gym around it",
     "date": "2026-12-24T23:30:00+05:30",
-    "dateLabel": "Updated 06:05 PM IST",
+    "dateLabel": "Updated 06:10 PM IST",
     "status": "24 Dec - new weekday routine, day one",
     "next": "N3 CLOSED: 119/180 against the 95 line, every section over its bar (his score report, Dec 22 17:47). Drilling stopped on his word Dec 23 00:07. | WEEKDAY SHAPE he set on Dec 23 (07:41, refined at 08:21): Japanese speaking practice on the train both ways; 19:30-20:45 gym; 20:45-21:15 shower and dinner; AWS on the return train 17:52-19:00, Monday to Thursday (moved there on his Dec 24 call, so the 21:15-22:15 evening block is free time again); 22:15-23:00 one timed LeetCode medium; 23:00-23:30 wind down. Friday: gym, then basketball if the clock allows, with basketball winning. Weekends: the F&O tool with his uncle, freelancing (Outlier, about 8 hours), and cooking. | AWS CERT, AIMED AT 15 JAN: his uncle's 50% voucher expires 30 Jan and he says it covers his target exam. MLA-C01 ended in English on 28 Sep, so a 15 Jan sitting is MLA-C02, which opens 14 Jan and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher has not been seen. | LEETCODE: his word Dec 23 21:55 - nothing this week, restarting the week of 28 Dec, one timed medium a weekday. | INFOSYS: closed. He did not write the paper - his own word Dec 23 21:55 - so the board claims no result and asks nothing more. | GYM: renewal DONE - his own word Dec 24 08:03 in the app chat. The 19:30-20:45 weekday sessions can start; no claim that he has trained yet. | OUTLIER: whether the Dec 21 Honeybee task went in is still unconfirmed after asks on Dec 22, 23 and 24, so it is off My Day and stays here as an open question. Walkthrough in the private repo outlier-ultra-evals-task-notes. | HANASHITE: the Japan Foundation answered on Dec 23 at 11:05 - yes, with conditions. Saving Irodori to his own devices is allowed, a copy on a private server is allowed while access stays restricted to him alone, and nothing may be passed to anyone else. So the gate stays and the link does not go public. Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17. | 90-DAY REVIEW: opened 22 Dec in the Journal tab and still unanswered. Next dated round 22 Mar 2027. | STILL WAITING ON HIS WORD: Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, the elementary app session flow, ReelSaga restart picks, Mind batches, Astro, Kaggle, the LinkedIn first post, and the contacts database's open items. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
@@ -4718,7 +4718,7 @@
         "projectId": "focus-job-switch",
         "source": "user",
         "label": "AWS exam hour · return train 17:52-19:00",
-        "window": "Aimed at 15 Jan · voucher expires 30 Jan",
+        "window": "Plan written to Sat 9 Jan · voucher expires 30 Jan",
         "target": "His Dec 23 words: the AWS certification is aimed at 15 January, using his uncle's 50% voucher that expires 30 January. The slot moved on Dec 24: AWS now rides the return train, 17:52-19:00, Monday to Thursday. The morning train stays Japanese speaking practice, and the old 21:15-22:15 evening block is free time again. In English MLA-C01 ended on 28 September, so a 15 January sitting is MLA-C02, which opens on 14 January and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher itself has not been seen. Tap once he has done the hour.",
         "status": "pending",
         "progress_text": "Plan set Dec 23 08:21 as an evening block; moved to the return train on his word Dec 24 08:04. No study reported yet. Two open facts: which exam the voucher names, and whether MLA-C02 booking has opened.",
@@ -26347,5 +26347,125 @@
       "kind": "fixed weekly anchor",
       "source": "His instruction relayed Dec 22 08:01 - he plays basketball on Fridays at 8:30 pm from now on. Thursday reminder to ask his friends is handled outside this board."
     }
-  ]
+  ],
+  "roadmap": {
+    "startedOn": "2026-12-24",
+    "timezone": "Asia/Kolkata",
+    "note": "One row per goal. A dated goal shows the date it has to be met and the weekly quota that reaches it; today's slice is what today owes. Ticks are his own self-report. Undated goals are listed at the bottom and are never given a date or a quota.",
+    "goals": [
+      {
+        "id": "aws-mla-c02",
+        "label": "AWS ML Engineer Associate (MLA-C02)",
+        "target": "Sit the exam on Sat 9 Jan 2027. The study plan is written to that sitting, with a full mock on Sun 3 Jan. His uncle's 50% voucher expires 30 Jan.",
+        "targetDate": "2027-01-09",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu"
+        ],
+        "weeklyQuota": 4,
+        "quotaUnit": "study sessions",
+        "slice": "One session on the return train, 17:52-19:00",
+        "honesty": "From today to the sitting there are 9 weekday sessions, about 10 hours at the slot he set. Nothing on the board records a baseline score or a coverage plan, so this row cannot claim that is enough - the 3 Jan mock is the check. Booking is also unconfirmed: MLA-C01 has not been available in English since 28 Sep and MLA-C02 was listed as opening 14 Jan, so a 9 Jan sitting needs a confirmed booking before that date is real.",
+        "checkpoints": [
+          {
+            "date": "2027-01-03",
+            "label": "Full mock"
+          },
+          {
+            "date": "2027-01-09",
+            "label": "MLA-C02 sitting"
+          }
+        ],
+        "source": "His Dec 23 words on the exam aim and his uncle's voucher; the plan written to a 9 Jan sitting, relayed Dec 24."
+      },
+      {
+        "id": "lc-timed-medium",
+        "label": "LeetCode · one timed medium",
+        "target": "One timed medium a weekday, 22:15-23:00, from the week of 28 Dec. His own rating gate for the switch is 1,850.",
+        "targetDate": null,
+        "startDate": "2026-12-28",
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "weeklyQuota": 5,
+        "quotaUnit": "timed questions",
+        "slice": "One timed medium, 22:15-23:00",
+        "honesty": "The 1,850 rating has no date on it, so this row measures the habit, not the gate. It starts Mon 28 Dec; until then today owes nothing here.",
+        "checkpoints": [],
+        "source": "His word Dec 23 21:55 that LeetCode restarts next week, and the 22:15-23:00 slot in his Dec 23 weekday plan."
+      },
+      {
+        "id": "jp-speaking",
+        "label": "Japanese speaking practice",
+        "target": "On the morning train, 07:20-08:17, every weekday, on Hanashite.",
+        "targetDate": null,
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "weeklyQuota": 5,
+        "quotaUnit": "sessions",
+        "slice": "Morning train, 07:20-08:17",
+        "honesty": "No end date, so the row measures the daily habit only. The app's recording path has never run on a real microphone, so the first tick is also the test of it.",
+        "checkpoints": [],
+        "source": "His Dec 23 weekday plan; speak-back shipped Dec 23 00:38."
+      },
+      {
+        "id": "gym-session",
+        "label": "Gym session",
+        "target": "19:30-20:45, five days a week in the QuestFit app, with Sunday arms the optional sixth.",
+        "targetDate": null,
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "weeklyQuota": 5,
+        "quotaUnit": "sessions",
+        "slice": "Gym, 19:30-20:45",
+        "honesty": "Renewal was paid on Dec 24, so the sessions can start. No end date, so the row measures the habit only.",
+        "checkpoints": [],
+        "source": "His Dec 22 plan of five days a week at 7:30-8:45 in the evening, and the Dec 24 renewal."
+      }
+    ],
+    "undated": [
+      {
+        "label": "Reach a 1,850 LeetCode contest rating",
+        "note": "His own gate for the switch. No date attached, so it gets no quota and no slice until he sets one.",
+        "source": "Board job-switch record, locked Oct 10."
+      },
+      {
+        "label": "F&O platform with his uncle",
+        "note": "Weekend work. He said it is a tool to reduce his uncle's time, not trading his capital. No date.",
+        "source": "His Dec 23 words."
+      },
+      {
+        "label": "Freelancing (Outlier)",
+        "note": "He put 8 hours a weekend on it. No date or target beyond the hours.",
+        "source": "His Dec 23 words."
+      },
+      {
+        "label": "Learn cooking",
+        "note": "Named in his Dec 23 week vision, with no date and no slot.",
+        "source": "His Dec 23 words."
+      },
+      {
+        "label": "Job switch",
+        "note": "Interviews around Jul 2027 and a switch by Oct 2027, both approximate and both from the Oct 10 plan. No daily quota is set for it, and its real preparation is the LeetCode and AWS rows above.",
+        "source": "Board job-switch record."
+      }
+    ],
+    "entries": []
+  }
 }
