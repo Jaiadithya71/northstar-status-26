@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-24T04:50:00+05:30",
-  "updatedLabel": "24 Dec 2026, 04:50 AM IST",
+  "updatedAt": "2026-12-24T08:06:00+05:30",
+  "updatedLabel": "24 Dec 2026, 08:06 AM IST",
   "focus": {
     "title": "AWS cert by 15 Jan, with speaking and gym around it",
     "date": "2026-12-24T23:30:00+05:30",
-    "dateLabel": "Updated 04:50 IST",
+    "dateLabel": "Updated 08:06 IST",
     "status": "24 Dec - new weekday routine, day one",
-    "next": "N3 CLOSED: 119/180 against the 95 line, every section over its bar (his score report, Dec 22 17:47). Drilling stopped on his word Dec 23 00:07. | WEEKDAY SHAPE he set on Dec 23 (07:41, refined at 08:21): Japanese speaking practice on the train both ways; 19:30-20:45 gym; 20:45-21:15 shower and dinner; 21:15-22:15 AWS, Monday to Thursday; 22:15-23:00 one timed LeetCode medium; 23:00-23:30 wind down. Friday: gym, then basketball if the clock allows, with basketball winning. Weekends: the F&O tool with his uncle, freelancing (Outlier, about 8 hours), and cooking. | AWS CERT, AIMED AT 15 JAN: his uncle's 50% voucher expires 30 Jan and he says it covers his target exam. MLA-C01 ended in English on 28 Sep, so a 15 Jan sitting is MLA-C02, which opens 14 Jan and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher has not been seen. | LEETCODE: his word Dec 23 21:55 - nothing this week, restarting the week of 28 Dec, one timed medium a weekday. | INFOSYS: closed. He did not write the paper - his own word Dec 23 21:55 - so the board claims no result and asks nothing more. | GYM: renewal still unreported; his weekday slot is 19:30-20:45. | OUTLIER: whether the Dec 21 Honeybee task went in is still unconfirmed after asks on Dec 22, 23 and 24, so it is off My Day and stays here as an open question. Walkthrough in the private repo outlier-ultra-evals-task-notes. | HANASHITE: the Japan Foundation answered on Dec 23 at 11:05 - yes, with conditions. Saving Irodori to his own devices is allowed, a copy on a private server is allowed while access stays restricted to him alone, and nothing may be passed to anyone else. So the gate stays and the link does not go public. Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17. | ALIF: the application is filled and checked but not sent - photo, video and declaration outstanding, deadline 26 Dec 23:59. Nothing said about it since Dec 22. | 90-DAY REVIEW: opened 22 Dec in the Journal tab and still unanswered. Next dated round 22 Mar 2027. | STILL WAITING ON HIS WORD: Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, the elementary app session flow, ReelSaga restart picks, Mind batches, Astro, Kaggle, the LinkedIn first post, and the contacts database's open items. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "next": "N3 CLOSED: 119/180 against the 95 line, every section over its bar (his score report, Dec 22 17:47). Drilling stopped on his word Dec 23 00:07. | WEEKDAY SHAPE he set on Dec 23 (07:41, refined at 08:21): Japanese speaking practice on the train both ways; 19:30-20:45 gym; 20:45-21:15 shower and dinner; 21:15-22:15 AWS, Monday to Thursday; 22:15-23:00 one timed LeetCode medium; 23:00-23:30 wind down. Friday: gym, then basketball if the clock allows, with basketball winning. Weekends: the F&O tool with his uncle, freelancing (Outlier, about 8 hours), and cooking. | AWS CERT, AIMED AT 15 JAN: his uncle's 50% voucher expires 30 Jan and he says it covers his target exam. MLA-C01 ended in English on 28 Sep, so a 15 Jan sitting is MLA-C02, which opens 14 Jan and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher has not been seen. | LEETCODE: his word Dec 23 21:55 - nothing this week, restarting the week of 28 Dec, one timed medium a weekday. | INFOSYS: closed. He did not write the paper - his own word Dec 23 21:55 - so the board claims no result and asks nothing more. | GYM: renewal DONE - his own word Dec 24 08:03 in the app chat. The 19:30-20:45 weekday sessions can start; no claim that he has trained yet. | OUTLIER: whether the Dec 21 Honeybee task went in is still unconfirmed after asks on Dec 22, 23 and 24, so it is off My Day and stays here as an open question. Walkthrough in the private repo outlier-ultra-evals-task-notes. | HANASHITE: the Japan Foundation answered on Dec 23 at 11:05 - yes, with conditions. Saving Irodori to his own devices is allowed, a copy on a private server is allowed while access stays restricted to him alone, and nothing may be passed to anyone else. So the gate stays and the link does not go public. Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17. | ALIF: the application is filled and checked but not sent - photo, video and declaration outstanding, deadline 26 Dec 23:59. Nothing said about it since Dec 22. | 90-DAY REVIEW: opened 22 Dec in the Journal tab and still unanswered. Next dated round 22 Mar 2027. | STILL WAITING ON HIS WORD: Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, the elementary app session flow, ReelSaga restart picks, Mind batches, Astro, Kaggle, the LinkedIn first post, and the contacts database's open items. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -4703,9 +4703,9 @@
         "label": "Gym membership renewal",
         "window": "Due since Dec 10 · his slot today is 19:30-20:45",
         "target": "Renew the QuestFit gym membership - his own plan was to renew once the exam was done (Dec 10 22:11). His Dec 23 shape puts gym at 19:30-20:45 every weekday, so the sessions cannot start until this is paid. Tap once it is paid for.",
-        "status": "pending",
-        "progress_text": "His word Dec 10 22:11. Carried from Dec 14 through Dec 23, all unreported. | Dec 24: still nothing reported, so it stays pending.",
-        "impact_done": "",
+        "status": "done",
+        "progress_text": "His word Dec 10 22:11, carried from Dec 14 through Dec 23, all unreported. | Dec 24 08:03, app chat, his own words: 'Gym renewal done'. Marked complete on that and nothing more - the board does not claim which plan or for how long.",
+        "impact_done": "The 19:30-20:45 weekday sessions can start now.",
         "impact_skipped": ""
       },
       {
@@ -4716,7 +4716,7 @@
         "window": "Aimed at 15 Jan · voucher expires 30 Jan",
         "target": "His Dec 23 words: the AWS certification is aimed at 15 January, using his uncle's 50% voucher that expires 30 January, and the weekday slot is 21:15-22:15, Monday to Thursday. In English MLA-C01 ended on 28 September, so a 15 January sitting is MLA-C02, which opens on 14 January and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher itself has not been seen. Tap once he has done the hour.",
         "status": "pending",
-        "progress_text": "Plan set Dec 23 08:21. No study reported yet. Two open facts: which exam the voucher names, and whether MLA-C02 booking has opened.",
+        "progress_text": "Plan set Dec 23 08:21. No study reported yet. Two open facts: which exam the voucher names, and whether MLA-C02 booking has opened. | Dec 24 08:03, app chat: he asked whether the AWS hour sits on the return train instead. The slot is unchanged at 21:15-22:15 until he and Instinct settle it.",
         "impact_done": "",
         "impact_skipped": ""
       }
