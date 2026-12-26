@@ -1,11 +1,11 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-26T22:58:00+05:30",
-  "updatedLabel": "26 Dec 2026, 10:58 PM IST",
+  "updatedAt": "2026-12-26T23:00:00+05:30",
+  "updatedLabel": "26 Dec 2026, 11:00 PM IST",
   "focus": {
     "title": "AWS cert by 15 Jan, with speaking and gym around it",
     "date": "2026-12-26T23:30:00+05:30",
-    "dateLabel": "Updated 10:58 PM IST",
+    "dateLabel": "Updated 11:00 PM IST",
     "status": "26 Dec - weekend: the gig and the speech",
     "next": "TODAY (Sat 26 Dec, weekend): the eight-hour gig that moved off Friday is still open - no start time was given, nothing is ticked, and that is unrecorded rather than missed. The Japanese speech on 謝ることと許すこと was written and delivered this evening: Toyota 2010 recall as the example, his call against a personal anecdote, three documents including a Japanese-only one-pager for Sensei to approve. The weekend shape otherwise stands: the F&O tool with his uncle and cooking, neither with a set time. | YESTERDAY (Fri 25 Dec): the morning went to church, the Perumal temple and a long-due food distribution; the afternoon was speech writing, Japanese morning-meeting prep, gym and the EV bike enquiry. Every item stayed pending - he never tapped the board, and the 21:06 report's account is not his word, so nothing was marked done on his behalf. Basketball had no plan. | N3 CLOSED: 119/180 against the 95 line, every section over its bar (his score report, Dec 22 17:47). Drilling stopped on his word Dec 23 00:07. | WEEKDAY SHAPE he set on Dec 23 (07:41, refined at 08:21): Japanese speaking practice on the train both ways; 19:30-20:45 gym; 20:45-21:15 shower and dinner; AWS on the return train 17:52-19:00, Monday to Thursday (moved there on his Dec 24 call, so the 21:15-22:15 evening block is free time again); 22:15-23:00 one timed LeetCode medium; 23:00-23:30 wind down. Friday: gym, then basketball if the clock allows, with basketball winning. Weekends: the F&O tool with his uncle, freelancing (Outlier, about 8 hours), and cooking. | AWS CERT, AIMED AT 15 JAN: his uncle's 50% voucher expires 30 Jan and he says it covers his target exam. MLA-C01 ended in English on 28 Sep, so a 15 Jan sitting is MLA-C02, which opens 14 Jan and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher has not been seen. | LEETCODE: his word Dec 23 21:55 - nothing this week, restarting the week of 28 Dec, one timed medium a weekday. | INFOSYS: closed. He did not write the paper - his own word Dec 23 21:55 - so the board claims no result and asks nothing more. | GYM: renewal DONE - his own word Dec 24 08:03 in the app chat. The 19:30-20:45 weekday sessions can start; no claim that he has trained yet. | OUTLIER: whether the Dec 21 Honeybee task went in is still unconfirmed after asks on Dec 22, 23 and 24, so it is off My Day and stays here as an open question. Walkthrough in the private repo outlier-ultra-evals-task-notes. | HANASHITE: the Japan Foundation answered on Dec 23 at 11:05 - yes, with conditions. Saving Irodori to his own devices is allowed, a copy on a private server is allowed while access stays restricted to him alone, and nothing may be passed to anyone else. So the gate stays and the link does not go public. Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17. | 90-DAY REVIEW: opened 22 Dec in the Journal tab and still unanswered. Next dated round 22 Mar 2027. | STILL WAITING ON HIS WORD: Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, the elementary app session flow, ReelSaga restart picks, Mind batches, Astro, Kaggle, the LinkedIn first post, and the contacts database's open items. | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
@@ -16,15 +16,20 @@
         {
           "id": "focus-job-switch",
           "name": "Job-switch prep",
-          "state": "parked",
+          "state": "active",
           "focusProject": true,
-          "status": "Paused through Nov 15 while N3 comes first (his word Oct 29); targets below unchanged. Locked Oct 10: target Amazon Japan SDE I (L4), ¥14M annual TC, or Google Tokyo L3, ¥16M annual TC. Floor: ¥7.5-9M annual TC at PayPay / Mercari / LINE Yahoo tier. These are target figures, not offers.",
+          "status": "N3 is done: he passed the NAT-TEST 3Q at the 13 Dec retake with 119 out of 180 and every section over its minimum. The October pause finished with it and stays in the log as history, not as current state. Prep is live again on his own plan: AWS study on the return train 17:52-19:00, Monday to Thursday, and one timed LeetCode medium each weekday from Monday 28 Dec at 22:15-23:00. Targets unchanged - Amazon Japan SDE I (L4) at ¥14M annual TC, or Google Tokyo L3 at ¥16M; floor ¥7.5-9M at PayPay / Mercari / LINE Yahoo tier; switch by Oct 2027. These are target figures, not offers.",
           "next": "Prepare for SWE interviews and angle for AI/data teams. Start ~Jul 2027, three months after planned landing, and keep interviewing until an offer lands; target switch completion by Oct 2027.",
           "dailyLog": [
             {
               "at": "2026-12-24T08:20:00+05:30",
               "source": "Agent · correction (Dec 24)",
               "text": "Dec 24 08:20: correction. The board carried a line saying the ALIF application was filled but unsent with a 26 Dec 23:59 deadline and photo, video and declaration outstanding. That was wrong on both counts and it has been removed from the header. The 26 Dec 23:59 deadline belonged to the ISF 2027 Aspire booth form (todo-01MACJHMB6FMQQRDWY73WCGEKR), which was submitted on Dec 22 at 08:03 as the Nihongo Trainer with photo and 87-second demo, so nothing is outstanding there either. ALIF itself is a Program Coordinator / Technology Coordinator hiring post in the job-hunt record with no deadline attached. No ALIF or ISF deadline exists, and neither is carried on the board."
+            },
+            {
+              "at": "2026-10-29T15:44:00+05:30",
+              "source": "Jai · his own words",
+              "text": "Oct 29 15:44, his words: 'Can it wait till nov 15th, so I can give my best for the exam of n3'. That paused daily timed LC and the Sunday contest through 15 Nov so N3 came first. Recorded as history: the pause ended when he passed on 13 Dec, and the prep restarted on his own 23 Dec plan."
             },
             {
               "at": "2026-12-24T04:50:00+05:30",
