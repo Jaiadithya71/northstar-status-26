@@ -1,13 +1,13 @@
 {
   "title": "Current / next",
-  "updatedAt": "2026-12-29T04:40:00+05:30",
-  "updatedLabel": "29 Dec 2026, 4:40 AM IST",
+  "updatedAt": "2026-12-30T04:38:00+05:30",
+  "updatedLabel": "30 Dec 2026, 4:38 AM IST",
   "focus": {
     "title": "AWS cert by 15 Jan, with speaking and gym around it",
-    "date": "2026-12-29T23:30:00+05:30",
-    "dateLabel": "Updated 04:40 IST",
-    "status": "29 Dec - back on the weekday shape",
-    "next": "TODAY (Tue 29 Dec): the weekday shape is back - class 09:00-17:30, speaking practice on the morning train, AWS on the return train 17:52-19:00, gym 19:30-20:45, and one timed LeetCode medium at 22:15. Monday was a hospital day on leave, and the board claims nothing about whether he is well enough for any of it; his word changes it. | AWS MOCK 5 DAYS OUT: Sun 3 Jan is the full mock that gates the 9 Jan readiness target - a checkpoint inside the prep plan, not a booked sitting, and the exam version, the booking and the voucher terms are all still unverified. | YESTERDAY (Mon 28 Dec): a sick day - a vomiting sensation, a leave message to sensei at 08:33 saying he was heading to the hospital, and the five rows came off the board as illness rather than misses. He was back at the desk by 19:39 on the 謝ることと許すこと speech, and a practice page was live at https://nihongo-speech.vercel.app by 20:21, kana-first at his request with romaji and kanji a tap away. | HOSPITAL: he said on 28 Dec he was heading there and has not said how it went, so the board records the fact and nothing more. | N3 CLOSED: 119/180 against the 95 line, every section over its bar (his score report, Dec 22 17:47). Drilling stopped on his word Dec 23 00:07. | WEEKDAY SHAPE he set on Dec 23 (07:41, refined at 08:21): Japanese speaking practice on the train both ways; 19:30-20:45 gym; 20:45-21:15 shower and dinner; AWS on the return train 17:52-19:00, Monday to Thursday (moved there on his Dec 24 call, so the 21:15-22:15 evening block is free time again); 22:15-23:00 one timed LeetCode medium; 23:00-23:30 wind down. Friday: gym, then basketball if the clock allows, with basketball winning. Weekends: the F&O tool with his uncle, freelancing (Outlier, about 8 hours), and cooking. | AWS CERT, AIMED AT 15 JAN: his uncle's 50% voucher expires 30 Jan and he says it covers his target exam. MLA-C01 ended in English on 28 Sep, so a 15 Jan sitting is MLA-C02, which opens 14 Jan and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher has not been seen. | LEETCODE: his word Dec 23 21:55 - restarting the week of 28 Dec, one timed medium a weekday. No medium was ticked on 28 Dec, which was a sick day and is recorded as no miss. Today is the next one, 22:15-23:00. | SPEECH 謝ることと許すこと: rehearsed on 28 Dec from the practice page, with the Tamil saying kept in his own words after he said it was his. He has not named the day he delivers it, so the board does not schedule it. Source in the private repo Jaiadithya71/nihongo-speech. | INFOSYS: closed. He did not write the paper - his own word Dec 23 21:55 - so the board claims no result and asks nothing more. | GYM: renewal DONE - his own word Dec 24 08:03 in the app chat. The 19:30-20:45 weekday sessions can start; no claim that he has trained yet. | OUTLIER: whether the Dec 21 Honeybee task went in is still unconfirmed after asks on Dec 22, 23 and 24, so it is off My Day and stays here as an open question. Walkthrough in the private repo outlier-ultra-evals-task-notes. | HANASHITE: the Japan Foundation answered on Dec 23 at 11:05 - yes, with conditions. Saving Irodori to his own devices is allowed, a copy on a private server is allowed while access stays restricted to him alone, and nothing may be passed to anyone else. So the gate stays and the link does not go public. Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17. | 90-DAY REVIEW: opened 22 Dec in the Journal tab and still unanswered. Next dated round 22 Mar 2027. | STILL WAITING ON HIS WORD: Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, the elementary app session flow, ReelSaga restart picks, Mind batches, Astro, Kaggle, the LinkedIn first post, and the contacts database's open items, and Kuaikan's thirteen blocked parts of The CEO's Dangerous Game (delete or keep). | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
+    "date": "2026-12-30T23:30:00+05:30",
+    "dateLabel": "Updated 04:38 IST",
+    "status": "30 Dec - weekday shape, the practice bank is live",
+    "next": "TODAY (Wed 30 Dec): the weekday shape - class 09:00-17:30, speaking practice on the morning train, gym 19:30-20:45, the AWS session on the return train or in the 21:05 block he agreed last night, and one timed LeetCode medium at 22:15. He was still on the speech past 23:32, so the night was short again. | AWS MOCK 4 DAYS OUT: Sun 3 Jan is the full mock that gates the 9 Jan readiness target - a checkpoint inside the prep plan, not a booked sitting, and the exam version, the booking and the voucher terms are all still unverified. | YESTERDAY (Tue 29 Dec): the hospital came back ok, with medicines to take that he says he will remember himself. The day went into tools - the speech page restyled with an English interface, a first-run tour and word meanings on tap with romaji, and a new AWS practice site at https://mla-c02-practice.vercel.app with 722 questions, a Revision tab of twelve sections and a 65-question timed mock. He trained, his own words at 21:18. The AWS study block was displaced when he said 'speech priority' at 23:31, on his own call. | HOSPITAL: resolved - the 28 Dec visit came back ok and he has medicines he says he will remember himself (his word 29 Dec 07:37). | N3 CLOSED: 119/180 against the 95 line, every section over its bar (his score report, Dec 22 17:47). Drilling stopped on his word Dec 23 00:07. | WEEKDAY SHAPE he set on Dec 23 (07:41, refined at 08:21): Japanese speaking practice on the train both ways; 19:30-20:45 gym; 20:45-21:15 shower and dinner; AWS on the return train 17:52-19:00, Monday to Thursday (moved there on his Dec 24 call, so the 21:15-22:15 evening block is free time again); 22:15-23:00 one timed LeetCode medium; 23:00-23:30 wind down. Friday: gym, then basketball if the clock allows, with basketball winning. Weekends: the F&O tool with his uncle, freelancing (Outlier, about 8 hours), and cooking. | AWS CERT, AIMED AT 15 JAN: his uncle's 50% voucher expires 30 Jan and he says it covers his target exam. MLA-C01 ended in English on 28 Sep, so a 15 Jan sitting is MLA-C02, which opens 14 Jan and still showed registration as TBD on Dec 23 - booking may not be open yet. The voucher has not been seen. The practice bank he asked for is live at https://mla-c02-practice.vercel.app, and he agreed a nightly 21:05 block of 60 to 75 minutes on 29 Dec. | LEETCODE: his word Dec 23 21:55 - restarting the week of 28 Dec, one timed medium a weekday. None was ticked on 28 Dec (illness) or 29 Dec (the speech took the night on his own call), and neither is recorded as a miss. Today is the next one, 22:15-23:00. | SPEECH 謝ることと許すこと: rehearsed again on 29 Dec with nine corrections in, the Tamil saying kept in his own words after he said it was his. He has not named the day he delivers it, so the board does not schedule it. Practice page https://nihongo-speech.vercel.app, source in the private repo Jaiadithya71/nihongo-speech. | INFOSYS: closed. He did not write the paper - his own word Dec 23 21:55 - so the board claims no result and asks nothing more. | GYM: renewal DONE - his own word Dec 24 08:03. He trained on 29 Dec in his own words at 21:18 and asked for a free log to record basics, weights and sets; that is live on the gym page at https://sanctuary-gate-7x2kq9.pages.dev. Nothing is claimed for today. | OUTLIER: whether the Dec 21 Honeybee task went in is still unconfirmed after asks on Dec 22, 23 and 24, so it is off My Day and stays here as an open question. Walkthrough in the private repo outlier-ultra-evals-task-notes. | HANASHITE: the Japan Foundation answered on Dec 23 at 11:05 - yes, with conditions. Saving Irodori to his own devices is allowed, a copy on a private server is allowed while access stays restricted to him alone, and nothing may be passed to anyone else. So the gate stays and the link does not go public. Private repo https://github.com/Jaiadithya71/hanashite created Dec 23 18:17. | 90-DAY REVIEW: opened 22 Dec in the Journal tab and still unanswered. Next dated round 22 Mar 2027. | STILL WAITING ON HIS WORD: Barclays (park it or file the Chennai Java role), A2Z's 114 unlabelled cards, the elementary app session flow, ReelSaga restart picks, Mind batches, Astro, Kaggle, the LinkedIn first post, and the contacts database's open items, and Kuaikan's thirteen blocked parts of The CEO's Dangerous Game (delete or keep). | TRUSTED NETWORK: Maha joined via his invite and connected; he confirmed coordination; open question whether Maha is the SynthesisAI intern."
   },
   "groups": [
     {
@@ -4689,11 +4689,11 @@
   ],
   "footer": "A snapshot, not a live feed. Updated manually when plans change.",
   "today": {
-    "date": "2026-12-29",
-    "label": "Tuesday, 29 Dec",
+    "date": "2026-12-30",
+    "label": "Wednesday, 30 Dec",
     "dayEnd": "23:30",
     "dayEndLabel": "Sleep 23:30 · wake 06:00",
-    "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. Back to the weekday shape after Monday's leave. Nothing here claims he is well enough for today - his word changes it. The code-of-conduct reading he missed while on leave is not back on the board, because nobody has said whether he owes it another day. The 謝ることと許すこと speech is rehearsed and has no delivery date he has named, so it is not scheduled.",
+    "note": "Six current focus threads. Agent reports and saved personal check-ins are separate. pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. A weekday. The AWS session now has a real bank behind it, and the nightly 21:05 block he agreed on 29 Dec sits on the shape beside the return train rather than replacing it. He was on the speech past 23:32, so the night was short again. Nothing else is owed.",
     "schedule": [
       {
         "time": "06:00",
@@ -4736,6 +4736,10 @@
         "label": "Shower and dinner"
       },
       {
+        "time": "21:05",
+        "label": "AWS block · the nightly slot he agreed on 29 Dec, 60-75 min"
+      },
+      {
         "time": "22:15–23:00",
         "label": "One timed LeetCode medium"
       },
@@ -4744,10 +4748,10 @@
         "label": "Sleep"
       }
     ],
-    "scheduleNote": "Times from the September schedule he gave, with the wake moved to the current 06:00 sleep window. Correct them if they have moved.",
+    "scheduleNote": "The 21:05 AWS block is the nightly slot he said yes to on 29 Dec, after the summary and the gym; it overlaps the shower-and-dinner row and the board shows both rather than quietly moving either. Times otherwise from the September schedule he gave, with the wake moved to the current 06:00 sleep window.",
     "items": [
       {
-        "id": "dec29-speak-train",
+        "id": "dec30-speak-train",
         "projectId": "focus-japanese",
         "source": "user",
         "label": "Speaking practice on the train · both ways",
@@ -4759,38 +4763,38 @@
         "impact_skipped": "No speaking practice happens anywhere else in the week as currently planned."
       },
       {
-        "id": "dec29-aws-train",
+        "id": "dec30-aws-session",
         "projectId": "focus-job-switch",
         "source": "user",
-        "label": "AWS study · return train 17:52-19:00",
-        "window": "Readiness target 9 Jan · full mock Sun 3 Jan",
-        "target": "One AWS ML study session on the return train, the slot he moved it to on Dec 24. The 9 Jan date is a readiness target inside the prep plan, not a sitting he booked, and Sun 3 Jan's full mock is its gate. MLA-C02 opens 14 Jan, so a 9 Jan sitting could only be the beta. Nothing is booked and no voucher term is confirmed beyond the 30 Jan expiry. Tap once he has done the session.",
+        "label": "AWS session · the practice bank he asked for",
+        "window": "Return train 17:52-19:00 or the 21:05 block he agreed 29 Dec",
+        "target": "One session on the bank he asked for and now has: https://mla-c02-practice.vercel.app - 722 questions each with the AWS page that settles it, a Revision tab of twelve sections by task statement, and a 65-question 130-minute mock. The 9 Jan date is a readiness target inside the prep plan, not a booked sitting, and Sun 3 Jan's full mock is its gate. Nothing is booked and no voucher term is confirmed beyond the 30 Jan expiry. Tap once he has done a session.",
         "status": "pending",
-        "progress_text": "Slot set Dec 24: AWS rides the return train 17:52-19:00, Monday to Thursday. No session was reported on 28 Dec, which was a sick day.",
+        "progress_text": "He asked for a practice bank on 29 Dec 07:41 and said 'proceed with building them' at 07:48; it was live at 07:54 and grew to 722 questions with the Revision tab by 08:21. He said yes to a nightly 21:05 block of 60 to 75 minutes at 18:34. No session has been reported yet.",
         "impact_done": "",
-        "impact_skipped": ""
+        "impact_skipped": "The mock on 3 Jan is the gate for the 9 Jan readiness target, and nothing has been practised on the bank yet."
       },
       {
-        "id": "dec29-gym",
+        "id": "dec30-gym",
         "projectId": "gym",
         "source": "user",
         "label": "Gym · 19:30-20:45",
-        "window": "Renewal paid 24 Dec · his weekday slot",
-        "target": "Gym at 19:30 through 20:45, his weekday slot. The membership was renewed on 24 Dec, so nothing blocks the session. Tap this once he has trained.",
+        "window": "Renewal paid 24 Dec · trained 29 Dec in his own words",
+        "target": "Gym at 19:30 through 20:45, his weekday slot. He trained on 29 Dec and asked for a free log to record basics, weights and sets, which is live on the gym page at https://sanctuary-gate-7x2kq9.pages.dev. Tap this once he has trained.",
         "status": "pending",
-        "progress_text": "Renewal confirmed in his own words on 24 Dec 08:03. No training reported since, and the board claims none.",
+        "progress_text": "Renewal confirmed in his own words on 24 Dec 08:03. On 29 Dec at 21:18 he said he was in the gym and had been told to do basic stuff, and asked for the free log. Nothing is claimed for today yet.",
         "impact_done": "",
         "impact_skipped": ""
       },
       {
-        "id": "dec29-lc-medium",
+        "id": "dec30-lc-medium",
         "projectId": "focus-job-switch",
         "source": "user",
         "label": "One timed LeetCode medium · 22:15-23:00",
-        "window": "Second day of his 28 Dec restart",
-        "target": "His word on 23 Dec 21:55: restarting the week of 28 Dec, one timed medium each weekday. Monday was a sick day and no medium was ticked, which the board records as no miss. This is the next one, in the 22:15-23:00 block. Tap once it is done, timed.",
+        "window": "Third day of his restart week",
+        "target": "His word on 23 Dec 21:55: restarting the week of 28 Dec, one timed medium each weekday. Monday was illness and Tuesday went to the speech on his own call, neither recorded as a miss. This is the next one, in the 22:15-23:00 block. Tap once it is done, timed.",
         "status": "pending",
-        "progress_text": "Restart week named by him on Dec 23 21:55. Nothing ticked on 28 Dec; that day was illness.",
+        "progress_text": "Restart week named by him on Dec 23 21:55. Nothing ticked on 28 or 29 Dec, both recorded as no miss with the reason on each day.",
         "impact_done": "",
         "impact_skipped": "The switch target stays October 2027 and this is the work that decides whether it is reachable."
       }
@@ -8775,6 +8779,114 @@
           "progress_text": "His words 08:32 and 08:33: 'Yesterday itself I was quite unwell, and near the evening I got better and started preparing for today's chore. But this morning, I am having a vomiting sensation' and 'Can u only inform sensei that I am on leave today'. He sent sensei the leave message at 08:33.",
           "impact_done": "The day is recorded as illness, and nothing on it reads as work he skipped.",
           "impact_skipped": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "label": "Tuesday, 29 Dec",
+      "dayEnd": "23:30",
+      "dayEndLabel": "Sleep 23:30 · wake 06:00",
+      "note": "Six current focus threads. Agent reports and saved personal check-ins are separate; pending does not prove no work. Project snapshots retain their dates. Career achievement checks survive daily rollover. Back to the weekday shape after Monday's leave. Nothing here claims he is well enough for today - his word changes it. The code-of-conduct reading he missed while on leave is not back on the board, because nobody has said whether he owes it another day. The 謝ることと許すこと speech is rehearsed and has no delivery date he has named, so it is not scheduled. By the evening he had trained, in his own words, and the speech took the rest of the night; the AWS block was displaced on his own call, not dropped.",
+      "schedule": [
+        {
+          "time": "06:00",
+          "label": "Wake"
+        },
+        {
+          "time": "07:10–07:20",
+          "label": "Walk to the station"
+        },
+        {
+          "time": "07:20–08:17",
+          "label": "Morning train · Japanese speaking practice on Hanashite"
+        },
+        {
+          "time": "08:17–08:37",
+          "label": "Walk and audio"
+        },
+        {
+          "time": "08:40–09:00",
+          "label": "Desk buffer"
+        },
+        {
+          "time": "09:00–17:30",
+          "label": "Class"
+        },
+        {
+          "time": "17:30–17:50",
+          "label": "Walk"
+        },
+        {
+          "time": "17:52–19:00",
+          "label": "Return train · AWS study"
+        },
+        {
+          "time": "19:30–20:45",
+          "label": "Gym"
+        },
+        {
+          "time": "20:45–21:15",
+          "label": "Shower and dinner"
+        },
+        {
+          "time": "22:15–23:00",
+          "label": "One timed LeetCode medium"
+        },
+        {
+          "time": "23:30",
+          "label": "Sleep"
+        }
+      ],
+      "scheduleNote": "Times from the September schedule he gave, with the wake moved to the current 06:00 sleep window. Correct them if they have moved.",
+      "items": [
+        {
+          "id": "dec29-speak-train",
+          "projectId": "focus-japanese",
+          "source": "user",
+          "label": "Speaking practice on the train · both ways",
+          "window": "His weekday plan, set 23 Dec",
+          "target": "Japanese speaking practice on Hanashite on the train, both directions, not split. The app is at https://hanashite-k7q4m2.netlify.app/ behind its gate, and the gate stays because the Japan Foundation's Dec 23 answer allowed private use only. The first take has never been verified on a real microphone, so nothing is confirmed until he says it worked. Tap once he has done it today.",
+          "status": "pending",
+          "progress_text": "Set as the weekday habit on Dec 23 08:21. Nothing reported yet that he has opened the app or recorded anything.",
+          "impact_done": "The one habit that runs on time he already spends commuting.",
+          "impact_skipped": "No speaking practice happens anywhere else in the week as currently planned."
+        },
+        {
+          "id": "dec29-aws-train",
+          "projectId": "focus-job-switch",
+          "source": "user",
+          "label": "AWS study · return train 17:52-19:00",
+          "window": "Readiness target 9 Jan · full mock Sun 3 Jan",
+          "target": "One AWS ML study session on the return train, the slot he moved it to on Dec 24. The 9 Jan date is a readiness target inside the prep plan, not a sitting he booked, and Sun 3 Jan's full mock is its gate. MLA-C02 opens 14 Jan, so a 9 Jan sitting could only be the beta. Nothing is booked and no voucher term is confirmed beyond the 30 Jan expiry. Tap once he has done the session.",
+          "status": "pending",
+          "progress_text": "Slot set Dec 24: AWS rides the return train 17:52-19:00, Monday to Thursday. No session was reported on 28 Dec, which was a sick day. No session reported on 29 Dec: he said 'speech priority' at 23:31 when the block came up, so the board records it as his call, not a miss.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec29-gym",
+          "projectId": "gym",
+          "source": "user",
+          "label": "Gym · 19:30-20:45",
+          "window": "Renewal paid 24 Dec · his weekday slot",
+          "target": "Gym at 19:30 through 20:45, his weekday slot. The membership was renewed on 24 Dec, so nothing blocks the session. Tap this once he has trained.",
+          "status": "done",
+          "progress_text": "Renewal confirmed in his own words on 24 Dec 08:03. No training reported since, and the board claims none. | His words on 29 Dec at 21:18: 'In the gym today, as i shifted gym, i was told to do some basic stuff'. Marked done on that and nothing more - no plan, weights or duration are claimed.",
+          "impact_done": "",
+          "impact_skipped": ""
+        },
+        {
+          "id": "dec29-lc-medium",
+          "projectId": "focus-job-switch",
+          "source": "user",
+          "label": "One timed LeetCode medium · 22:15-23:00",
+          "window": "Second day of his 28 Dec restart",
+          "target": "His word on 23 Dec 21:55: restarting the week of 28 Dec, one timed medium each weekday. Monday was a sick day and no medium was ticked, which the board records as no miss. This is the next one, in the 22:15-23:00 block. Tap once it is done, timed.",
+          "status": "pending",
+          "progress_text": "Restart week named by him on Dec 23 21:55. Nothing ticked on 28 Dec; that day was illness. Nothing ticked on 29 Dec either; the night went to the speech on his own call.",
+          "impact_done": "",
+          "impact_skipped": "The switch target stays October 2027 and this is the work that decides whether it is reachable."
         }
       ]
     }
